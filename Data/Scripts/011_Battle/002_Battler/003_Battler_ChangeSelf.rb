@@ -76,7 +76,7 @@ class Battle::Battler
     end
     return if @fainted   # Has already fainted properly
     if @effects[PBEffects::Substitute] > 0
-      @battle.visuals.pbSwapBattlerAndSubstitute(user.index, :doll_fade_battler_in)
+      @battle.visuals.pbSwapBattlerAndSubstitute(@index, :doll_fade_battler_in)
     end
     @battle.visuals.pbForceBattlerInvisibility(@index, false)
     if @effects[PBEffects::Commanding] >= 0
