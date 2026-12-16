@@ -75,7 +75,8 @@ end
 #===============================================================================
 class Battle::Move::CannotUseConsecutively < Battle::Move
   def pbCanChooseMove?(user, commandPhase, showMessages)
-    if user.effects[PBEffects::GigatonHammer] && commandPhase
+    if user.effects[PBEffects::GigatonHammer] && commandPhase &&
+       (user.effects[PBEffects::Encore] == 0 || self == user.moves[user.pbEncoredMoveIndex])
       if showMessages
         msg = _INTL("不能连续使出2次{1}！", @name)
         (commandPhase) ? @battle.pbDisplayPaused(msg) : @battle.pbDisplay(msg)

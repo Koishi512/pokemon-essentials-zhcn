@@ -488,7 +488,7 @@ Battle::AbilityEffects::OnHPDroppedBelowHalf.add(:EMERGENCYEXIT,
       next false if !battle.pbCanRun?(battler.index)
       battle.pbShowAbilitySplash(battler, true)
       battle.pbHideAbilitySplash(battler)
-      pbSEPlay("Battle flee")
+      pbSEPlay(:battle_flee)
       battle.pbDisplay(_INTL("{1}脱离了战斗！", battler.pbThis))
       battle.decision = Battle::Outcome::FLEE
       next true
@@ -3487,6 +3487,13 @@ Battle::AbilityEffects::OnSwitchIn.add(:SLOWSTART,
 Battle::AbilityEffects::OnSwitchIn.add(:SNOWWARNING,
   proc { |ability, battler, battle, switch_in|
     battle.pbStartWeatherAbility(((Settings::USE_SNOWSTORM_WEATHER_INSTEAD_OF_HAIL) ? :Snowstorm : :Hail), battler)
+  }
+)
+
+Battle::AbilityEffects::OnSwitchIn.add(:SPECIALORDER,
+  proc { |ability, battler, battle, switch_in|
+    next if battler.abilityUsedOnce?
+    battler.pbRaiseStatStageByAbility(:SPECIAL_ATTACK, 1, battler)
   }
 )
 

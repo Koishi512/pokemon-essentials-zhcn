@@ -1,3 +1,6 @@
+Settings::AUDIO_SE_FILES[:pc_open]  = "PC access"
+Settings::AUDIO_SE_FILES[:pc_close] = "PC close"
+
 #===============================================================================
 #
 #===============================================================================
@@ -252,7 +255,7 @@ MenuHandlers.add(:pc_menu, :pokemon_storage, {
   },
   "order"  => 10,
   "effect" => proc { |menu|
-    pbMessage("\\se[PC access]" + _INTL("打开了宝可梦寄放系统。"))
+    pbMessage("\\se[:pc_open]" + _INTL("打开了宝可梦寄放系统。"))
     UI::PC.pokemon_storage
     next false
   }
@@ -262,7 +265,7 @@ MenuHandlers.add(:pc_menu, :player_pc, {
   "name"   => proc { next _INTL("{1}的电脑", $player.name) },
   "order"  => 20,
   "effect" => proc { |menu|
-    pbMessage("\\se[PC access]" + _INTL("连接上了{1}的电脑。", $player.name))
+    pbMessage("\\se[:pc_open]" + _INTL("连接上了{1}的电脑。", $player.name))
     UI::PC.trainer_pc_menu
     next false
   }
@@ -280,15 +283,15 @@ MenuHandlers.add(:pc_menu, :close, {
 # Methods for interacting with PCs in the overworld.
 #===============================================================================
 def pbTrainerPC
-  pbMessage("\\se[PC open]" + _INTL("{1}启动了电脑。", $player.name))
+  pbMessage("\\se[:pc_open]" + _INTL("{1}启动了电脑。", $player.name))
   UI::PC.trainer_pc_menu
-  pbSEPlay("PC close")
+  pbSEPlay(:pc_close)
 end
 
 def pbPokeCenterPC
-  pbMessage("\\se[PC open]" + _INTL("{1}启动了电脑。", $player.name))
+  pbMessage("\\se[:pc_open]" + _INTL("{1}启动了电脑。", $player.name))
   UI::PC.poke_center_pc_menu
-  pbSEPlay("PC close")
+  pbSEPlay(:pc_close)
 end
 
 def pbGetStorageCreator

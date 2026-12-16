@@ -360,7 +360,7 @@ def pbBerryPlant
       break if !pbConfirmMessage(_INTL("要拿{1}浇水吗？",
                                        GameData::Item.get(item).name))
       berry_plant.water
-      pbMessage("\\se[Water berry plant]" + _INTL("{1}给植物浇了水。", $player.name) + "\\wtnp[40]")
+      pbMessage("\\se[:water_berry_plant]" + _INTL("{1}给植物浇了水。", $player.name) + "\\wtnp[40]")
       if Settings::NEW_BERRY_PLANT_MECHANICS
         pbMessage(_INTL("它好像挺开心的！"))
       else
@@ -463,9 +463,9 @@ def pbPickBerry(berry, qty = 1)
   end
   $bag.add(berry, qty)
   if qty > 1
-    pbMessage("\\me[Berry get]" + _INTL("摘下了{1}个\c[1]{2}\c[0]！", qty, berry_name) + "\\wtnp[30]")
+    pbMessage("\\me[:get_berry_item]" + _INTL("摘下了{1}个\c[1]{2}\c[0]！", qty, berry_name) + "\\wtnp[30]")
   else
-    pbMessage("\\me[Berry get]" + _INTL("摘下了\c[1]{1}\c[0]！", berry_name) + "\\wtnp[30]")
+    pbMessage("\\me[:get_berry_item]" + _INTL("摘下了\c[1]{1}\c[0]！", berry_name) + "\\wtnp[30]")
   end
   pocket = berry.bag_pocket
   pbMessage(_INTL("将{1}放入了\n<icon=bagPocket{2}>\\c[1]{3}\\c[0]口袋。",

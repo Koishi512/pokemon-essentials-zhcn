@@ -357,6 +357,9 @@ class Battle::Battler
       @battle.pbHideAbilitySplash(self)
     end
     pbConsumeItem if own_item
+    if fling && GameData::Item.get(item_to_use).is_berry?
+      @effects[PBEffects::CudChewBerry] = GameData::Item.get(item_to_use).id
+    end
     pbSymbiosis if !own_item && !fling   # Bug Bite/Pluck users trigger Symbiosis
   end
 

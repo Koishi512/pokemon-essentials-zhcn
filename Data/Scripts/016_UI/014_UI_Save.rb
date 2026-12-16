@@ -1,3 +1,6 @@
+Settings::AUDIO_ME_FILES[:save_game] = "GUI save game"
+Settings::AUDIO_SE_FILES[:save_failed] = "GUI save choice"
+
 #===============================================================================
 #
 #===============================================================================
@@ -235,7 +238,7 @@ class UI::SaveVisuals < UI::BaseVisuals
     this_index = @index
     @sprites[:continue] = create_slot_panel(this_index)
     # Continue panel to left
-    if !@save_data.empty?
+    if !@save_data.empty? && Settings::SAVE_SLOTS == :multiple
       previous_index = this_index - 1
       @sprites[:continue_previous] = create_slot_panel(this_index - 1)
       @sprites[:continue_previous].x = @sprites[:continue].x - @sprites[:continue].width - PANEL_SPACING
@@ -303,8 +306,8 @@ class UI::SaveVisuals < UI::BaseVisuals
 
   def start_choose_save_file
     @choosing_save_file = true
-    @sprites[:continue_previous].visible = true
-    @sprites[:continue_next].visible = true
+    @sprites[:continue_previous]&.visible = true
+    @sprites[:continue_next]&.visible = true
     @sprites[:continue].show_arrows = true
     set_index(@index, true)
   end
@@ -485,12 +488,12 @@ class UI::Save < UI::BaseScreen
       # Announce the save success
       show_message(_INTL("{1}完好地写下了记录。", $player.name)) do
         pbSEStop
-        pbMEPlay("GUI save game")
+        pbMEPlay(:save_game)
         wait(1)
       end
       @result = true
     else
-      pbSEPlay("GUI save choice")
+      pbSEPlay(:save_failed)
       show_message(_INTL("保存失败。"))
       @result = false
     end
@@ -587,7 +590,7 @@ def pbEmergencySave
     end
   end
   if Game.save(filename_number)
-    pbMessage("\\se[]" + _INTL("游戏已保存。") + "\\me[GUI save game]\\wtnp[20]")
+    pbMessage("\\se[]" + _INTL("游戏已保存。") + "\\me[:save_game]\\wtnp[20]")
     pbMessage("\\se[]" + _INTL("之前的存档文件已被备份。") + "\\wtnp[20]")
   else
     pbMessage("\\se[]" + _INTL("保存失败。") + "\\wtnp[30]")

@@ -9,9 +9,12 @@
 # sprite sheet) with egg sprite height and 5 times the egg sprite width at
 # Graphics/Battlers/eggCracks.
 #===============================================================================
-class PokemonEggHatch_Scene
-  EGG_HATCH_BGM = "Evolution"
+Settings::AUDIO_BGM_FILES[:egg_hatching] = "Evolution"
+Settings::AUDIO_ME_FILES[:egg_hatched] = "Evolution success"
+Settings::AUDIO_SE_FILES[:egg_crack] = "Battle ball shake"
+Settings::AUDIO_SE_FILES[:egg_open]  = "Battle recall"
 
+class PokemonEggHatch_Scene
   def pbStartScene(pokemon)
     @sprites = {}
     @pokemon = pokemon
@@ -52,29 +55,28 @@ class PokemonEggHatch_Scene
     # Start up scene
     pbFadeInAndShow(@sprites)
   end
-
   def pbMain
-    pbBGMPlay(EGG_HATCH_BGM)
+    pbBGMPlay(:egg_hatching)
     # Egg animation
     updateScene(1.5)
     pbPositionHatchMask(0)
-    pbSEPlay("Battle ball shake")
+    pbSEPlay(:egg_crack)
     swingEgg(4)
     updateScene(0.2)
     pbPositionHatchMask(1)
-    pbSEPlay("Battle ball shake")
+    pbSEPlay(:egg_crack)
     swingEgg(4)
     updateScene(0.4)
     pbPositionHatchMask(2)
-    pbSEPlay("Battle ball shake")
+    pbSEPlay(:egg_crack)
     swingEgg(8, 2)
     updateScene(0.4)
     pbPositionHatchMask(3)
-    pbSEPlay("Battle ball shake")
+    pbSEPlay(:egg_crack)
     swingEgg(16, 4)
     updateScene(0.2)
     pbPositionHatchMask(4)
-    pbSEPlay("Battle recall")
+    pbSEPlay(:egg_open)
     # Fade and change the sprite
     timer_start = System.uptime
     loop do
@@ -103,7 +105,7 @@ class PokemonEggHatch_Scene
     @pokemon.play_cry
     updateScene(cry_duration + 0.1)
     pbBGMStop
-    pbMEPlay("Evolution success")
+    pbMEPlay(:egg_hatched)
     @pokemon.name = nil
     pbMessage("\\se[]" + _INTL("蛋孵化成{1}了！", @pokemon.name) + "\\wt[80]") { update }
     # Record the Pokémon's species as owned in the Pokédex

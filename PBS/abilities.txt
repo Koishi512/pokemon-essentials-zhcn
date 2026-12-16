@@ -1270,3 +1270,7 @@ Description = 受到招式的伤害时，会让对手陷入灼伤状态。
 [AURAGUARD]
 Name = 气场守护
 Description = 受到接触招式的攻击时，可以减弱其威力。
+#-------------------------------
+[SPECIALORDER]
+Name = 特级
+Description = 出场时，特攻会提高1阶。

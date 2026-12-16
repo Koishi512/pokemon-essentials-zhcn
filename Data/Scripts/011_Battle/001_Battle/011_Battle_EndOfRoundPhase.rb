@@ -390,7 +390,7 @@ class Battle
     # Disable/Cursed Body
     pbEORCountDownBattlerEffect(priority, PBEffects::Disable) do |battler|
       battler.effects[PBEffects::DisableMove] = nil
-      pbDisplay(_INTL("{1}的定身法解除了！", battler.pbThis))
+      pbDisplay(_INTL("{1}定身法解除了！", battler.pbOfThis))
     end
     # Magnet Rise
     pbEORCountDownBattlerEffect(priority, PBEffects::MagnetRise) do |battler|

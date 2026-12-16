@@ -33,7 +33,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerTargetSpDef1
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 利用振动发出音波进行攻击。有时会降低对手的特防。
 #-------------------------------
@@ -59,7 +60,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = HealAllyOrDamageFoe
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 对敌人使用是会爆炸的团子。对我方使用则是给予回复的团子。
 #-------------------------------
 [LEECHLIFE]
@@ -96,7 +98,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 将镰刀或爪子像剪刀般地交叉，顺势劈开对手。
 #-------------------------------
 [SIGNALBEAM]
@@ -171,7 +174,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = RaiseUserMainStats1
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 在风中掺入鳞粉攻击对手。有时会提高自己的全部能力。
 #-------------------------------
@@ -222,7 +226,8 @@ Accuracy = 95
 TotalPP = 20
 Target = NearOther
 FunctionCode = PowerHigherWithConsecutiveUse
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用镰刀或爪子等切斩对手进行攻击。连续击中，威力就会提高。
 #-------------------------------
 [PINMISSILE]
@@ -291,7 +296,8 @@ TotalPP = 20
 Target = NearOther
 Priority = 1
 FunctionCode = TargetNextFireMoveDamagesTarget
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 如果被撒到粉尘的对手使用火招式，则会爆炸并给予伤害。
 #-------------------------------
 [QUIVERDANCE]
@@ -302,7 +308,7 @@ Accuracy = 0
 TotalPP = 20
 Target = User
 FunctionCode = RaiseUserSpAtkSpDefSpd1
-Flags = Dance
+Kind = Dance
 Description = 轻巧地跳起神秘而又美丽的舞蹈。提高自己的特攻、特防和速度。
 #-------------------------------
 [RAGEPOWDER]
@@ -314,7 +320,7 @@ TotalPP = 20
 Target = User
 Priority = 2
 FunctionCode = RedirectAllMovesToUser
-Flags = Powder
+Kind = Powder
 Description = 将令人烦躁的粉末撒在自己身上，用以吸引对手的注意。使对手的攻击全部指向自己。
 #-------------------------------
 [SILKTRAP]
@@ -429,7 +435,8 @@ Accuracy = 0
 TotalPP = 10
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 下跪让对手大意后发起袭击劈向对手。攻击必定会命中。
 #-------------------------------
 [NIGHTDAZE]
@@ -454,7 +461,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = LowerTargetDefense1
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 用利牙咬碎对手进行攻击。有时会降低对手的防御。
 #-------------------------------
@@ -467,7 +475,8 @@ Accuracy = 100
 TotalPP = 15
 Target = Other
 FunctionCode = FlinchTarget
-Flags = CanProtect,CanMirrorMove,Pulse
+Kind = Pulse
+Flags = CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 从体内发出充满恶意的恐怖气场。有时会使对手畏缩。
 #-------------------------------
@@ -492,7 +501,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = TrapUserAndTargetInBattle
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 使双方直到一方濒死为止无法替换宝可梦。其中一方退场则可以解除效果。
 #-------------------------------
 [THROATCHOP]
@@ -529,7 +539,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = AlwaysCriticalHit
-Flags = Contact,CanProtect,CanMirrorMove,Punching,CannotMetronome
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 将恶之流派修炼至大成的猛烈一击。必定会击中要害。
 #-------------------------------
 [NIGHTSLASH]
@@ -541,7 +552,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 抓住瞬间的空隙切斩对手。容易击中要害。
 #-------------------------------
 [SUCKERPUNCH]
@@ -566,7 +578,8 @@ Accuracy = 90
 TotalPP = 15
 Target = NearOther
 FunctionCode = AddSpikesToFoeSide
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 用贝壳之剑瞄准要害进行攻击。散落的贝壳碎片可给予对手数次伤害。
 #-------------------------------
@@ -603,7 +616,8 @@ Accuracy = 100
 TotalPP = 25
 Target = NearOther
 FunctionCode = FlinchTarget
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 用尖锐的牙咬住对手进行攻击。有时会使对手畏缩。
 #-------------------------------
@@ -664,7 +678,8 @@ Accuracy = 95
 TotalPP = 15
 Target = AllNearFoes
 FunctionCode = LowerTargetSpAtk1
-Flags = CanProtect,CanMirrorMove,Sound,CannotMetronome
+Kind = Sound
+Flags = CanProtect,CanMirrorMove,CannotMetronome
 EffectChance = 100
 Description = 没完没了地大声斥责，从而降低对手的特攻。
 #-------------------------------
@@ -846,7 +861,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = LowerTargetAtkSpAtk1SwitchOutUser
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 抛下狠话威吓对手，降低攻击和特攻后，和后备宝可梦进行替换。
 #-------------------------------
 [QUASH]
@@ -1008,7 +1024,8 @@ Accuracy = 100
 TotalPP = 5
 Target = AllNearFoes
 FunctionCode = LowerUserDefense1
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 摩擦全身鳞片，发出响亮的声音进行攻击。攻击后自己的防御会降低。
 #-------------------------------
 [COREENFORCER]
@@ -1081,7 +1098,8 @@ Accuracy = 100
 TotalPP = 10
 Target = Other
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Pulse
+Kind = Pulse
+Flags = CanProtect,CanMirrorMove
 Description = 从大大的口中掀起冲击波攻击对手。
 #-------------------------------
 [DRAGONCLAW]
@@ -1193,7 +1211,8 @@ Accuracy = 100
 TotalPP = 20
 Target = AllNearFoes
 FunctionCode = FlinchTargetDoublePowerIfTargetInSky
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 兴起龙卷风，将对手卷入进行攻击。有时会使对手畏缩。
 #-------------------------------
@@ -1229,7 +1248,8 @@ Accuracy = 0
 TotalPP = 5
 Target = User
 FunctionCode = RaiseUserMainStats1LoseThirdOfTotalHP
-Flags = Sound,CannotMetronome,Dance
+Kind = Dance,Sound
+Flags = CannotMetronome
 Description = 削减少许自己的HP，使所有能力都提高。
 #-------------------------------
 [DRAGONCHEER]
@@ -1250,7 +1270,7 @@ Accuracy = 0
 TotalPP = 20
 Target = User
 FunctionCode = RaiseUserAtkSpd1
-Flags = Dance
+Kind = Dance
 Description = 激烈地跳起神秘且强有力的舞蹈。从而提高自己的攻击和速度。
 #-------------------------------
 [BOLTSTRIKE]
@@ -1312,7 +1332,8 @@ Accuracy = 50
 TotalPP = 5
 Target = NearOther
 FunctionCode = ParalyzeTarget
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 发射大炮一样的电流进行攻击。让对手陷入麻痹状态。
 #-------------------------------
@@ -1375,7 +1396,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = NormalMovesBecomeElectric
-Flags = Contact,CanProtect,CanMirrorMove,Punching,CannotMetronome
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 用覆盖着电流的拳头进行攻击。使一般属性的招式变成电属性。
 #-------------------------------
 [SUPERCELLSLAM]
@@ -1399,7 +1421,8 @@ Accuracy = 80
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = ParalyzeTargetAlwaysHitsInRain
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 呼唤雷云引起风暴，用雷与风进行激烈的攻击。有时会让对手陷入麻痹状态。
 #-------------------------------
@@ -1462,7 +1485,8 @@ Accuracy = 100
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Sound,CannotMetronome
+Kind = Sound
+Flags = CanProtect,CanMirrorMove,CannotMetronome
 Description = 奏响吉他和贝斯，释放出发出巨响的剧烈震动攻击对手。
 #-------------------------------
 [THUNDERCAGE]
@@ -1499,7 +1523,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = ParalyzeTarget
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 用充满电流的拳头攻击对手。有时会让对手陷入麻痹状态。
 #-------------------------------
@@ -1574,7 +1599,8 @@ Accuracy = 95
 TotalPP = 15
 Target = NearOther
 FunctionCode = ParalyzeFlinchTarget
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 101
 Description = 用蓄满电流的牙齿咬住对手。有时会使对手畏缩或陷入麻痹状态。
 #-------------------------------
@@ -1651,7 +1677,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = PowerHigherWithUserFasterThanTarget
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 用电气团撞向对手。自己比对手速度越快，威力越大。
 #-------------------------------
 [CHARGE]
@@ -1783,7 +1810,8 @@ Accuracy = 80
 TotalPP = 5
 Target = AllNearFoes
 FunctionCode = LowerTargetAttack1
-Flags = CanProtect,CanMirrorMove,CannotMetronome,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove,CannotMetronome
 EffectChance = 30
 Description = 用交织着爱与恨的烈风席卷对手进行攻击。追加效果会依出招时的形态而改变。
 #-------------------------------
@@ -1835,7 +1863,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = ConfuseTargetIfTargetStatsRaisedThisTurn
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 用天使般的歌声攻击对手。会让此回合内能力有提高的宝可梦陷入混乱状态。
 #-------------------------------
@@ -1885,7 +1914,8 @@ Accuracy = 0
 TotalPP = 15
 Target = AllNearFoes
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 发出魅惑的叫声，给予对手精神上的伤害。攻击必定会命中。
 #-------------------------------
 [FAIRYWIND]
@@ -1897,7 +1927,8 @@ Accuracy = 100
 TotalPP = 30
 Target = NearOther
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 Description = 刮起妖精之风，吹向对手进行攻击。
 #-------------------------------
 [NATURESMADNESS]
@@ -2050,7 +2081,8 @@ TotalPP = 20
 Target = NearOther
 Priority = -3
 FunctionCode = FailsIfUserDamagedThisTurn
-Flags = Contact,CanProtect,Punching
+Kind = Punching
+Flags = Contact,CanProtect
 Description = 集中精神出拳。在招式使出前若受到攻击则会失败。
 #-------------------------------
 [METEORASSAULT]
@@ -2111,7 +2143,8 @@ Accuracy = 70
 TotalPP = 5
 Target = NearOther
 FunctionCode = LowerTargetSpDef1
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 提高气势，释放出全部力量。有时会降低对手的特防。
 #-------------------------------
@@ -2160,7 +2193,8 @@ Accuracy = 50
 TotalPP = 5
 Target = NearOther
 FunctionCode = ConfuseTarget
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 使出浑身力气出拳进行攻击。必定会使对手混乱。
 #-------------------------------
@@ -2185,7 +2219,8 @@ Accuracy = 90
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerUserSpeed1
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 挥舞强力而沉重的拳头，给予对手伤害。自己的速度会降低。
 #-------------------------------
 [JUMPKICK]
@@ -2209,7 +2244,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = IgnoreTargetDefSpDefEvaStatStages
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用长角切斩对手进行攻击。无视对手的能力变化，直接给予伤害。
 #-------------------------------
 [THUNDEROUSKICK]
@@ -2247,7 +2283,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = UseTargetDefenseInsteadOfTargetSpDef
-Flags = CanProtect,CanMirrorMove,CannotMetronome,Slicing
+Kind = Slicing
+Flags = CanProtect,CanMirrorMove,CannotMetronome
 Description = 用长角切斩对手进行攻击。角上拥有的神奇力量将给予物理伤害。
 #-------------------------------
 [SKYUPPERCUT]
@@ -2259,7 +2296,8 @@ Accuracy = 90
 TotalPP = 15
 Target = NearOther
 FunctionCode = HitsTargetInSky
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用冲向天空般高高的上勾拳顶起对手进行攻击。
 #-------------------------------
 [AURASPHERE]
@@ -2271,7 +2309,8 @@ Accuracy = 0
 TotalPP = 20
 Target = Other
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Pulse,Bomb
+Kind = Bomb,Pulse
+Flags = CanProtect,CanMirrorMove
 Description = 从体内产生出波导之力，然后向对手发出。攻击必定会命中。
 #-------------------------------
 [BODYPRESS]
@@ -2319,7 +2358,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = HealUserByHalfOfDamageDone
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用拳头吸取对手的力量。可以回复给予对手伤害的一半HP。
 #-------------------------------
 [VITALTHROW]
@@ -2460,7 +2500,8 @@ TotalPP = 30
 Target = NearOther
 Priority = 1
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 以迅雷不及掩耳之势出拳。必定能够先制攻击。
 #-------------------------------
 [POWERUPPUNCH]
@@ -2472,7 +2513,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = RaiseUserAttack1
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 通过反复击打对手，使自己的拳头慢慢变硬。打中对手攻击就会提高。
 #-------------------------------
@@ -2681,7 +2723,7 @@ Accuracy = 0
 TotalPP = 10
 Target = User
 FunctionCode = RaiseUserAtkDefSpd1
-Flags = Dance
+Kind = Dance
 Description = 凭借唤来胜利的舞蹈提高自己的进攻力和防守力，并让招式给予的伤害变成1.5倍。
 #-------------------------------
 [VCREATE]
@@ -2816,7 +2858,8 @@ Accuracy = 90
 TotalPP = 5
 Target = NearOther
 FunctionCode = BurnTarget
-Flags = CanProtect,CanMirrorMove,ThawsUser,Bomb,CannotMetronome
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove,ThawsUser,CannotMetronome
 EffectChance = 10
 Description = 点燃小石子，形成火球攻击对手。有时会使对手陷入灼伤状态。
 #-------------------------------
@@ -2904,7 +2947,8 @@ Accuracy = 100
 TotalPP = 5
 Target = AllNearOthers
 FunctionCode = BurnTarget
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 用熊熊烈火攻击自己周围所有的宝可梦。有时会陷入灼伤状态。
 #-------------------------------
@@ -2917,7 +2961,8 @@ Accuracy = 90
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = BurnTarget
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 将炎热的气息吹向对手进行攻击。有时会让对手陷入灼伤状态。
 #-------------------------------
@@ -2930,7 +2975,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = HealUserByHalfOfDamageDone
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 将对世间的留恋聚集于剑尖，并斩击对手。可以回复给予对手伤害的一半HP。
 #-------------------------------
 [FLAMETHROWER]
@@ -2968,7 +3014,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = RaiseUserSpAtk1
-Flags = CanProtect,CanMirrorMove,Dance
+Kind = Dance
+Flags = CanProtect,CanMirrorMove
 EffectChance = 50
 Description = 让火焰覆盖全身，振翅攻击对手。有时会提高自己的特攻。
 #-------------------------------
@@ -3019,7 +3066,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = RaiseUserSpAtk1
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 如唱歌一样喷出熊熊燃烧的火焰烧焦对手。会提高自己的特攻。
 #-------------------------------
@@ -3032,7 +3080,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = BurnTarget
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 用充满火焰的拳头攻击对手。有时会让对手陷入灼伤状态。
 #-------------------------------
@@ -3095,7 +3144,8 @@ Accuracy = 95
 TotalPP = 15
 Target = NearOther
 FunctionCode = BurnFlinchTarget
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 101
 Description = 用覆盖着火焰的牙齿咬住对手。有时会使对手畏缩或陷入灼伤状态。
 #-------------------------------
@@ -3252,7 +3302,8 @@ Accuracy = 70
 TotalPP = 10
 Target = Other
 FunctionCode = ConfuseTargetAlwaysHitsInRainHitsTargetInSky
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 用强烈的风席卷对手进行攻击。有时会使对手混乱。
 #-------------------------------
@@ -3265,7 +3316,8 @@ Accuracy = 95
 TotalPP = 5
 Target = Other
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,HighCriticalHitRate,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 发射空气旋涡进行攻击。容易击中要害。
 #-------------------------------
 [BEAKBLAST]
@@ -3278,7 +3330,8 @@ TotalPP = 15
 Target = NearOther
 Priority = -3
 FunctionCode = BurnAttackerBeforeUserActs
-Flags = CanProtect,Bomb
+Kind = Bomb
+Flags = CanProtect
 Description = 先加热鸟嘴后再进行攻击。鸟嘴在加热时对手触碰的话，就会使其灼伤。
 #-------------------------------
 [BLEAKWINDSTORM]
@@ -3290,7 +3343,8 @@ Accuracy = 80
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = LowerTargetSpeed1AlwaysHitsInRain
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 用足以让身心都止不住颤抖的冰冷狂风进行攻击。有时会让对手陷入冻伤状态。
 #-------------------------------
@@ -3352,7 +3406,8 @@ Accuracy = 95
 TotalPP = 15
 Target = Other
 FunctionCode = FlinchTarget
-Flags = CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 用连天空也能劈开的空气之刃进行攻击。有时会使对手畏缩。
 #-------------------------------
@@ -3365,7 +3420,8 @@ Accuracy = 100
 TotalPP = 20
 Target = Other
 FunctionCode = ConfuseTarget
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 用非常烦人的，喋喋不休的音波攻击对手。使对手混乱。
 #-------------------------------
@@ -3378,7 +3434,8 @@ Accuracy = 0
 TotalPP = 20
 Target = Other
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 以敏捷的动作戏弄对手后进行切斩。攻击必定会命中。
 #-------------------------------
 [AIRCUTTER]
@@ -3390,7 +3447,8 @@ Accuracy = 95
 TotalPP = 25
 Target = AllNearFoes
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing,Wind
+Kind = Slicing,Wind
+Flags = CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 用锐利的风切斩对手进行攻击。容易击中要害。
 #-------------------------------
 [PLUCK]
@@ -3462,7 +3520,8 @@ Accuracy = 100
 TotalPP = 35
 Target = Other
 FunctionCode = DoublePowerIfTargetInSky
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 Description = 用翅膀将刮起的狂风袭向对手进行攻击。
 #-------------------------------
 [PECK]
@@ -3496,7 +3555,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = LowerTargetAttack2
-Flags = CanProtect,CanMirrorMove,Dance
+Kind = Dance
+Flags = CanProtect,CanMirrorMove
 Description = 撒出羽毛，笼罩在对手的周围。大幅降低对手的攻击。
 #-------------------------------
 [MIRRORMOVE]
@@ -3527,7 +3587,7 @@ Accuracy = 0
 TotalPP = 15
 Target = UserSide
 FunctionCode = StartUserSideDoubleSpeed
-Flags = Wind
+Kind = Wind
 Description = 刮起猛烈的旋风，在4回合内提高我方全员的速度。
 #-------------------------------
 [ASTRALBARRAGE]
@@ -3624,7 +3684,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = LowerTargetSpDef1
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 投掷一团黑影进行攻击。有时会降低对手的特防。
 #-------------------------------
@@ -3700,7 +3761,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = RaiseUserMainStats1
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 突然刮起毛骨悚然的暴风攻击对手。有时会提高自己的全部能力。
 #-------------------------------
@@ -3713,7 +3775,8 @@ Accuracy = 0
 TotalPP = 20
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 使出混影之拳。攻击必定会命中。
 #-------------------------------
 [LASTRESPECTS]
@@ -3737,7 +3800,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = PowerHigherWithTimesHit
-Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 将愤怒化为力量攻击。受到攻击的次数越多，招式的威力越高。
 #-------------------------------
 [SHADOWSNEAK]
@@ -3910,7 +3974,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = TwoTurnAttackOneTurnInSun
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 第1回合收集满满的日光，第2回合将此力量集中在剑上进行攻击。
 #-------------------------------
 [PETALDANCE]
@@ -3922,7 +3987,8 @@ Accuracy = 100
 TotalPP = 10
 Target = RandomNearFoe
 FunctionCode = MultiTurnAttackConfuseUserAtEnd
-Flags = Contact,CanProtect,CanMirrorMove,Dance
+Kind = Dance
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 在2～3回合内，散落花瓣攻击对手。之后自己会陷入混乱。
 #-------------------------------
 [POWERWHIP]
@@ -3995,7 +4061,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerTargetSpDef1
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 发射从自然收集的生命力量。有时会降低对手的特防。
 #-------------------------------
@@ -4008,7 +4075,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 像用剑一般操纵叶片切斩对手进行攻击。容易击中要害。
 #-------------------------------
 [PETALBLIZZARD]
@@ -4020,7 +4088,8 @@ Accuracy = 100
 TotalPP = 15
 Target = AllNearOthers
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 Description = 猛烈地刮起飞雪般的落花，攻击周围所有的宝可梦，并给予伤害。
 #-------------------------------
 [APPLEACID]
@@ -4096,7 +4165,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 将外壳坚硬的大种子，从上方砸下攻击对手。
 #-------------------------------
 [GIGADRAIN]
@@ -4157,7 +4227,8 @@ Accuracy = 90
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerTargetAccuracy1
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 50
 Description = 用锋利的叶片包裹住对手进行攻击。有时会降低对手的命中率。
 #-------------------------------
@@ -4195,7 +4266,8 @@ Accuracy = 85
 TotalPP = 10
 Target = NearOther
 FunctionCode = StartSyrupBombTarget
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 使粘稠的麦芽糖浆爆炸，让对手陷入满身糖状态，在3回合内持续降低其速度。
 #-------------------------------
@@ -4220,7 +4292,8 @@ Accuracy = 95
 TotalPP = 25
 Target = AllNearFoes
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 飞出叶片，切斩对手进行攻击。容易击中要害。
 #-------------------------------
 [TRAILBLAZE]
@@ -4305,7 +4378,8 @@ Accuracy = 100
 TotalPP = 30
 Target = NearOther
 FunctionCode = HitTwoToFiveTimes
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 向对手猛烈地发射种子进行攻击。连续攻击2～5次。
 #-------------------------------
 [ABSORB]
@@ -4360,7 +4434,8 @@ Accuracy = 100
 TotalPP = 40
 Target = AllNearFoes
 FunctionCode = LowerTargetSpeed2
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 将棉花般柔软的孢子紧贴对手，从而大幅降低对手的速度。
 #-------------------------------
 [FORESTSCURSE]
@@ -4382,7 +4457,8 @@ Accuracy = 55
 TotalPP = 15
 Target = NearOther
 FunctionCode = SleepTarget
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 让对手听舒适的笛声，从而陷入睡眠状态。
 #-------------------------------
 [GRASSYTERRAIN]
@@ -4435,7 +4511,8 @@ Accuracy = 75
 TotalPP = 15
 Target = NearOther
 FunctionCode = SleepTarget
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 撒出催眠粉，从而让对手陷入睡眠状态。
 #-------------------------------
 [SPICYEXTRACT]
@@ -4468,7 +4545,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = SleepTarget
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 沙沙沙地撒满具有催眠效果的孢子，从而让对手陷入睡眠状态。
 #-------------------------------
 [STRENGTHSAP]
@@ -4490,7 +4568,8 @@ Accuracy = 75
 TotalPP = 30
 Target = NearOther
 FunctionCode = ParalyzeTarget
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 撒出麻痹粉，从而让对手陷入麻痹状态。
 #-------------------------------
 [SYNTHESIS]
@@ -4523,7 +4602,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = LowerUserDefSpDef1
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 向对手使出灌注了全心全力的撞击。自己的防守力会降低。
 #-------------------------------
 [PRECIPICEBLADES]
@@ -4559,7 +4639,8 @@ Accuracy = 80
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = BurnTargetAlwaysHitsInRain
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 用灼热的沙子和强烈的风席卷对手进行攻击。会让对手陷入灼伤状态。
 #-------------------------------
@@ -4695,7 +4776,8 @@ Accuracy = 85
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerTargetAccuracy1
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 向对手发射坚硬的泥弹进行攻击。有时会降低对手的命中率。
 #-------------------------------
@@ -4896,7 +4978,8 @@ Accuracy = 70
 TotalPP = 5
 Target = AllNearFoes
 FunctionCode = FreezeTargetAlwaysHitsInHail
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 将猛烈的暴风雪刮向对手进行攻击。有时会让对手陷入冰冻状态。
 #-------------------------------
@@ -4909,7 +4992,8 @@ Accuracy = 90
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerUserSpeed1
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 挥舞强力而沉重的拳头，给予对手伤害。自己的速度会降低。
 #-------------------------------
 [MOUNTAINGALE]
@@ -4972,7 +5056,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = FreezeTarget
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 用充满寒气的拳头攻击对手。有时会让对手陷入冰冻状态。
 #-------------------------------
@@ -5024,7 +5109,8 @@ Accuracy = 95
 TotalPP = 15
 Target = NearOther
 FunctionCode = FreezeFlinchTarget
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 101
 Description = 用藏有冷气的牙齿咬住对手。有时会使对手畏缩或陷入冰冻状态。
 #-------------------------------
@@ -5062,7 +5148,8 @@ Accuracy = 95
 TotalPP = 15
 Target = AllNearFoes
 FunctionCode = LowerTargetSpeed1
-Flags = CanProtect,CanMirrorMove,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 将结冰的冷气吹向对手进行攻击。会降低对手的速度。
 #-------------------------------
@@ -5101,7 +5188,8 @@ Accuracy = 90
 TotalPP = 20
 Target = NearOther
 FunctionCode = MultiTurnAttackPowersUpEachTurn
-Flags = Contact,CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 在5回合内攻击对手。招式每次击中，威力就会提高。
 #-------------------------------
 [ICICLESPEAR]
@@ -5271,7 +5359,8 @@ Accuracy = 100
 TotalPP = 10
 Target = AllNearOthers
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 通过震耳欲聋的爆炸声产生的破坏力，攻击自己周围所有的宝可梦。
 #-------------------------------
 [LASTRESORT]
@@ -5391,7 +5480,8 @@ Accuracy = 75
 TotalPP = 10
 Target = NearOther
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 向对手用力投掷大大的蛋进行攻击。
 #-------------------------------
 [HYPERDRILL]
@@ -5427,7 +5517,8 @@ Accuracy = 100
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 给予对手又吵又响的巨大震动进行攻击。
 #-------------------------------
 [RAGINGBULL]
@@ -5451,7 +5542,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = TypeIsUserFirstType
-Flags = CanProtect,CanMirrorMove,Dance
+Kind = Dance
+Flags = CanProtect,CanMirrorMove
 Description = 全力跳舞进行攻击。此招式的属性将变得和自己的属性相同。
 #-------------------------------
 [ROCKCLIMB]
@@ -5488,7 +5580,8 @@ Accuracy = 100
 TotalPP = 10
 Target = RandomNearFoe
 FunctionCode = MultiTurnAttackPreventSleeping
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 在3回合内用骚乱攻击对手。在此期间谁都不能入眠。
 #-------------------------------
 [BODYSLAM]
@@ -5526,7 +5619,8 @@ Accuracy = 90
 TotalPP = 15
 Target = NearOther
 FunctionCode = FlinchTarget
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 10
 Description = 用锋利的门牙牢牢地咬住对手进行攻击。有时会使对手畏缩。
 #-------------------------------
@@ -5539,7 +5633,8 @@ Accuracy = 85
 TotalPP = 20
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用充满力量的拳头攻击对手。
 #-------------------------------
 [RAZORWIND]
@@ -5551,7 +5646,8 @@ Accuracy = 100
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = TwoTurnAttack
-Flags = CanProtect,CanMirrorMove,HighCriticalHitRate,Wind
+Kind = Wind
+Flags = CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 制造风之刃，于第2回合攻击对手。容易击中要害。
 #-------------------------------
 [SLAM]
@@ -5625,7 +5721,8 @@ Accuracy = 100
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = SleepTargetChangeUserMeloettaForm
-Flags = CanProtect,CanMirrorMove,Sound,CannotMetronome
+Kind = Sound
+Flags = CanProtect,CanMirrorMove,CannotMetronome
 EffectChance = 10
 Description = 让对手听古老之歌，打动对手的内心进行攻击。有时会让对手陷入睡眠状态。
 #-------------------------------
@@ -5650,7 +5747,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = ConfuseTarget
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 有节奏地出拳攻击对手。有时会使对手混乱。
 #-------------------------------
@@ -5713,7 +5811,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 用爪子或镰刀等劈开对手进行攻击。容易击中要害。
 #-------------------------------
 [SMELLINGSALTS]
@@ -5786,7 +5885,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = UsedAfterAllyRoundWithDoublePower
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 用歌声攻击对手。同伴还可以接着使出轮唱招式，威力也会提高。
 #-------------------------------
 [SWIFT]
@@ -5822,7 +5922,8 @@ Accuracy = 95
 TotalPP = 30
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用镰刀或爪子等切斩对手进行攻击。
 #-------------------------------
 [RAPIDSPIN]
@@ -5847,7 +5948,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = FlinchTargetFailsIfUserNotAsleep
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 在自己睡觉时，发出噪音进行攻击。有时会使对手畏缩。
 #-------------------------------
@@ -5860,7 +5962,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = TypeAndPowerDependOnTerrain
-Flags = CanProtect,CanMirrorMove,Pulse
+Kind = Pulse
+Flags = CanProtect,CanMirrorMove
 Description = 借助场地的力量进行攻击。视使出招式时场地状态不同，招式的属性和威力会有所变化。
 #-------------------------------
 [WEATHERBALL]
@@ -5872,7 +5975,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = TypeAndPowerDependOnWeather
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 根据使用时的天气，招式属性和威力会改变。
 #-------------------------------
 [ECHOEDVOICE]
@@ -5884,7 +5988,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = PowerHigherWithConsecutiveUseOnUserSide
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 用回声攻击对手。如果每回合都有宝可梦接着使用该招式，威力就会提高。
 #-------------------------------
 [FAKEOUT]
@@ -6032,7 +6137,8 @@ Accuracy = 90
 TotalPP = 10
 Target = NearOther
 FunctionCode = HitTenTimes
-Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 伙伴们会纷纷赶来集合，以群体行动给予对手攻击。连续命中1～10次。
 #-------------------------------
 [RAGE]
@@ -6068,7 +6174,8 @@ Accuracy = 85
 TotalPP = 15
 Target = NearOther
 FunctionCode = HitTwoToFiveTimes
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用拳头怒涛般的殴打对手进行攻击。连续攻击2～5次。
 #-------------------------------
 [FURYSWIPES]
@@ -6092,7 +6199,8 @@ Accuracy = 85
 TotalPP = 20
 Target = NearOther
 FunctionCode = HitTwoToFiveTimes
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 向对手投掷圆形物体进行攻击。连续攻击2～5次。
 #-------------------------------
 [BIND]
@@ -6459,7 +6567,8 @@ Accuracy = 0
 TotalPP = 20
 Target = NearOther
 FunctionCode = LowerTargetSpAtk1
-Flags = CanMirrorMove,Sound
+Kind = Sound
+Flags = CanMirrorMove
 Description = 和对手进行密语，使其失去集中力，从而降低对手的特攻。
 #-------------------------------
 [CONVERSION]
@@ -6651,7 +6760,8 @@ Accuracy = 100
 TotalPP = 40
 Target = AllNearFoes
 FunctionCode = LowerTargetAttack1
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 让对手听可爱的叫声，引开注意力使其疏忽，从而降低对手的攻击。
 #-------------------------------
 [GROWTH]
@@ -6692,7 +6802,7 @@ Accuracy = 0
 TotalPP = 5
 Target = UserAndAllies
 FunctionCode = CureUserPartyStatus
-Flags = Sound
+Kind = Sound
 Description = 让同伴听舒适的铃音，从而治愈我方全员的异常状态。
 #-------------------------------
 [HELPINGHAND]
@@ -6724,7 +6834,7 @@ Accuracy = 0
 TotalPP = 40
 Target = UserAndAllies
 FunctionCode = RaiseTargetAttack1
-Flags = Sound
+Kind = Sound
 Description = 大声吼叫提高气势，从而提高自己的攻击。
 #-------------------------------
 [LASERFOCUS]
@@ -6882,7 +6992,8 @@ Accuracy = 0
 TotalPP = 30
 Target = NearOther
 FunctionCode = LowerTargetAtkSpAtk1
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 发出战吼威吓对手，从而降低对手的攻击和特攻。
 #-------------------------------
 [ODORSLEUTH]
@@ -6915,7 +7026,7 @@ Accuracy = 0
 TotalPP = 5
 Target = AllBattlers
 FunctionCode = StartPerishCountsForAllBattlers
-Flags = Sound
+Kind = Sound
 Description = 倾听歌声的宝可梦经过3回合陷入濒死。替换后效果消失。
 #-------------------------------
 [PLAYNICE]
@@ -7022,7 +7133,8 @@ TotalPP = 20
 Target = NearOther
 Priority = -6
 FunctionCode = SwitchOutTargetStatusMove
-Flags = CanMirrorMove,Sound
+Kind = Sound
+Flags = CanMirrorMove
 Description = 放走对手，强制拉后备宝可梦上场。如果对手为野生宝可梦，战斗将直接结束。
 #-------------------------------
 [SAFEGUARD]
@@ -7054,7 +7166,8 @@ Accuracy = 85
 TotalPP = 40
 Target = NearOther
 FunctionCode = LowerTargetDefense2
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 发出不由自主想要捂起耳朵的刺耳声，从而大幅降低对手的防御。
 #-------------------------------
 [SHARPEN]
@@ -7107,7 +7220,8 @@ Accuracy = 55
 TotalPP = 15
 Target = NearOther
 FunctionCode = SleepTarget
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 让对手听舒适、美妙的歌声，从而陷入睡眠状态。
 #-------------------------------
 [SKETCH]
@@ -7221,7 +7335,8 @@ Accuracy = 55
 TotalPP = 20
 Target = NearOther
 FunctionCode = ConfuseTarget
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 从身体发出特殊的音波，从而使对手混乱。
 #-------------------------------
 [SWAGGER]
@@ -7261,10 +7376,10 @@ Name = 剑舞
 Type = NORMAL
 Category = Status
 Accuracy = 0
-TotalPP = 10
+TotalPP = 20
 Target = User
 FunctionCode = RaiseUserAttack2
-Flags = Dance
+Kind = Dance
 Description = 激烈地跳起战舞提高气势。大幅提高自己的攻击。
 #-------------------------------
 [TAILWHIP]
@@ -7307,7 +7422,8 @@ Accuracy = 100
 TotalPP = 20
 Target = AllNearOthers
 FunctionCode = ConfuseTarget
-Flags = CanProtect,CanMirrorMove,Dance
+Kind = Dance
+Flags = CanProtect,CanMirrorMove
 Description = 摇摇晃晃地跳起舞蹈，让自己周围的宝可梦陷入混乱状态。
 #-------------------------------
 [TICKLE]
@@ -7352,7 +7468,8 @@ TotalPP = 20
 Target = NearOther
 Priority = -6
 FunctionCode = SwitchOutTargetStatusMove
-Flags = CanMirrorMove,Wind
+Kind = Wind
+Flags = CanMirrorMove
 Description = 吹飞对手，强制拉后备宝可梦上场。如果对手为野生宝可梦，战斗将直接结束。
 #-------------------------------
 [WISH]
@@ -7459,7 +7576,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = PoisonTarget
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 30
 Description = 用污泥投掷对手进行攻击。有时会让对手陷入中毒状态。
 #-------------------------------
@@ -7498,7 +7616,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = PoisonTarget
-Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
 EffectChance = 10
 Description = 用毒刃劈开对手。有时会让对手陷入中毒状态，也容易击中要害。
 #-------------------------------
@@ -7561,7 +7680,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = BadPoisonTarget
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 50
 Description = 用有毒的牙齿咬住对手进行攻击。有时会使对手中剧毒。
 #-------------------------------
@@ -7600,7 +7720,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = LowerTargetSpDef2
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 喷出能溶化对手的液体进行攻击。大幅降低对手的特防。
 #-------------------------------
@@ -7715,7 +7836,8 @@ Accuracy = 75
 TotalPP = 35
 Target = NearOther
 FunctionCode = PoisonTarget
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 撒出毒粉，从而让对手陷入中毒状态。
 #-------------------------------
 [PURIFY]
@@ -7877,7 +7999,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = LowerTargetSpAtk1
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 50
 Description = 用围绕着雾状羽毛的球进行攻击。有时会降低对手的特攻。
 #-------------------------------
@@ -7916,7 +8039,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = RemoveScreens
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 利用精神力量咬住对手进行攻击。还可以破坏光墙和反射壁等。
 #-------------------------------
 [EERIESPELL]
@@ -7928,7 +8052,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = LowerPPOfTargetLastMoveBy3
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 用强大的精神力量攻击。让对手最后使用的招式减少3PP。
 #-------------------------------
@@ -8004,7 +8129,8 @@ Accuracy = 100
 TotalPP = 15
 Target = NearOther
 FunctionCode = IncreasePowerInElectricTerrain
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用无形的利刃劈开对手。处于电气场地时，招式威力会变成1．5倍。
 #-------------------------------
 [PSYSHOCK]
@@ -8041,7 +8167,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = StartTargetCannotHeal
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 用令对手不舒服的音波进行攻击。让对手在2回合内无法通过招式、特性或携带的道具回复HP。
 #-------------------------------
@@ -8067,7 +8194,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 用实体化的心之利刃劈开对手。容易击中要害。
 #-------------------------------
 [PSYSHIELDBASH]
@@ -8283,7 +8411,8 @@ Accuracy = 0
 TotalPP = 10
 Target = Other
 FunctionCode = HealTargetHalfOfTotalHP
-Flags = CanProtect,Pulse
+Kind = Pulse
+Flags = CanProtect
 Description = 放出治愈波动，从而回复对手最大HP的一半。
 #-------------------------------
 [HEALINGWISH]
@@ -8378,7 +8507,7 @@ Accuracy = 0
 TotalPP = 10
 Target = User
 FunctionCode = UserFaintsHealAndCureReplacementRestorePP
-Flags = Dance
+Kind = Dance
 Description = 虽然自己陷入濒死，但可以治愈后备上场的宝可梦的全部状态。
 #-------------------------------
 [MAGICCOAT]
@@ -8400,7 +8529,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = SetTargetTypesToPsychic
-Flags = CanProtect,CanMirrorMove,Powder
+Kind = Powder
+Flags = CanProtect,CanMirrorMove
 Description = 向对手喷洒魔法粉，使对手变为超能力属性。
 #-------------------------------
 [MAGICROOM]
@@ -8545,7 +8675,7 @@ Name = 勇气填充
 Type = PSYCHIC
 Category = Status
 Accuracy = 0
-TotalPP = 10
+TotalPP = 15
 Target = User
 FunctionCode = RaiseUserSpAtkSpDef1CureStatus
 Description = 鼓起冲劲，治愈自己的异常状态，同时提高自己的进攻力和防守力。
@@ -8627,7 +8757,8 @@ Accuracy = 90
 TotalPP = 5
 Target = NearOther
 FunctionCode = AttackAndSkipNextTurn
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 向对手发射巨大的岩石进行攻击。下一回合自己将无法动弹。
 #-------------------------------
 [METEORBEAM]
@@ -8676,7 +8807,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanMirrorMove
 Description = 用积蓄在头部的光来斩切对手。可以无视守护进行攻击。
 #-------------------------------
 [POWERGEM]
@@ -8713,7 +8845,8 @@ Accuracy = 90
 TotalPP = 15
 Target = NearOther
 FunctionCode = AddStealthRocksToFoeSide
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 用岩石之斧瞄准要害进行攻击。散落的岩石碎片可给予对手数次伤害。
 #-------------------------------
@@ -8814,7 +8947,8 @@ Accuracy = 90
 TotalPP = 10
 Target = NearOther
 FunctionCode = HitTwoToFiveTimes
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 向对手发射坚硬的岩石进行攻击。连续攻击2～5次。
 #-------------------------------
 [ROCKPOLISH]
@@ -8835,7 +8969,7 @@ Accuracy = 0
 TotalPP = 10
 Target = BothSides
 FunctionCode = StartSandstormWeather
-Flags = Wind
+Kind = Wind
 Description = 在5回合内扬起沙暴，除岩石、地面和钢属性以外的宝可梦，都会受到伤害。岩石属性的特防还会提高。
 #-------------------------------
 [STEALTHROCK]
@@ -8950,7 +9084,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 变身为巨大的剑，挥斩对手。如果对手正处于极巨化状态，则造成的伤害会变为2倍。
 #-------------------------------
 [IRONTAIL]
@@ -8999,7 +9134,8 @@ Accuracy = 90
 TotalPP = 10
 Target = NearOther
 FunctionCode = RaiseUserAttack1
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 使出彗星般的拳头攻击对手。有时会提高自己的攻击。
 #-------------------------------
@@ -9089,7 +9225,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = HitTwoTimesFlinchTarget
-Flags = Contact,CanProtect,Punching,CannotMetronome
+Kind = Punching
+Flags = Contact,CanProtect,CannotMetronome
 EffectChance = 30
 Description = 以胸口的螺帽为中心旋转，并连续2次挥动手臂打击对手。有时会使对手畏缩。
 #-------------------------------
@@ -9102,7 +9239,8 @@ Accuracy = 0
 TotalPP = 20
 Target = NearOther
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 Description = 发射吸住对手的钢铁炸弹。攻击必定会命中。
 #-------------------------------
 [GEARGRIND]
@@ -9139,7 +9277,8 @@ Accuracy = 0
 TotalPP = 10
 Target = NearOther
 FunctionCode = HitTwoTimes
-Flags = CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = CanProtect,CanMirrorMove
 Description = 接连发射出粒子的利刃，连续2次给予伤害。攻击必定会命中。
 #-------------------------------
 [BULLETPUNCH]
@@ -9152,7 +9291,8 @@ TotalPP = 30
 Target = NearOther
 Priority = 1
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 向对手使出如子弹般快速而坚硬的拳头。必定能够先制攻击。
 #-------------------------------
 [GYROBALL]
@@ -9164,7 +9304,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = PowerHigherWithTargetFasterThanUser
-Flags = Contact,CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 让身体高速旋转并撞击对手。速度比对手越慢，威力越大。
 #-------------------------------
 [HARDPRESS]
@@ -9252,7 +9393,8 @@ Accuracy = 85
 TotalPP = 40
 Target = NearOther
 FunctionCode = LowerTargetSpDef2
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 Description = 让对手听摩擦金属般讨厌的声音。大幅降低对手的特防。
 #-------------------------------
 [SHELTER]
@@ -9332,7 +9474,8 @@ Accuracy = 85
 TotalPP = 10
 Target = AllNearFoes
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,Pulse,CannotMetronome
+Kind = Pulse
+Flags = CanProtect,CanMirrorMove,CannotMetronome
 Description = 用无数青白色且闪耀的光线攻击对手。
 #-------------------------------
 [STEAMERUPTION]
@@ -9394,7 +9537,8 @@ Accuracy = 100
 TotalPP = 10
 Target = AllNearOthers
 FunctionCode = CureTargetBurn
-Flags = CanProtect,CanMirrorMove,Sound
+Kind = Sound
+Flags = CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 随着唱歌会放出很多气球。受到此招式攻击时，灼伤会被治愈。
 #-------------------------------
@@ -9419,7 +9563,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = DoublePowerIfTargetNotActed
-Flags = Contact,CanProtect,CanMirrorMove,Biting
+Kind = Biting
+Flags = Contact,CanProtect,CanMirrorMove
 Description = 用坚硬的腮咬住对手。如果比对手先出手攻击，招式的威力会变成2倍。
 #-------------------------------
 [LIQUIDATION]
@@ -9444,7 +9589,8 @@ Accuracy = 100
 TotalPP = 10
 Target = NearOther
 FunctionCode = RaiseUserSpeed1
-Flags = Contact,CanProtect,CanMirrorMove,Dance
+Kind = Dance
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 100
 Description = 以盈盈欲滴的轻快步伐戏耍对手并给予其伤害。会提高自己的速度。
 #-------------------------------
@@ -9531,7 +9677,8 @@ Accuracy = 95
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerTargetDefense1
-Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Kind = Slicing
+Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 50
 Description = 用锋利的贝壳切斩对手进行攻击。有时会降低对手的防御。
 #-------------------------------
@@ -9544,7 +9691,8 @@ Accuracy = 100
 TotalPP = 20
 Target = NearOther
 FunctionCode = None
-Flags = CanProtect,CanMirrorMove,HighCriticalHitRate,Slicing
+Kind = Slicing
+Flags = CanProtect,CanMirrorMove,HighCriticalHitRate
 Description = 如刀刃般喷射出加压的水切开对手。容易击中要害。
 #-------------------------------
 [BRINE]
@@ -9581,7 +9729,8 @@ Accuracy = 85
 TotalPP = 10
 Target = NearOther
 FunctionCode = LowerTargetAccuracy1
-Flags = CanProtect,CanMirrorMove,Bomb
+Kind = Bomb
+Flags = CanProtect,CanMirrorMove
 EffectChance = 50
 Description = 向对手的脸等喷出墨汁进行攻击。有时会降低对手的命中率。
 #-------------------------------
@@ -9607,7 +9756,8 @@ TotalPP = 15
 Target = NearOther
 Priority = 1
 FunctionCode = None
-Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome,Punching
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 将激流覆盖于拳头，以肉眼无法辨识的速度打出拳击。必定能够先制攻击。
 #-------------------------------
 [WATERPULSE]
@@ -9619,7 +9769,8 @@ Accuracy = 100
 TotalPP = 20
 Target = Other
 FunctionCode = ConfuseTarget
-Flags = CanProtect,CanMirrorMove,Pulse
+Kind = Pulse
+Flags = CanProtect,CanMirrorMove
 EffectChance = 20
 Description = 用水的震动攻击对手。有时会使对手混乱。
 #-------------------------------
@@ -9719,7 +9870,8 @@ Accuracy = 100
 TotalPP = 5
 Target = NearOther
 FunctionCode = HitThreeTimesAlwaysCriticalHit
-Flags = Contact,CanProtect,CanMirrorMove,Punching,CannotMetronome
+Kind = Punching
+Flags = Contact,CanProtect,CanMirrorMove,CannotMetronome
 Description = 将水之流派修炼至大成的仿若行云流水般的3次连击。必定会击中要害。
 #-------------------------------
 [WATERSHURIKEN]

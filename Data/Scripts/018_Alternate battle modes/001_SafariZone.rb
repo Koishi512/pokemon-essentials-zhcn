@@ -94,7 +94,7 @@ EventHandlers.add(:on_player_step_taken_can_transfer, :safari_game_counter,
     next if Settings::SAFARI_STEPS == 0 || !pbInSafari? || pbSafariState.decision != 0
     pbSafariState.steps -= 1
     next if pbSafariState.steps > 0
-    pbMessage("\\se[Safari Zone end]" + _INTL("广播：叮——咚——！") + "\\wtnp[20]\1")
+    pbMessage("\\se[:safari_zone_end]" + _INTL("广播：叮——咚——！") + "\\wtnp[20]\1")
     pbMessage(_INTL("广播：你的狩猎游戏结束了！"))
     pbSafariState.decision = 1
     pbSafariState.pbGoToStart

@@ -2,6 +2,9 @@
 # "Triple Triad" mini-game.
 # By Unknown.
 #===============================================================================
+Settings::AUDIO_BGM_FILES[:triple_triad] = "Triple Triad"
+Settings::AUDIO_SE_FILES[:triple_triad_buy_card]  = Settings::AUDIO_SE_FILES[:mart_buy_item]
+Settings::AUDIO_SE_FILES[:triple_triad_sell_card] = Settings::AUDIO_SE_FILES[:triple_triad_buy_card]
 
 #===============================================================================
 # Card class.
@@ -163,8 +166,6 @@ end
 # Scene class for handling appearance of the screen.
 #===============================================================================
 class TriadScene
-  TRIPLE_TRIAD_BGM = "Triple Triad"
-
   def pbStartScene(battle)
     @sprites = {}
     @bitmaps = []
@@ -209,7 +210,7 @@ class TriadScene
     @sprites["score"] = Sprite.new(@viewport)
     @sprites["score"].bitmap = Bitmap.new(Graphics.width, Graphics.height)
     pbSetSystemFont(@sprites["score"].bitmap)
-    pbBGMPlay(TRIPLE_TRIAD_BGM)
+    pbBGMPlay(:triple_triad)
     # Fade in all sprites
     pbFadeInAndShow(@sprites) { pbUpdate }
   end
@@ -1128,7 +1129,7 @@ def pbBuyTriads
       $PokemonGlobal.triads.add(item, quantity)
       $player.money -= price
       goldwindow.text = _INTL("零花钱：\n{1}", pbGetGoldString)
-      pbMessage(_INTL("请拿好。谢谢惠顾。") + "\\se[Mart buy item]\\wtnp[20]")
+      pbMessage(_INTL("请拿好。谢谢惠顾。") + "\\se[:triple_triad_buy_card]\\wtnp[20]")
     end
   end
   cmdwindow.dispose
@@ -1222,7 +1223,7 @@ def pbSellTriads
             $player.money += price
             goldwindow.text = _INTL("零花钱：\n{1}", pbGetGoldString)
             $PokemonGlobal.triads.remove(item, quantity)
-            pbMessage(_INTL("你卖出了{1}，赚了${2}。", itemname, price.to_s_formatted) + "\\se[Mart buy item]\\wtnp[20]")
+            pbMessage(_INTL("你卖出了{1}，赚了${2}。", itemname, price.to_s_formatted) + "\\se[:triple_triad_sell_card]\\wtnp[20]")
             commands = []
             $PokemonGlobal.triads.length.times do |i|
               item = $PokemonGlobal.triads[i]

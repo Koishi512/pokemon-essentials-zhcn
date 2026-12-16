@@ -1,9 +1,13 @@
+Settings::AUDIO_BGM_FILES[:trade] = "Evolution"
+Settings::AUDIO_ME_FILES[:trade_success] = "Battle capture success"
+Settings::AUDIO_SE_FILES[:trade_poke_ball_opens]           = Settings::AUDIO_SE_FILES[:battle_poke_ball_opens]
+Settings::AUDIO_SE_FILES[:trade_poke_ball_absorbs_pokemon] = Settings::AUDIO_SE_FILES[:battle_poke_ball_absorbs_pokemon]
+Settings::AUDIO_SE_FILES[:trade_poke_ball_hits_ground]     = Settings::AUDIO_SE_FILES[:battle_poke_ball_hits_ground]
+
 #===============================================================================
 #
 #===============================================================================
 class PokemonTrade_Scene
-  TRADE_BGM = "Evolution"
-
   def pbUpdate
     pbUpdateSpriteHash(@sprites)
   end
@@ -75,13 +79,13 @@ class PokemonTrade_Scene
     picturePoke.moveColor(2, 5, Color.new(248, 176, 140))
     # Recall
     delay = picturePoke.totalDuration
-    picturePoke.setSE(delay, "Battle recall")
+    picturePoke.setSE(delay, :trade_poke_ball_opens)
     pictureBall.setName(delay, ballopenimage)
     pictureBall.setSrcSize(delay, 32, 64)
     # Move sprite to ball
     picturePoke.moveZoom(delay, 8, 0)
     picturePoke.moveXY(delay, 8, Graphics.width / 2, 48)
-    picturePoke.setSE(delay + 5, "Battle jump to ball")
+    picturePoke.setSE(delay + 5, :trade_poke_ball_absorbs_pokemon)
     picturePoke.setVisible(delay + 8, false)
     delay = picturePoke.totalDuration + 1
     pictureBall.setName(delay, ballimage)
@@ -127,13 +131,13 @@ class PokemonTrade_Scene
         pictureBall.moveXY(delay, t, Graphics.width / 2, y - (100 / d))
       end
       pictureBall.moveXY(delay + t, t, Graphics.width / 2, y)
-      pictureBall.setSE(delay + (2 * t), "Battle ball drop")
+      pictureBall.setSE(delay + (2 * t), :trade_poke_ball_hits_ground)
       delay = pictureBall.totalDuration
     end
     picturePoke.setXY(delay, Graphics.width / 2, y)
     # Open Poké Ball
     delay = pictureBall.totalDuration + 15
-    pictureBall.setSE(delay, "Battle recall")
+    pictureBall.setSE(delay, :trade_poke_ball_opens)
     pictureBall.setName(delay, ballopenimage)
     pictureBall.setSrcSize(delay, 32, 64)
     pictureBall.setVisible(delay + 5, false)
@@ -183,7 +187,7 @@ class PokemonTrade_Scene
                                @pokemon.name, @pokemon.owner.public_id, @pokemon.owner.name) + "\\wtnp[0]") { pbUpdate }
     pbMessageWaitForInput(@sprites["msgwindow"], 50, true) { pbUpdate }
     pbPlayDecisionSE
-    pbBGMPlay(TRADE_BGM)
+    pbBGMPlay(:trade)
     pbScene1
     pbMessageDisplay(@sprites["msgwindow"],
                      _INTL("对{1}的{2}，\n{3}送过来了{4}。", @trader1, speciesname1, @trader2, speciesname2) + "\1") { pbUpdate }
@@ -191,7 +195,7 @@ class PokemonTrade_Scene
                      _INTL("{1}向{2}告别。", @trader2, speciesname2)) { pbUpdate }
     pbScene2
     pbBGMStop
-    pbMEPlay("Battle capture success")
+    pbMEPlay(:trade_success)
     pbMessageDisplay(@sprites["msgwindow"],
                      _ISPRINTF("{1:s}\nID: {2:05d}   OT: {3:s}",
                                @pokemon2.name, @pokemon2.owner.public_id, @pokemon2.owner.name) + "\1") { pbUpdate }
@@ -214,6 +218,8 @@ end
 #===============================================================================
 #
 #===============================================================================
+# TODO: Allow a foreign Pokemon::Owner to be passed into this, letting a dev set
+#       that owner's personal ID.
 def pbStartTrade(pokemonIndex, newpoke, nickname, trainerName, trainerGender = 0)
   $stats.trade_count += 1
   myPokemon = $player.party[pokemonIndex]

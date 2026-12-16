@@ -9,7 +9,7 @@ class Battle
   def pbCanChooseMove?(idxBattler, idxMove, showMessages, sleepTalk = false)
     battler = @battlers[idxBattler]
     move = battler.moves[idxMove]
-    return false unless move
+    return false if move.nil?
     if move.pp == 0 && move.total_pp > 0 && !sleepTalk
       pbDisplayPaused(_INTL("但是，招式的剩余点数已经用完了！")) if showMessages
       return false
