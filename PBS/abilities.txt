@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [STENCH]
 Name = 恶臭
@@ -1273,4 +1273,4 @@ Description = 受到接触招式的攻击时，可以减弱其威力。
 #-------------------------------
 [SPECIALORDER]
 Name = 特级
-Description = 出场时，特攻会提高1阶。
+Description = 出场时，特攻会提高。

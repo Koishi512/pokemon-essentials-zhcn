@@ -243,43 +243,37 @@ module Settings
   REBALANCED_HEALING_ITEM_AMOUNTS      = (MECHANICS_GENERATION >= 7)
   # 基础点数道具能让宝可梦的基础点数达到最大值（true），还是不能让宝可梦的基础点数超过100（false）。
   NO_VITAMIN_EV_CAP                    = (MECHANICS_GENERATION >= 8)
-  # Whether Rage Candy Bar acts as a Full Heal (true) or a Potion (false).
+  # 愤怒馒头是作为万灵药（true）还是伤药（false）使用。
   RAGE_CANDY_BAR_CURES_STATUS_PROBLEMS = (MECHANICS_GENERATION >= 7)
-  # Whether the Black/White Flutes will raise/lower the levels of wild Pokémon
-  # respectively (true), or will lower/raise the wild encounter rate
-  # respectively (false).
+  # 黑色/白色玻璃哨是分别提高/降低野生宝可梦的等级（true），
+  # 还是分别降低/提高野生宝可梦的出现率（false）。
   FLUTES_CHANGE_WILD_ENCOUNTER_LEVELS  = (MECHANICS_GENERATION >= 6)
-  # Whether Rare Candy can be used on a Pokémon that is already at its maximum
-  # level if it is able to evolve by level-up (if so, triggers that evolution).
+  # 若宝可梦已达到最高等级但可通过升级进化，是否仍能对其使用神奇糖果
+  # （若能使用，则会触发该进化）。
   RARE_CANDY_USABLE_AT_MAX_LEVEL       = (MECHANICS_GENERATION >= 8)
-  # Whether the player can choose how many of an item to use at once on a
-  # Pokémon. This applies to Exp-changing items (Rare Candy, Exp Candies) and
-  # EV-changing items (vitamins, feathers, EV-lowering berries).
+  # 玩家是否可以一次选择对一只宝可梦使用多个道具。这适用于改变经验值的道具
+  # （神奇糖果、经验糖果）以及改变基础点数的道具（营养饮料、羽毛、降低基础点数的树果）。
   USE_MULTIPLE_STAT_ITEMS_AT_ONCE      = (MECHANICS_GENERATION >= 8)
-  # If a move taught by a TM/HM/TR replaces another move, this Setting is
-  # whether the machine's move retains the replaced move's PP (true), or whether
-  # the machine's move has full PP (false).
+  # 若通过TM/HM/TR教授的招式替换了另一个招式，此设置决定
+  # 机器教授的招式是否保留被替换招式的PP（true），还是
+  # 机器教授的招式拥有满PP（false）。
   TAUGHT_MACHINES_KEEP_OLD_PP          = (MECHANICS_GENERATION == 5)
-  # Whether you get 1 Premier Ball for every 10 of any kind of Poké Ball bought
-  # from a Mart at once (true), or 1 Premier Ball for buying 10+ regular Poké
-  # Balls (false).
+  # 一次性从友好商店购买任意种类精灵球每10个时，是否额外获得1个纪念球（true），
+  # 还是购买10个以上普通精灵球时额外获得1个纪念球（false）。
   MORE_BONUS_PREMIER_BALLS             = (MECHANICS_GENERATION >= 8)
-  # The default sell price of an item to a Poké Mart is its buy price divided by
-  # this number.
+  # 道具在友好商店的默认出售价格为其购买价格除以这个数值。
   ITEM_SELL_PRICE_DIVISOR              = (MECHANICS_GENERATION >= 9) ? 4 : 2
 
   #-----------------------------------------------------------------------------
-  # Pokédex.
+  # 宝可梦图鉴。
   #-----------------------------------------------------------------------------
 
-  # The names of the Regional Pokédex lists, in the order they are defined in
-  # the PBS file "regional_dexes.txt". The National Dex is (and must be) added
-  # to the end of this array of names.
-  # Each entry is either just a name, or is an array containing a name and a
-  # number. If there is a number, it is a region number as defined in
-  # town_map.txt. If there is no number, the number of the region the player is
-  # currently in will be used. The region number determines which Town Map is
-  # shown in the Area page when viewing that Pokédex list.
+  # 地区图鉴列表的名称，顺序与PBS文件“regional_dexes.txt”中定义的顺序一致。
+  # 全国图鉴（必须）添加到该名称数组的末尾。
+  # 每一项可以只是一个名称，也可以是包含名称和编号的数组。
+  # 若存在编号，该编号为town_map.txt中定义的地图编号。
+  # 若没有编号，将使用玩家当前所在地区的编号。
+  # 该地区编号决定查看该图鉴列表时，在“分布”页面显示哪张城镇地图。
   def self.pokedex_names
     return [
       [_INTL("关都图鉴"), 0],
@@ -287,99 +281,85 @@ module Settings
       _INTL("全国图鉴")
     ]
   end
-  # An array of numbers, where each number is that of a Dex list (in the same
-  # order as above, except the National Dex is -1). All Dex lists included here
-  # will begin their numbering at 0 rather than 1 (e.g. Victini in Unova's Dex).
+  # 一个编号数组，其中每个编号对应一个图鉴列表的编号（顺序与上述相同，但全国图鉴为-1）。
+  # 此处包含的所有图鉴列表的编号都将从0开始，而不是从1开始（例如合众图鉴中的比克提尼）。
   DEXES_WITH_OFFSETS                        = []
-  # Whether the Pokédex entry of a newly owned species will be shown after it
-  # hatches from an egg, after it evolves and after obtaining it from a trade,
-  # in addition to after catching it in battle.
+  # 除在战斗中捕获新宝可梦后以外，新获得的宝可梦从蛋中孵化、进化以及通过交换获得时，
+  # 是否也会显示其宝可梦图鉴条目。
   SHOW_NEW_SPECIES_POKEDEX_ENTRY_MORE_OFTEN = (MECHANICS_GENERATION >= 7)
 
   #-----------------------------------------------------------------------------
-  # Phone contact rematches.
+  # 电话联系人的再次对战。
   #-----------------------------------------------------------------------------
 
-  # The default value of Phone.rematches_enabled, which determines whether
-  # trainers registered in the Phone can become ready for a rematch. If false,
-  # Phone.rematches_enabled = true will enable rematches at any point you want.
+  # Phone.rematches_enabled的默认值，决定登记在电话中的训练家是否可以准备好再次对战。
+  # 若为false，将Phone.rematches_enabled设为true即可在任意时刻启用再次对战。
   PHONE_REMATCHES_POSSIBLE_FROM_BEGINNING = false
 
   #-----------------------------------------------------------------------------
-  # Battle starting.
+  # 战斗开始。
   #-----------------------------------------------------------------------------
 
-  # Whether Repel uses the level of the first Pokémon in the party regardless of
-  # its HP (true), or it uses the level of the first unfainted Pokémon (false).
+  # 除虫喷雾是使用队伍中第一只宝可梦的等级，不论其HP状况（true），
+  # 还是使用队伍中第一只未濒死的宝可梦的等级（false）。
   REPEL_COUNTS_FAINTED_POKEMON             = (MECHANICS_GENERATION >= 6)
-  # Whether more abilities affect whether wild Pokémon appear, which Pokémon
-  # they are, etc.
+  # 是否让更多特性影响野生宝可梦是否出现、出现哪只宝可梦等。
   MORE_ABILITIES_AFFECT_WILD_ENCOUNTERS    = (MECHANICS_GENERATION >= 8)
-  # Whether shiny wild Pokémon are more likely to appear if the player has
-  # previously defeated/caught lots of other Pokémon of the same species.
+  # 若玩家此前已击败/捕获大量同种宝可梦，野生异色宝可梦是否更可能出现。
   HIGHER_SHINY_CHANCES_WITH_NUMBER_BATTLED = (MECHANICS_GENERATION == 8)
-  # Whether overworld weather can set the default terrain effect in battle.
-  # Storm weather sets Electric Terrain, and fog weather sets Misty Terrain.
+  # 主世界天气是否可以设定战斗中的默认场地效果。
+  # 雷暴天气会设置电气场地，雾天会设置薄雾场地。
   OVERWORLD_WEATHER_SETS_BATTLE_TERRAIN    = (MECHANICS_GENERATION >= 8)
 
   #-----------------------------------------------------------------------------
-  # Game Switches.
+  # 游戏开关。
   #-----------------------------------------------------------------------------
 
-  # The Game Switch that is set to ON when the player blacks out.
+  # 玩家全灭时被设为ON的游戏开关。
   STARTING_OVER_SWITCH      = 1
-  # The Game Switch that is set to ON when the player has seen Pokérus in the
-  # Poké Center (and doesn't need to be told about it again).
+  # 玩家在宝可梦中心首次见过宝可病毒后，会被设为ON的游戏开关
+  # （之后无需再次告知）。
   SEEN_POKERUS_SWITCH       = 2
-  # The Game Switch which, while ON, makes all wild Pokémon created be shiny.
+  # 当该游戏开关为ON时，所有生成的野生宝可梦都会变为异色。
   SHINY_WILD_POKEMON_SWITCH = 31
-  # The Game Switch which, while ON, makes all Pokémon created considered to be
-  # met via a fateful encounter.
+  # 当该游戏开关为ON时，所有生成的宝可梦都会被视为命中注定的相遇。
   FATEFUL_ENCOUNTER_SWITCH  = 32
-  # The Game Switch which, while ON, disables the effect of the Pokémon Box Link
-  # and prevents the player from accessing Pokémon storage via the party screen
-  # with it.
+  # 当该游戏开关为ON时，会禁用宝可梦盒子链接的效果，
+  # 并使玩家无法通过队伍界面使用它访问宝可梦寄放系统。
   DISABLE_BOX_LINK_SWITCH   = 35
 
   #-----------------------------------------------------------------------------
-  # Overworld animation IDs.
+  # 主世界动画ID。
   #-----------------------------------------------------------------------------
 
-  # Whether grass and tall grass tiles will animate (by changing their tile IDs)
-  # when the player or an event starts stepping into them. These animations use
-  # additional tiles in the tileset to the right of the grass/tall grass tile (1
-  # and 3 extra tiles respectively).
+  # 当玩家或事件开始踏入草丛和深草丛格时，这些格是否播放动画（通过改变其图块ID）。
+  # 这些动画会使用图块集中草丛/深草丛图块右侧的额外图块
+  # （分别需要1个和3个额外图块）。
   ANIMATE_GRASS_TILES_WHEN_ENTERED = true
-  # ID of the animation played when the player steps on grass (grass rustling).
+  # 玩家踩上草丛时播放的动画ID（草丛沙沙作响）。
   GRASS_ANIMATION_ID               = 1
-  # ID of the animation played when the player lands on the ground after hopping
-  # over a ledge (shows a dust impact).
+  # 玩家跳过台阶后落在地面上时播放的动画ID（显示尘土冲击效果）。
   DUST_ANIMATION_ID                = 2
-  # ID of the animation played when the player finishes taking a step onto still
-  # water (shows a water ripple).
+  # 玩家完成踏入静水水面的一步时播放的动画ID（显示水波纹效果）。
   WATER_RIPPLE_ANIMATION_ID        = 8
-  # ID of the animation played when a trainer notices the player (an exclamation
-  # bubble).
+  # 训练家注意到玩家时播放的动画ID（感叹号气泡）。
   EXCLAMATION_ANIMATION_ID         = 3
-  # ID of the animation played when a patch of grass rustles due to using the
-  # Poké Radar.
+  # 使用宝可追踪器使一片草丛沙沙作响时播放的动画ID。
   RUSTLE_NORMAL_ANIMATION_ID       = 1
-  # ID of the animation played when a patch of grass rustles vigorously due to
-  # using the Poké Radar. (Rarer species)
+  # 使用宝可追踪器使一片草丛剧烈晃动时播放的动画ID。（较稀有的种类）
   RUSTLE_VIGOROUS_ANIMATION_ID     = 5
-  # ID of the animation played when a patch of grass rustles and shines due to
-  # using the Poké Radar. (Shiny encounter)
+  # 使用宝可追踪器使一片草丛晃动并闪光时播放的动画ID。（异色遭遇）
   RUSTLE_SHINY_ANIMATION_ID        = 6
-  # ID of the animation played when a berry tree grows a stage while the player
-  # is on the map (for new plant growth mechanics only).
+  # 当玩家在地图上时，树果树成长一个阶段时播放的动画ID（仅适用于新的植物成长机制）。
   PLANT_SPARKLE_ANIMATION_ID       = 7
 
   #-----------------------------------------------------------------------------
-  # Files.
+  # 文件。
   #-----------------------------------------------------------------------------
 
-  # TODO: Add :surfing and :cycling.
   AUDIO_BGM_FILES = {
+    :surfing            => "Surfing",
+    :cycling            => "Bicycle",
     :wild_battle        => "Battle wild",
     :wild_battle_win    => "Battle victory",
     :trainer_battle     => "Battle trainer",
@@ -443,17 +423,14 @@ module Settings
   }
 
   #-----------------------------------------------------------------------------
-  # Languages.
+  # 语言。
   #-----------------------------------------------------------------------------
 
-  # An array of available languages in the game. Each one is an array containing
-  # the display name of the language in-game, and that language's filename
-  # fragment. A language will use the language data files from the Data folder
-  # called messages_FRAGMENT_core.dat and messages_FRAGMENT_game.dat (if they
-  # exist).
-  # NOTE: Some messages or parts of code are different depending on the selected
-  #       language. These things depend on the display name of the language as
-  #       defined here. See:
+  # 游戏中可用语言的数组。每一项都是一个数组，包含游戏中显示的语言名称，
+  # 以及该语言的文件名前缀片段。某种语言将使用Data文件夹中名为
+  # messages_FRAGMENT_core.dat和messages_FRAGMENT_game.dat的语言数据文件（如果存在）。
+  # 注意：部分消息或代码会根据所选语言而有所不同。这些内容取决于此处定义的
+  #       语言显示名称。参见：
   #       - def self.more_possessive_messages?
   #       - def self.whitespace_separates_words?
   LANGUAGES = [
@@ -466,38 +443,35 @@ module Settings
   ]
 
   #-----------------------------------------------------------------------------
-  # Screen size and zoom.
+  # 屏幕尺寸与缩放。
   #-----------------------------------------------------------------------------
 
-  # The default screen width (at a scale of 1.0). You should also edit the
-  # property "defScreenW" in mkxp.json to match.
+  # 默认屏幕宽度（缩放比例为1.0时）。还应同时编辑mkxp.json中的
+  # 属性"defScreenW"以保持一致。
   SCREEN_WIDTH  = 512
-  # The default screen height (at a scale of 1.0). You should also edit the
-  # property "defScreenH" in mkxp.json to match.
+  # 默认屏幕高度（缩放比例为1.0时）。还应同时编辑mkxp.json中的
+  # 属性"defScreenH"以保持一致。
   SCREEN_HEIGHT = 384
-  # The default screen scale factor. Possible values are 0.5, 1.0, 1.5 and 2.0.
+  # 默认屏幕缩放比例。可选值为0.5、1.0、1.5和2.0。
   SCREEN_SCALE  = 1.0
 
   #-----------------------------------------------------------------------------
-  # Debug helpers.
+  # 调试辅助选项。
   #-----------------------------------------------------------------------------
 
-  # Whether the game will ask you if you want to fully compile every time you
-  # start the game (in Debug mode). You will not need to hold Ctrl/Shift to
-  # compile anything.
+  # 游戏是否在每次启动时（处于调试模式）询问你是否要完整编译。
+  # 届时无需按住Ctrl/Shift即可编译任何内容。
   PROMPT_TO_COMPILE    = false
-  # Whether the game will skip the intro splash screens and title screen, and go
-  # straight to the Continue/New Game screen. Only applies to playing in Debug
-  # mode.
+  # 游戏是否跳过开场标志画面和标题画面，直接进入“继续/新游戏”画面。
+  # 仅在调试模式下生效。
   SKIP_TITLE_SCREEN    = true
-  # Whether the game will skip the Continue/New Game screen and go straight into
-  # a saved game (if there is one) or start a new game (if there isn't). Only
-  # applies to playing in Debug mode.
+  # 游戏是否跳过“继续/新游戏”画面，直接进入已保存的游戏（如果有），
+  # 或开始新游戏（如果没有）。仅在调试模式下生效。
   SKIP_CONTINUE_SCREEN = false
 end
 
 #===============================================================================
-# DO NOT EDIT THESE!
+# 请勿编辑以下内容！
 #===============================================================================
 module Essentials
   VERSION = "22"

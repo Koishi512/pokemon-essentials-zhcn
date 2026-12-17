@@ -3,83 +3,72 @@
 #===============================================================================
 module Settings
   #-----------------------------------------------------------------------------
-  # UI.
+  # 用户界面。
   #-----------------------------------------------------------------------------
 
-  # The background graphic moves sideways at the start of battle, along with the
-  # side bases and the trainer(s)/Pokémon. If this is true, the background will
-  # not move (the bases/trainers/Pokémon still will).
+  # 战斗开始时，背景图像会与双方底座以及训练家/宝可梦一起向旁边移动。
+  # 若此项为true，背景将不会移动（底座/训练家/宝可梦仍会移动）。
   DISABLE_SLIDING_BACKGROUND          = false
-  # Whether the main color of a move's name in the Fight menu in battle matches
-  # the pixel at coordinate (10,34) in cursor_fight.png for that move's type
-  # (true), or whether the move name's color is the default black (false).
+  # 战斗中“战斗”菜单内招式名称的主色，是否采用该招式属性对应的
+  # cursor_fight.png中坐标(10,34)处像素的颜色（true），
+  # 还是采用默认的黑色（false）。
   BATTLE_MOVE_NAME_COLOR_FROM_GRAPHIC = true
-  # Whether the data box for a selected Pokémon in battle (either because you're
-  # choosing a command for it or targeting it) moves up and down a little.
+  # 战斗中选中的宝可梦（无论是因为正在为其选择指令还是将其作为目标）的
+  # 数据框是否稍微上下浮动。
   BOB_BATTLE_DATA_BOX_IF_SELECTED     = true
-  # Whether the sprite of a selected Pokémon in battle (when choosing a command
-  # for it) moves up and down a little.
+  # 战斗中选中的宝可梦（正在为其选择指令时）的精灵图是否稍微上下浮动。
   BOB_BATTLER_SPRITE_IF_SELECTED      = true
-  # Whether the sprite of a selected Pokémon in battle (when targeting it)
-  # flashes visible/invisible.
+  # 战斗中作为目标的宝可梦的精灵图是否闪烁显示/隐藏。
   FLASH_BATTLER_SPRITE_IF_TARGETED    = true
-  # Whether the "Call" battle command replaces the "Run"/"Cancel" battle
-  # commands. If false, both commands will be shown if possible. "Call" is only
-  # available for a Shadow Pokémon.
+  # “呼叫”战斗指令是否替换“逃跑”/“取消”战斗指令。若为false，
+  # 在可能的情况下两者都会显示。“呼叫”仅对暗影宝可梦可用。
   CALL_REPLACES_RUN                   = false
-  # Whether the command UI will hide the buttons for useless commands (e.g.
-  # "Run" if you're not allowed to run from battle, or "Bag" if the "disableBag"
-  # battle rule is applied).
+  # 指令界面是否会隐藏无用指令的按钮（例如不允许逃跑时的“逃跑”，
+  # 或应用了“disableBag”战斗规则时的“背包”）。
   HIDE_USELESS_BATTLE_COMMANDS        = true
 
   #-----------------------------------------------------------------------------
-  # Turn order and disobedience.
+  # 行动顺序与不听话。
   #-----------------------------------------------------------------------------
 
-  # Whether turn order is recalculated after a Pokémon Mega Evolves.
+  # 宝可梦超级进化后是否重新计算行动顺序。
   RECALCULATE_TURN_ORDER_AFTER_MEGA_EVOLUTION = (MECHANICS_GENERATION >= 7)
-  # Whether turn order is recalculated after a Pokémon's Speed stat changes.
+  # 宝可梦的速度能力值发生变化后是否重新计算行动顺序。
   RECALCULATE_TURN_ORDER_AFTER_SPEED_CHANGES  = (MECHANICS_GENERATION >= 8)
-  # Whether any Pokémon (originally owned by the player or foreign) can disobey
-  # the player's commands if the Pokémon is too high a level compared to the
-  # number of Gym Badges the player has.
+  # 若宝可梦等级相对于玩家拥有的道馆徽章数量过高，
+  # 任何宝可梦（无论是玩家原本拥有的还是别人的）是否都可能不听从玩家的指令。
   ANY_HIGH_LEVEL_POKEMON_CAN_DISOBEY          = false
-  # Whether foreign Pokémon can disobey the player's commands if the Pokémon is
-  # too high a level compared to the number of Gym Badges the player has.
+  # 若宝可梦等级相对于玩家拥有的道馆徽章数量过高，
+  # 别人的宝可梦是否可能不听从玩家的指令。
   FOREIGN_HIGH_LEVEL_POKEMON_CAN_DISOBEY      = true
 
   #-----------------------------------------------------------------------------
-  # Mega Evolution.
+  # 超级进化。
   #-----------------------------------------------------------------------------
 
-  # The Game Switch which, while ON, prevents all Pokémon in battle from Mega
-  # Evolving even if they otherwise could.
+  # 当该游戏开关为ON时，战斗中所有宝可梦即使原本可以超级进化，也无法超级进化。
   NO_MEGA_EVOLUTION = 34
 
   #-----------------------------------------------------------------------------
-  # Move usage calculations.
+  # 招式使用计算。
   #-----------------------------------------------------------------------------
 
-  # Whether a move's physical/special category depends on the move itself as in
-  # newer Gens (true), or on its type as in older Gens (false).
+  # 招式的物理/特殊分类是像较新的世代那样取决于招式本身（true），
+  # 还是像较旧的世代那样取决于其属性（false）。
   MOVE_CATEGORY_PER_MOVE           = (MECHANICS_GENERATION >= 4)
-  # Whether there are unique "It's extremely effective!"/"It's mostly
-  # ineffective..." messages for 4x and 0.25x type effectiveness (true) or those
-  # effectivenesses use the broader "It's super effective!"/"It's not very
-  # effective..." messages (false).
+  # 对于4倍和0.25倍属性克制，是否有专门的“效果绝佳！”/“效果不好……”消息（true），
+  # 还是这些克制倍率使用更宽泛的“效果绝佳！”/“效果不好……”消息（false）。
   MORE_TYPE_EFFECTIVENESS_MESSAGES = (MECHANICS_GENERATION >= 9)
-  # Whether critical hits do 1.5x damage and have 4 stages (true), or they do 2x
-  # damage and have 5 stages as in Gen 5 (false). Also determines whether
-  # critical hit rate can be copied by Transform/Psych Up.
+  # 击中要害是造成1.5倍伤害且有4个等级（true），还是像第5世代那样造成2倍伤害
+  # 且有5个等级（false）。还决定击中要害率是否可以被变身/自我暗示复制。
   NEW_CRITICAL_HIT_RATE_MECHANICS  = (MECHANICS_GENERATION >= 6)
-  # Whether several effects apply relating to a Pokémon's type:
-  #   * Electric-type immunity to paralysis.
-  #   * Ghost-type immunity to being trapped.
-  #   * Grass-type immunity to powder moves and Effect Spore.
-  #   * Poison-type Pokémon can't miss when using Toxic.
+  # 是否有若干与宝可梦属性相关的效果生效：
+  #   * 电属性宝可梦免疫麻痹。
+  #   * 幽灵属性宝可梦免疫无法逃走。
+  #   * 草属性宝可梦免疫粉末类招式及孢子特性。
+  #   * 毒属性宝可梦使用剧毒时不会落空。
   MORE_TYPE_EFFECTS                = (MECHANICS_GENERATION >= 6)
-  # The minimum number of Gym Badges required to boost each stat of a player's
-  # Pokémon by 1.1x, in battle only.
+  # 使玩家的宝可梦除HP外的每项能力在战斗中提升1.1倍所需的最少道馆徽章数量。
   NUM_BADGES_BOOST_ATTACK          = (MECHANICS_GENERATION >= 4) ? 999 : 1
   NUM_BADGES_BOOST_DEFENSE         = (MECHANICS_GENERATION >= 4) ? 999 : 5
   NUM_BADGES_BOOST_SPECIAL_ATTACK  = (MECHANICS_GENERATION >= 4) ? 999 : 7
@@ -87,128 +76,111 @@ module Settings
   NUM_BADGES_BOOST_SPEED           = (MECHANICS_GENERATION >= 4) ? 999 : 3
 
   #-----------------------------------------------------------------------------
-  # Move, ability and item effects.
+  # 招式、特性与道具效果。
   #-----------------------------------------------------------------------------
 
-  # Whether a battle's default weather or default terrain can (false) or cannot
-  # (true) be overridden by an ability or move inducing another weather type.
-  # This doesn't apply to the primal weathers (harsh sun, heavy rain, strong
-  # winds), which can replace the default weather.
+  # 战斗的默认天气或默认场地是否可以（false）或不可以（true）被
+  # 引发其他天气的特性或招式覆盖。
+  # 这不适用于原始天气（大晴天、大雨、强风），它们可以替换默认天气。
   DEFAULT_WEATHER_AND_TERRAIN_CANNOT_BE_REPLACED = (MECHANICS_GENERATION >= 9)
-  # Whether the in-battle hail weather is replaced by Snowstorm (from Gen 9+)
-  # instead. Affects the weather started by the Ability Snow Warning and the
-  # default battle weather if it is hailing in the overworld.
+  # 战斗中的冰雹天气是否改为由第9世代及之后的下雪替代。
+  # 影响降雪特性引发的天气，以及主世界正在下冰雹时的默认战斗天气。
   USE_SNOWSTORM_WEATHER_INSTEAD_OF_HAIL          = (MECHANICS_GENERATION >= 9)
-  # Whether weather caused by an ability lasts 5 rounds (true) or forever (false).
+  # 由特性引起的天气是持续5回合（true）还是永远持续（false）。
   FIXED_DURATION_WEATHER_FROM_ABILITY            = (MECHANICS_GENERATION >= 6)
-  # Whether held items stolen from a wild target by a player's Pokémon using
-  # Covet/Thief go straight into the player's Bag (true) or end up being held by
-  # the Pokémon that used Covet/Thief (false).
+  # 玩家的宝可梦使用渴望/小偷从野生宝可梦身上偷到的携带道具，
+  # 是直接放入玩家的背包（true），还是最终由使用了渴望/小偷的宝可梦携带（false）。
   STOLEN_HELD_ITEMS_GO_INTO_BAG                  = (MECHANICS_GENERATION >= 9)
-  # Whether X items (X Attack, etc.) raise their stat by 2 stages (true) or 1
-  # (false).
+  # X道具（X攻击等）是提升2个能力等级（true）还是1个（false）。
   X_STAT_ITEMS_RAISE_BY_TWO_STAGES               = (MECHANICS_GENERATION >= 7)
-  # Whether some Poké Balls have catch rate multipliers from Gen 7+ (true) or
-  # from earlier generations (false).
+  # 部分精灵球的捕获率倍率是采用第7世代及之后的数值（true），
+  # 还是采用更早世代的数值（false）。
   NEW_POKE_BALL_CATCH_RATES                      = (MECHANICS_GENERATION >= 7)
-  # Whether Soul Dew powers up Psychic and Dragon-type moves by 20% (true) or
-  # raises the holder's Special Attack and Special Defense by 50% (false).
+  # 心之水滴是使超能力属性和龙属性招式的威力提高20%（true），
+  # 还是使携带者的特攻和特防提高50%（false）。
   SOUL_DEW_POWERS_UP_TYPES                       = (MECHANICS_GENERATION >= 7)
-  # Whether Greninja's Battle Bond ability makes it change into Ash-Greninja
-  # (false) or raises its Attack/Sp. Atk/Speed (true) when it knocks out a
-  # target. Either way, it only happens once per battle.
+  # 甲贺忍蛙的战斗羁绊特性在击倒目标时，是使它变为小智版甲贺忍蛙（false），
+  # 还是提升其攻击/特攻/速度（true）。无论哪种，每场战斗只发生一次。
   GRENINJA_BATTLE_BOND_RAISES_STATS              = (MECHANICS_GENERATION >= 9)
 
   #-----------------------------------------------------------------------------
-  # Affection.
+  # 友好度。
   #-----------------------------------------------------------------------------
 
-  # Whether Pokémon with high happiness will gain more Exp from battles, have a
-  # chance of avoiding/curing negative effects by themselves, resisting
-  # fainting, etc.
+  # 高亲密度的宝可梦是否会从战斗中获得更多经验值、
+  # 有几率自行避免/治愈负面效果、抵抗濒死等。
   AFFECTION_EFFECTS        = false
-  # Whether a Pokémon's happiness is limited to 179, and can only be increased
-  # further with friendship-raising berries. Related to AFFECTION_EFFECTS by
-  # default because affection effects only start applying above a happiness of
-  # 179. Also lowers the happiness evolution threshold to 160.
+  # 宝可梦的亲密度是否被限制在179，并且只能通过提升亲密度的树果
+  # 进一步提高。默认与AFFECTION_EFFECTS相关联，因为友好度效果只会在
+  # 亲密度高于179时才开始生效。还会将亲密度进化的阈值降低到160。
   APPLY_HAPPINESS_SOFT_CAP = AFFECTION_EFFECTS
 
   #-----------------------------------------------------------------------------
-  # Capturing Pokémon.
+  # 捕获宝可梦。
   #-----------------------------------------------------------------------------
 
-  # Whether it is easier for wild Pokémon below level 13 to be caught.
+  # 等级低于13的野生宝可梦是否更容易被捕获。
   CATCH_RATE_BONUS_FOR_LOW_LEVEL                      = (MECHANICS_GENERATION >= 8)
-  # If the player has fewer Gym Badges than this, the chance of catching any
-  # wild Pokémon whose level is higher than the player's Pokémon will be divided
-  # by 10. 0 means this penalty never applies. Note that this shouldn't be used
-  # with the CATCH_RATE_PENALTY_IF_POKEMON_WILL_NOT_OBEY Setting.
+  # 若玩家的道馆徽章数量少于该值，捕获任何等级高于玩家宝可梦的野生宝可梦的几率
+  # 将除以10。0表示此惩罚从不生效。注意，此设置不应与
+  # CATCH_RATE_PENALTY_IF_POKEMON_WILL_NOT_OBEY设置同时使用。
   NUM_BADGES_TO_NOT_MAKE_HIGHER_LEVEL_CAPTURES_HARDER = (MECHANICS_GENERATION == 8) ? 8 : 0
-  # If true, wild Pokémon that would disobey the player because of their level
-  # (except if it's within 5 levels of the maximum obedience level) will be
-  # harder to catch. Note that this shouldn't be used with the
-  # NUM_BADGES_TO_NOT_MAKE_HIGHER_LEVEL_CAPTURES_HARDER Setting.
+  # 若为true，因等级原因本会不听从玩家的野生宝可梦（但若在最大听话等级的5级以内除外）
+  # 将更难被捕获。注意，此设置不应与
+  # NUM_BADGES_TO_NOT_MAKE_HIGHER_LEVEL_CAPTURES_HARDER设置同时使用。
   CATCH_RATE_PENALTY_IF_POKEMON_WILL_NOT_OBEY         = (MECHANICS_GENERATION >= 9)
-  # Whether the critical capture mechanic applies. Note that its calculation is
-  # based on a total of 600+ species (i.e. that many species need to be caught
-  # to provide the greatest critical capture chance of 2.5x), and there may be
-  # fewer species in your game.
+  # 是否启用会心捕捉机制。注意，其计算基于600种以上的宝可梦总数
+  # （即需要捕获这么多物种才能达到最高的2.5倍会心捕捉几率），
+  # 而你的游戏中物种数量可能更少。
   ENABLE_CRITICAL_CAPTURES                            = (MECHANICS_GENERATION >= 5)
-  # Whether the player is asked what to do with a newly caught Pokémon if their
-  # party is full. If true, the player can toggle whether they are asked this in
-  # the Options screen.
+  # 若队伍已满，捕获新宝可梦后是否会询问玩家要如何处理它。
+  # 若为true，玩家可以在选项界面中切换是否询问此问题。
   NEW_CAPTURE_CAN_REPLACE_PARTY_MEMBER                = (MECHANICS_GENERATION >= 7)
 
   #-----------------------------------------------------------------------------
-  # Exp and EV gain.
+  # 经验值与基础点数获得。
   #-----------------------------------------------------------------------------
 
-  # Whether the Exp gained from beating a Pokémon should be scaled depending on
-  # the gainer's level.
+  # 击败宝可梦获得的经验值是否应根据获得经验者的等级进行缩放。
   SCALED_EXP_FORMULA                    = (MECHANICS_GENERATION == 5 || MECHANICS_GENERATION >= 7)
-  # Whether the Exp gained from beating a Pokémon should be divided equally
-  # between each participant (true), or whether each participant should gain
-  # that much Exp (false). This also applies to Exp gained via the Exp Share
-  # (held item version) being distributed to all Exp Share holders.
+  # 击败宝可梦获得的经验值是在每只参与者之间平均分配（true），
+  # 还是每只参与者都获得同样多的经验值（false）。这也适用于通过
+  # 学习装置（携带物品版）获得的经验值分配给所有携带学习装置的宝可梦。
   SPLIT_EXP_BETWEEN_GAINERS             = (MECHANICS_GENERATION <= 5)
-  # Whether the Exp gained from beating a Pokémon is multiplied by 1.5 if that
-  # Pokémon is owned by another trainer.
+  # 若宝可梦属于其他训练家，击败它获得的经验值是否乘以1.5。
   MORE_EXP_FROM_TRAINER_POKEMON         = (MECHANICS_GENERATION <= 6)
-  # Whether the Exp gained from beating a Pokémon is multiplied by 1.2 if that
-  # Pokémon evolves by levelling up at/above a specific level and is at/above
-  # that level.
+  # 若宝可梦在某个特定等级或以上通过升级进化，且其等级已达到或超过该等级，
+  # 击败它获得的经验值是否乘以1.2。
   MORE_EXP_AT_EVOLUTION_LEVEL_OR_HIGHER = (MECHANICS_GENERATION >= 6)
-  # Whether a Pokémon holding a Power item gains 8 (true) or 4 (false) EVs in
-  # the relevant stat.
+  # 携带力量类道具的宝可梦在对应能力上获得8点（true）还是4点（false）基础点数。
   MORE_EVS_FROM_POWER_ITEMS             = (MECHANICS_GENERATION >= 7)
-  # Whether Pokémon gain Exp for capturing a Pokémon.
+  # 捕获宝可梦是否获得经验值。
   GAIN_EXP_FOR_CAPTURE                  = (MECHANICS_GENERATION >= 6)
 
   #-----------------------------------------------------------------------------
-  # End of battle.
+  # 战斗结束。
   #-----------------------------------------------------------------------------
 
-  # Whether the Run command in trainer battles allows the player to end the
-  # battle as their loss (true) or does nothing (false).
+  # 训练家战斗中，“逃跑”指令是允许玩家以失败告终来结束战斗（true），
+  # 还是没有任何效果（false）。
   CAN_FORFEIT_TRAINER_BATTLES         = (MECHANICS_GENERATION >= 9)
-  # The Game Switch which, while ON, prevents the player from losing money if
-  # they lose a battle (they can still gain money from trainers for winning).
+  # 当该游戏开关为ON时，玩家在输掉战斗时不会损失金钱
+  # （击败训练家时仍可获得金钱）。
   NO_MONEY_LOSS                       = 33
-  # Whether held items that have been consumed (except for berries) will be
-  # recovered at the end of a battle.
+  # 已被消耗的携带道具（树果除外）是否会在战斗结束时恢复。
   RESTORE_HELD_ITEMS_AFTER_BATTLE     = (MECHANICS_GENERATION >= 9)
-  # Whether party Pokémon check if they can evolve after all battles regardless
-  # of the outcome (true), or only after battles the player won (false).
+  # 队伍中的宝可梦是否在所有战斗结束后都检查能否进化，无论战斗结果如何（true），
+  # 还是只在玩家获胜后检查（false）。
   CHECK_EVOLUTION_AFTER_ALL_BATTLES   = (MECHANICS_GENERATION >= 6)
-  # Whether fainted Pokémon can try to evolve after a battle.
+  # 濒死的宝可梦在战斗后是否可以尝试进化。
   CHECK_EVOLUTION_FOR_FAINTED_POKEMON = true
 
   #-----------------------------------------------------------------------------
-  # AI.
+  # 人工智能（AI）。
   #-----------------------------------------------------------------------------
 
-  # Whether wild Pokémon with the "Legendary", "Mythical" or "UltraBeast" flag
-  # (as defined in pokemon.txt) have a smarter AI. Their skill level is set to
-  # 32, which is a medium skill level.
+  # 拥有“Legendary”“Mythical”或“UltraBeast”标记的野生宝可梦
+  # （如pokemon.txt中所定义）是否拥有更聪明的AI。它们的技能等级设为32，
+  # 这是一个中等的技能等级。
   SMARTER_WILD_LEGENDARY_POKEMON = true
 end

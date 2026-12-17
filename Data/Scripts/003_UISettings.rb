@@ -2,97 +2,86 @@
 #
 #===============================================================================
 module Settings
-  # Whether a move's power/type/category/etc. as shown in battle, the summary
-  # screen and the Move Reminder screen will appear as their calculated values
-  # (true) or their values from the PBS file moves.txt (false). For example, if
-  # this is true, Judgment's displayed type will depend on the Plate being held
-  # by the Pokémon that knows it.
+  # 战斗中、概要界面和招式回忆界面显示的招式威力/属性/分类等，
+  # 是否显示为其计算后的数值（true），还是显示PBS文件moves.txt中的数值（false）。
+  # 例如，若此项为true，制裁光砾显示的属性将取决于学会它的宝可梦
+  # 所携带的石板。
   SHOW_MODIFIED_MOVE_PROPERTIES = false
 
   #-----------------------------------------------------------------------------
-  # Pause menu.
+  # 暂停菜单。
   #-----------------------------------------------------------------------------
 
-  # Whether "Town Map" will show as an option in the pause menu if the player
-  # has that item in the Bag and doesn't have a Pokégear.
+  # 若玩家背包中拥有城镇地图道具且没有Pokégear，
+  # 暂停菜单中是否会显示“城镇地图”选项。
   SHOW_TOWN_MAP_IN_PAUSE_MENU = true
 
   #-----------------------------------------------------------------------------
-  # Pokédex.
+  # 宝可梦图鉴。
   #-----------------------------------------------------------------------------
 
-  # Whether all forms of a given species will be immediately available to view
-  # in the Pokédex so long as that species has been seen at all (true), or
-  # whether each form needs to be seen specifically before that form appears in
-  # the Pokédex (false).
+  # 只要某个物种已被见过，该物种的所有形态是否都会立即可供在图鉴中查看（true），
+  # 还是每个形态都需要被单独见过，才会出现在图鉴中（false）。
   POKEDEX_SHOWS_ALL_FORMS       = false
-  # Whether the Forms page of the Pokédex entry lists (seen) shiny variants of
-  # the available forms.
+  # 宝可梦图鉴条目的形态页面是否会列出可用形态的异色（已见过）版本。
   SHOW_SHINY_SPRITES_IN_POKEDEX = true
 
   #-----------------------------------------------------------------------------
-  # Pokémon summary.
+  # 宝可梦概要。
   #-----------------------------------------------------------------------------
 
-  # Whether the player is allowed to rename a Pokémon while looking at its
-  # summary screen.
+  # 玩家在查看宝可梦的概要界面时，是否允许为其改名。
   ALLOW_RENAMING_POKEMON_IN_SUMMARY_SCREEN = (MECHANICS_GENERATION >= 9)
-  # Whether the player is allowed to make a Pokémon forget moves and remember
-  # moves at will while looking at its summary screen.
+  # 玩家在查看宝可梦的概要界面时，是否允许随意让其忘记和回忆招式。
   ALLOW_CHANGING_MOVES_IN_SUMMARY_SCREEN   = (MECHANICS_GENERATION >= 9)
 
   #-----------------------------------------------------------------------------
-  # Town Map.
+  # 城镇地图。
   #-----------------------------------------------------------------------------
 
-  # A set of arrays, each containing details of a graphic to be shown on the
-  # region map if appropriate. The values for each array are as follows:
-  #   * Region number.
-  #   * Game Switch; the graphic is shown if this is ON (non-wall maps only).
-  #   * X coordinate of the graphic on the map, in squares.
-  #   * Y coordinate of the graphic on the map, in squares.
-  #   * Name of the graphic, found in the Graphics/UI/Town Map folder.
-  #   * The graphic will always (true) or never (false) be shown on a wall map.
+  # 一组数组，每个数组包含一张在适当时显示在地区地图上的图像的详细信息。
+  # 每个数组的值如下：
+  #   * 地区编号。
+  #   * 游戏开关；当其为ON时显示该图像（仅非墙面地图）。
+  #   * 图像在地图上的X坐标，以格为单位。
+  #   * 图像在地图上的Y坐标，以格为单位。
+  #   * 图像名称，位于Graphics/UI/Town Map文件夹中。
+  #   * 该图像在墙面地图上始终显示（true）还是从不显示（false）。
   REGION_MAP_EXTRAS = [
     [0, 51, 16, 15, "hidden_Berth", false],
     [0, 52, 20, 14, "hidden_Faraday", false]
   ]
-  # Whether the player can use Fly while looking at the Town Map. This is only
-  # allowed if the player can use Fly normally.
+  # 玩家查看城镇地图时是否可以使用飞翔。只有玩家通常可以使用飞翔时，此功能才可用。
   CAN_FLY_FROM_TOWN_MAP               = true
-  # Whether pressing Use in the Town Map will zoom it in to 200% and show a text
-  # pane on the right showing the selected point's description. The cursor can
-  # still be moved while zoomed in.
+  # 在城镇地图中按“使用”是否会将其放大到200%，并在右侧显示一个文本框，
+  # 显示所选地点的描述。放大时仍可移动光标。
   ENABLE_TOWN_MAP_ZOOM_IN_FOR_DETAILS = true
-  # Whether points in the Town Map can be marked.
+  # 城镇地图中的地点是否可以添加标记。
   ENABLE_TOWN_MAP_MARKING             = true
 
   #-----------------------------------------------------------------------------
-  # Item storage.
+  # 道具存储。
   #-----------------------------------------------------------------------------
 
-  # Whether the player is prevented from depositing a Key Item, TM or HM into
-  # item storage.
+  # 是否阻止玩家将重要道具、招式学习器或秘传学习器存入道具存储。
   DISABLE_STORING_IMPORTANT_ITEMS = true
 
   #-----------------------------------------------------------------------------
-  # Location signpost.
+  # 地点告示牌。
   #-----------------------------------------------------------------------------
 
-  # Pairs of map IDs, where the location sign isn't shown when moving from one
-  # of the maps in a pair to the other (and vice versa). Useful for single long
-  # routes/towns that are spread over multiple maps.
-  #   e.g. [4,5,16,17,42,43] will be map pairs 4,5 and 16,17 and 42,43.
-  # Moving between two maps that have the exact same name won't show the
-  # location sign anyway, so you don't need to list those maps here.
+  # 地图ID对，当从一对地图中的一个移动到另一个时（反之亦然），不显示地点告示。
+  # 适用于分布在多张地图上的单个长路线/城镇。
+  #   例如 [4,5,16,17,42,43] 表示地图对 4,5、16,17 和 42,43。
+  # 在名称完全相同的地图之间移动时本来就不会显示地点告示，
+  # 因此无需在此列出那些地图。
   NO_LOCATION_SIGNS = []
-  # The filename of a location sign graphic to be used if the map metadata for a
-  # map doesn't define one. Make this nil to use the default menu windowskin.
+  # 若地图元数据未定义地点告示图像，则使用的地点告示图像文件名。
+  # 将其设为nil以使用默认的菜单窗口皮肤。
   DEFAULT_LOCATION_SIGN_GRAPHIC = "Pt default"
-  # Assigns location sign graphics to text styles (numbers). These are used in
-  # class LocationWindow to display the text appropriately for the graphic being
-  # used. Style :none is reserved for the "no graphic" style. A filename may
-  # instead be an array of [filename, text base color, text shadow color].
+  # 将地点告示图像分配给文本样式（编号）。这些样式在LocationWindow类中用于
+  # 根据所用的图像适当地显示文本。样式:none保留给“无图像”样式。
+  # 文件名也可以改为[文件名, 文本基础颜色, 文本阴影颜色]的数组。
   LOCATION_SIGN_GRAPHIC_STYLES = {
     :dp       => [["DP", Color.new(72, 80, 72), Color.new(144, 160, 160)]],
     :hgss     => [["HGSS cave",    Color.new(232, 232, 232), Color.new(120, 144, 160)],
@@ -109,15 +98,14 @@ module Settings
   }
 
   #-----------------------------------------------------------------------------
-  # Messages.
+  # 消息。
   #-----------------------------------------------------------------------------
 
-  # Whether the messages in a phone call with a trainer are colored blue or red
-  # depending on that trainer's gender. Note that this doesn't apply to contacts
-  # whose phone calls are in a Common Event; they will need to be colored
-  # manually in their Common Events (if relevant).
+  # 与训练家通电话时的消息是否根据该训练家的性别显示为蓝色或红色。
+  # 注意，这不适用于通话内容位于公共事件中的联系人；如有需要，
+  # 必须在他们的公共事件中手动设置颜色。
   COLOR_PHONE_CALL_MESSAGES_BY_CONTACT_GENDER = true
-  # Available speech frames. These are graphic files in "Graphics/Windowskins/".
+  # 可用的对话窗口皮肤。这些是"Graphics/Windowskins/"中的图像文件。
   SPEECH_WINDOWSKINS = [
     "speech hgss 1",
     "speech hgss 2",
@@ -141,7 +129,7 @@ module Settings
     "speech hgss 20",
     "speech pl 18"
   ]
-  # Available menu frames. These are graphic files in "Graphics/Windowskins/".
+  # 可用的菜单窗口皮肤。这些是"Graphics/Windowskins/"中的图像文件。
   MENU_WINDOWSKINS = [
     "choice 1",
     "choice 2",
