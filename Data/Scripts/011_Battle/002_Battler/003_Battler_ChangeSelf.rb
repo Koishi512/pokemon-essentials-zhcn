@@ -80,12 +80,12 @@ class Battle::Battler
     end
     @battle.visuals.pbForceBattlerInvisibility(@index, false)
     if @effects[PBEffects::Commanding] >= 0
+      @battle.battlers[@effects[PBEffects::Commanding]].effects[PBEffects::CommandedBy] = -2
       @effects[PBEffects::Commanding] = -1
-      @battle.battlers[@effects[PBEffects::Commanding]].effects[PBEffects::CommandedBy] = -1
     elsif @effects[PBEffects::CommandedBy] >= 0
       @battle.visuals.pbForceBattlerInvisibility(@effects[PBEffects::CommandedBy], false)
-      @effects[PBEffects::CommandedBy] = -1
       @battle.battlers[@effects[PBEffects::CommandedBy]].effects[PBEffects::Commanding] = -1
+      @effects[PBEffects::CommandedBy] = -1
     end
     @battle.pbDisplayBrief(_INTL("{1}倒下了！", pbThis)) if showMessage
     PBDebug.log("[Pokémon fainted] #{pbThis} (#{@index})") if !showMessage

@@ -2383,7 +2383,6 @@ Generation = 8
 [PUMPKABOO,1]
 FormName = 普通尺寸
 BaseStats = 49,66,70,51,44,55
-HiddenAbilities = INSOMNIA
 Height = 0.4
 Weight = 5.0
 Pokedex = 在这个世界游荡的灵魂会被装到南瓜精的身体里，启程前往另一个世界。
@@ -2398,7 +2397,6 @@ Pokedex = 大尺寸的南瓜精喜欢把大人的灵魂带往另一个世界。
 [PUMPKABOO,3]
 FormName = 特大尺寸
 BaseStats = 59,66,70,41,44,55
-HiddenAbilities = INSOMNIA
 Height = 0.8
 Weight = 15.0
 Pokedex = 据说是因为生活在游荡的灵魂特别多的地方，所以身体变得特别大。
@@ -2409,7 +2407,6 @@ WildItemRare = MIRACLESEED
 [GOURGEIST,1]
 FormName = 普通尺寸
 BaseStats = 65,90,122,84,58,75
-HiddenAbilities = INSOMNIA
 Height = 0.9
 Weight = 12.5
 Pokedex = 深夜时分，它身体里发出的诡异叫声似乎是死者在另一个世界里的痛苦哭声。
@@ -2424,7 +2421,6 @@ Pokedex = 大尺寸的南瓜怪人会扮成大人，牵起小孩子的手把他�
 [GOURGEIST,3]
 FormName = 特大尺寸
 BaseStats = 85,100,122,54,58,75
-HiddenAbilities = INSOMNIA
 Height = 1.7
 Weight = 39.0
 Pokedex = 特大尺寸的南瓜怪人不管对方是谁，都会强行把他们带往那一个世界。
