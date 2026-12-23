@@ -528,7 +528,7 @@ module GameData
         :emit_zoom_x_range       => _INTL("缩放X±%"),
         :emit_zoom_y_range       => _INTL("缩放 Y ±%"),
         :emit_angle_offset       => _INTL("角度 +"),
-        :emit_opacity_multiplier => _INTL("不透明度×%")
+        :emit_opacity_multiplier => _INTL("不透明度×%"),
         # Extra particle properties for emitted particles. (Radii used by :helix/
         # :polar emitter types.)
         :spawn_x_offset          => _INTL("生成 X ±"),

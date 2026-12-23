@@ -146,7 +146,7 @@ module GameData
         ["Flags",             StringListProperty,                 _INTL("用于区分此物种与其他物种的词语/短语。")],
         ["WildItemCommon",    GameDataPoolProperty.new(:Item),    _INTL("野生宝可梦持有此道具的常见程度。")],
         ["WildItemUncommon",  GameDataPoolProperty.new(:Item),    _INTL("野生宝可梦持有此道具的不常见程度。")],
-        ["WildItemRare",      GameDataPoolProperty.new(:Item),    _INTL("野生宝可梦持有此道具的稀有程度。")]
+        ["WildItemRare",      GameDataPoolProperty.new(:Item),    _INTL("野生宝可梦持有此道具的稀有程度。")],
         ["Evolutions",        EvolutionsProperty.new,             _INTL("此物种的进化路径。")]
       ]
     end

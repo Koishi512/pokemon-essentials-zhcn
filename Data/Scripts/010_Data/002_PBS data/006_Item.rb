@@ -88,7 +88,7 @@ module GameData
         ["BPPrice",           LimitProperty.new(Settings::MAX_BATTLE_POINTS), _INTL("道具以战斗点数 (BP) 的购买价格。")],
         ["FieldUse",          EnumProperty.new(field_use_array),       _INTL("道具在战斗外的使用方式")],
         ["BattleUse",         EnumProperty.new(battle_use_array),      _INTL("道具在战斗中的使用方式")],
-        ["Flags",             StringListProperty,                      _INTL("可用于分组某些类型道具的词语/短语。")]
+        ["Flags",             StringListProperty,                      _INTL("可用于分组某些类型道具的词语/短语。")],
         ["Consumable",        BooleanProperty,                         _INTL("道具在使用后是否消耗。")],
         ["ShowQuantity",      BooleanProperty,                         _INTL("背包是否显示该道具的数量。")],
         ["Move",              MoveProperty,                            _INTL("由该HM、TM或TR教授的招式。")],
@@ -175,7 +175,6 @@ module GameData
     def display_name
       ret = name
       if is_machine?
-        machine = @move
         ret = sprintf("%s %s", ret, GameData::Move.get(@move).name)
       end
       return ret
