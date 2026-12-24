@@ -226,7 +226,7 @@ class Debug::PBSEditor::TownMap < Debug::EditorBase
     return {
       :item_list         => _INTL("地区"),
       :display_options   => _INTL("游戏开关"),
-      :region_properties => _INTL("区域属性"),
+      :region_properties => _INTL("地区属性"),
       :point_properties  => _INTL("点属性")
     }
   end
@@ -723,7 +723,7 @@ end
 #
 #===============================================================================
 MenuHandlers.add(:debug_menu, :edit_pbs_town_map, {
-  "name"        => _INTL("编辑 town_map.txt"),
+  "name"        => _INTL("编辑town_map.txt"),
   "parent"      => :new_pbs_editors_menu,
   "description" => _INTL("编辑城镇地图的内容。"),
   "effect"      => proc {

@@ -3,9 +3,9 @@
 #       to edit.
 #===============================================================================
 MenuHandlers.add(:debug_menu, :new_pbs_editors_menu, {
-  "name"        => _INTL("New PBS file editors..."),
+  "name"        => _INTL("新PBS编辑器……"),
   "parent"      => :main,
-  "description" => _INTL("Edit information in the PBS files.")
+  "description" => _INTL("编辑PBS文件内的信息。")
 })
 
 #===============================================================================

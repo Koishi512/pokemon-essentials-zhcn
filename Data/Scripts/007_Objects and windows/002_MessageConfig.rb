@@ -15,15 +15,15 @@ module MessageConfig
   LIGHT_FEMALE_TEXT_MAIN_COLOR   = Color.new(248, 128, 160)   # Used by message tag "\r"
   LIGHT_FEMALE_TEXT_SHADOW_COLOR = Color.new(88, 80, 72)
 
-  FONT_NAME                = "Power Green"
-  FONT_SIZE                = 32
-  FONT_Y_OFFSET            = 8
-  SMALL_FONT_NAME          = "Power Green Small"
-  SMALL_FONT_SIZE          = 26
-  SMALL_FONT_Y_OFFSET      = 8
-  NARROW_FONT_NAME         = "Power Green Narrow"
-  NARROW_FONT_SIZE         = 32
-  NARROW_FONT_Y_OFFSET     = 8
+  FONT_NAME                = "FusionPixelMonoPatched"
+  FONT_SIZE                = 24
+  FONT_Y_OFFSET            = 4
+  SMALL_FONT_NAME          = "FusionPixelMono10px"
+  SMALL_FONT_SIZE          = 20
+  SMALL_FONT_Y_OFFSET      = 4
+  NARROW_FONT_NAME         = "FusionPixelMono10px"
+  NARROW_FONT_SIZE         = 20
+  NARROW_FONT_Y_OFFSET     = 4
   # 0 = Pause cursor is displayed at end of text
   # 1 = Pause cursor is displayed at bottom right
   # 2 = Pause cursor is displayed at lower middle side

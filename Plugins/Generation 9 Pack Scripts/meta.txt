@@ -1,0 +1,6 @@
+Name = Generation 9 Pack
+Version = 1.0
+Essentials = 22
+Website = https://www.eeveeexpo.com/resources/2056/
+Credits = Caruban
+

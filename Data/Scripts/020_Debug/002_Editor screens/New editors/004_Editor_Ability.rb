@@ -51,13 +51,13 @@ class Debug::PBSEditor::Ability < Debug::EditorBase
   #-----------------------------------------------------------------------------
 
   def editor_name
-    return _INTL("Ability Editor")
+    return _INTL("特性编辑器")
   end
 
   def headers
     return {
-      :item_list  => _INTL("Abilities"),
-      :properties => _INTL("Ability properties")
+      :item_list  => _INTL("特性"),
+      :properties => _INTL("特性属性")
     }
   end
 
@@ -85,9 +85,9 @@ end
 #
 #===============================================================================
 MenuHandlers.add(:debug_menu, :edit_pbs_ability, {
-  "name"        => _INTL("Edit abilities.txt"),
+  "name"        => _INTL("编辑abilities.txt"),
   "parent"      => :new_pbs_editors_menu,
-  "description" => _INTL("Edit the defined Abilities."),
+  "description" => _INTL("编辑定义的特性。"),
   "effect"      => proc {
     pbBGMStop
     pbSetResizeFactor(1)
