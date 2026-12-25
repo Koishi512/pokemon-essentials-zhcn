@@ -1,37 +1,37 @@
 ################################################################################
 # 
-# New GameData::Status additions.
+# GameData::Status 的新增内容。
 # 
 ################################################################################
 #-------------------------------------------------------------------------------
-# Drowsy
+# 瞌睡
 #-------------------------------------------------------------------------------
-# This status has the following effects:
-#  -The user has a 33% chance to be unable to act each turn. 66% in Snow/Hail.
-#  -The user takes 33% more damage while Drowsy.
-#  -Drowziness may end naturally after 2-3 turns.
-#  -Drowsiness may end early if a move with the "ElectrocutesUser" flag is used on or by the user.
-#  -Is applied/blocked/healed/reduced in duration by the same things that interact with the Sleep status.
+# 此状态具有以下效果：
+#  -每回合有33%的概率无法行动。下雪/冰雹天气下为66%。
+#  -处于瞌睡状态时，受到的伤害增加33%。
+#  -瞌睡可能会在2～3回合后自然结束。
+#  -若带有“ElectrocutesUser”标记的招式由使用者使出或对使用者使出，瞌睡可能会提前结束。
+#  -与睡眠状态互动的效果同样会施加/阻挡/治愈/缩短该状态。
 #-------------------------------------------------------------------------------
 GameData::Status.register({
   :id            => :DROWSY,
-  :name          => _INTL("Drowsy"),
+  :name          => _INTL("瞌睡"),
   :animation     => "Drowsy",
   :icon_position => 5
 })
 
 #-------------------------------------------------------------------------------
-# Frostbite
+# 冻伤
 #-------------------------------------------------------------------------------
-# This has the following effects:
-#  -The user takes damage at the end of each round equal to 1/16th their max HP.
-#  -Damage dealt by the user's special attacks is halved.
-#  -Frostbite may end early if a move with the "ThawsUser" flag is used on or by the user.
-#  -Is applied/blocked/healed by the same things that interact with the Frozen status.
+# 此状态具有以下效果：
+#  -每回合结束时，受到相当于最大HP 1/16的伤害。
+#  -使用者特殊招式造成的伤害减半。
+#  -若带有“ThawsUser”标记的招式由使用者使出或对使用者使出，冻伤可能会提前结束。
+#  -与冰冻状态互动的效果同样会施加/阻挡/治愈该状态。
 #-------------------------------------------------------------------------------
 GameData::Status.register({
   :id            => :FROSTBITE,
-  :name          => _INTL("Frostbite"),
+  :name          => _INTL("冻伤"),
   :animation     => "Frostbite",
   :icon_position => 6
 })

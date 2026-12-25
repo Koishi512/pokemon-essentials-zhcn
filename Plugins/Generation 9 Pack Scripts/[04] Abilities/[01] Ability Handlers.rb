@@ -1,7 +1,7 @@
 #===============================================================================
-# Insomnia, Vital Spirit
+# 不眠、干劲
 #===============================================================================
-# Adds Drowsy as a status that may be healed.
+# 添加可被治愈的瞌睡状态。
 #-------------------------------------------------------------------------------
 Battle::AbilityEffects::StatusImmunity.add(:INSOMNIA,
   proc { |ability, battler, status|
@@ -29,8 +29,8 @@ Battle::AbilityEffects::StatusCure.add(:INSOMNIA,
     battler.pbCureStatus(Battle::Visuals::USE_ABILITY_SPLASH)
     if !Battle::Visuals::USE_ABILITY_SPLASH
       case oldStatus
-      when :SLEEP  then msg = _INTL("{1} {2} woke it up!", battler.pbOfThis, battler.abilityName)
-      when :DROWSY then msg = _INTL("{1} {2} made it alert again!", battler.pbOfThis, battler.abilityName)
+      when :SLEEP  then msg = _INTL("{1}{2}让自己醒过来了！", battler.pbOfThis, battler.abilityName)
+      when :DROWSY then msg = _INTL("{1}{2}让自己清醒过来了！", battler.pbOfThis, battler.abilityName)
       end
       battler.battle.pbDisplay(msg)
     end
@@ -42,9 +42,9 @@ Battle::AbilityEffects::StatusCure.copy(:INSOMNIA, :VITALSPIRIT)
 
 
 #===============================================================================
-# Magma Armor
+# 熔岩铠甲
 #===============================================================================
-# Adds Frostbite as a status that may be healed.
+# 添加可被治愈的冻伤状态。
 #-------------------------------------------------------------------------------
 Battle::AbilityEffects::StatusImmunity.add(:MAGMAARMOR,
   proc { |ability, battler, status|
@@ -60,8 +60,8 @@ Battle::AbilityEffects::StatusCure.add(:MAGMAARMOR,
     battler.pbCureStatus(Battle::Visuals::USE_ABILITY_SPLASH)
     if !Battle::Visuals::USE_ABILITY_SPLASH
       case oldStatus
-      when :FROZEN    then msg = _INTL("{1} {2} defrosted it!", battler.pbOfThis, battler.abilityName)
-      when :FROSTBITE then msg = _INTL("{1} {2} healed its frostbite!", battler.pbOfThis, battler.abilityName)
+      when :FROZEN    then msg = _INTL("{1}{2}治愈了冰冻状态！", battler.pbOfThis, battler.abilityName)
+      when :FROSTBITE then msg = _INTL("{1}{2}治愈了冻伤状态！", battler.pbOfThis, battler.abilityName)
       end
       battler.battle.pbDisplay(msg)
     end
@@ -78,9 +78,9 @@ Battle::AbilityEffects::OnSwitchOut.add(:MAGMAARMOR,
 )
 
 #===============================================================================
-# Healer
+# 治愈之心
 #===============================================================================
-# Adds Drowsy/Frostbite as statuses that may be healed.
+# 添加可被治愈的瞌睡/冻伤状态。
 #-------------------------------------------------------------------------------
 Battle::AbilityEffects::EndOfRoundHealing.add(:HEALER,
   proc { |ability, battler, battle|
@@ -96,19 +96,19 @@ Battle::AbilityEffects::EndOfRoundHealing.add(:HEALER,
       next if Battle::Visuals::USE_ABILITY_SPLASH
       case old_status
       when :SLEEP
-        battle.pbDisplay(_INTL("{1} {2} woke its partner up!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}让队友醒过来了！", battler.pbOfThis, battler.abilityName))
       when :POISON
-        battle.pbDisplay(_INTL("{1} {2} cured its partner's poison!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了队友的中毒！", battler.pbOfThis, battler.abilityName))
       when :BURN
-        battle.pbDisplay(_INTL("{1} {2} healed its partner's burn!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了队友的灼伤！", battler.pbOfThis, battler.abilityName))
       when :PARALYSIS
-        battle.pbDisplay(_INTL("{1} {2} cured its partner's paralysis!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了队友的麻痹！", battler.pbOfThis, battler.abilityName))
       when :FROZEN
-        battle.pbDisplay(_INTL("{1} {2} defrosted its partner!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了队友的冰冻！", battler.pbOfThis, battler.abilityName))
       when :DROWSY
-        battle.pbDisplay(_INTL("{1} {2} made its partner alert again!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}让队友清醒过来了！", battler.pbOfThis, battler.abilityName))
       when :FROSTBITE
-        battle.pbDisplay(_INTL("{1} {2} healed its partner's frostbite!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了队友的冻伤！", battler.pbOfThis, battler.abilityName))
       end
     end
     battle.pbHideAbilitySplash(battler) if showing_splash
@@ -116,9 +116,9 @@ Battle::AbilityEffects::EndOfRoundHealing.add(:HEALER,
 )
 
 #===============================================================================
-# Hydration
+# 湿润之躯
 #===============================================================================
-# Adds Drowsy/Frostbite as statuses that may be healed.
+# 添加可被治愈的瞌睡/冻伤状态。
 #-------------------------------------------------------------------------------
 Battle::AbilityEffects::EndOfRoundHealing.add(:HYDRATION,
   proc { |ability, battler, battle|
@@ -130,19 +130,19 @@ Battle::AbilityEffects::EndOfRoundHealing.add(:HYDRATION,
     if !Battle::Visuals::USE_ABILITY_SPLASH
       case oldStatus
       when :SLEEP
-        battle.pbDisplay(_INTL("{1} {2} woke it up!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}让自己醒过来了！", battler.pbOfThis, battler.abilityName))
       when :POISON
-        battle.pbDisplay(_INTL("{1} {2} cured its poison!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了中毒！", battler.pbOfThis, battler.abilityName))
       when :BURN
-        battle.pbDisplay(_INTL("{1} {2} healed its burn!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了灼伤！", battler.pbOfThis, battler.abilityName))
       when :PARALYSIS
-        battle.pbDisplay(_INTL("{1} {2} cured its paralysis!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了麻痹！", battler.pbOfThis, battler.abilityName))
       when :FROZEN
-        battle.pbDisplay(_INTL("{1} {2} defrosted it!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了冰冻状态！", battler.pbOfThis, battler.abilityName))
       when :DROWSY
-        battle.pbDisplay(_INTL("{1} {2} made its partner alert again!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}让自己清醒过来了！", battler.pbOfThis, battler.abilityName))
       when :FROSTBITE
-        battle.pbDisplay(_INTL("{1} {2} healed its partner's frostbite!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了冻伤状态！", battler.pbOfThis, battler.abilityName))
       end
     end
     battle.pbHideAbilitySplash(battler)
@@ -150,9 +150,9 @@ Battle::AbilityEffects::EndOfRoundHealing.add(:HYDRATION,
 )
 
 #===============================================================================
-# Shed Skin
+# 蜕皮
 #===============================================================================
-# Adds Drowsy/Frostbite as statuses that may be healed.
+# 添加可被治愈的瞌睡/冻伤状态。
 #-------------------------------------------------------------------------------
 Battle::AbilityEffects::EndOfRoundHealing.add(:SHEDSKIN,
   proc { |ability, battler, battle|
@@ -164,19 +164,19 @@ Battle::AbilityEffects::EndOfRoundHealing.add(:SHEDSKIN,
     if !Battle::Visuals::USE_ABILITY_SPLASH
       case oldStatus
       when :SLEEP
-        battle.pbDisplay(_INTL("{1} {2} woke it up!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}让自己醒过来了！", battler.pbOfThis, battler.abilityName))
       when :POISON
-        battle.pbDisplay(_INTL("{1} {2} cured its poison!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了中毒！", battler.pbOfThis, battler.abilityName))
       when :BURN
-        battle.pbDisplay(_INTL("{1} {2} healed its burn!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了灼伤！", battler.pbOfThis, battler.abilityName))
       when :PARALYSIS
-        battle.pbDisplay(_INTL("{1} {2} cured its paralysis!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了麻痹！", battler.pbOfThis, battler.abilityName))
       when :FROZEN
-        battle.pbDisplay(_INTL("{1} {2} defrosted it!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了冰冻状态！", battler.pbOfThis, battler.abilityName))
       when :DROWSY
-        battle.pbDisplay(_INTL("{1} {2} made its partner alert again!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}让自己清醒过来了！", battler.pbOfThis, battler.abilityName))
       when :FROSTBITE
-        battle.pbDisplay(_INTL("{1} {2} healed its partner's frostbite!", battler.pbOfThis, battler.abilityName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了冻伤状态！", battler.pbOfThis, battler.abilityName))
       end
     end
     battle.pbHideAbilitySplash(battler)

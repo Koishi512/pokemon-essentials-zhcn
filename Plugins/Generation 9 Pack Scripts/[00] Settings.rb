@@ -1,63 +1,63 @@
 module Settings
   #=============================================================================
-  # Hailstorm
+  # 冰雹
   #=============================================================================
-  # Raise Ice-type defense by 50% on hail
+  # 冰雹天气时，冰属性宝可梦的防御提高50%
   #-----------------------------------------------------------------------------
-  # Note: In Snowstorm/Hail, the odds of inflicting the Frostbite 
-  # status is doubled if a move is capable of inflicting Frostbite. Pokemon with
-  # the Drowsy status are also twice as likely to be unable to act each turn.
+  # 注：在下雪/冰雹天气下，如果招式能够造成冻伤，
+  # 其造成冻伤状态的概率会翻倍。处于瞌睡状态的宝可梦
+  # 每回合无法行动的概率也会翻倍。
   #-----------------------------------------------------------------------------
   RAISE_ICE_TYPE_DEFENSE_ON_HAIL = false
   
   #=============================================================================
-  # Status Settings (Drowsy/Frostbite)
+  # 异常状态设置（瞌睡/冻伤）
   #=============================================================================
-  # When true, effects that would normally check for or inflict Sleep/Freeze
-  # will call the Drowsy/Frostbite statuses instead. If false, they will be
-  # treated as separate status conditions.
+  # 为true时，原本会检查或造成睡眠/冰冻的效果将改为
+  # 调用瞌睡/冻伤状态。为false时，它们会被视为
+  # 独立的异常状态。
   #-----------------------------------------------------------------------------
   SLEEP_EFFECTS_CAUSE_DROWSY     = false
   FREEZE_EFFECTS_CAUSE_FROSTBITE = false
   #-----------------------------------------------------------------------------
-  # When true, Sleep/Drowsy can be cured by getting hit from electrocute moves.
-  # (Spark, Volt Tackle, and Wild Charge)
+  # 为true时，受到电击类招式（电光、伏特攻击和疯狂伏特）
+  # 攻击可以治愈睡眠/瞌睡状态。
   #-----------------------------------------------------------------------------
   ELECTROCUTE_MOVES_CURE_TARGET_SLEEP = false
   
   #=============================================================================
-  # Hidden Power Move Settings
+  # 觉醒力量招式设置
   #=============================================================================
-  # When true, hidden move type determined similar to Judgement with Legend Plate.
+  # 为true时，觉醒力量的属性会像携带传说石板的制裁光砾一样确定。
   #-----------------------------------------------------------------------------
   HIDDEN_POWER_USE_PLA_MECHANICS = false
 
   #=============================================================================
-  # TradeItem Evolution
+  # 通信交换进化道具
   #=============================================================================
-  # When true, held item that used to evolve Pokemon through trade can be used 
-  # directly without trade to evolve the Pokemon. (PLA)
+  # 为true时，原本需要通过通信交换进化的携带道具，
+  # 可以不进行交换直接使用来让宝可梦进化。（传说阿尔宙斯）
   #-----------------------------------------------------------------------------
   TRADE_ITEM_CAN_BE_USED_DIRECTLY = true
 
   #=============================================================================
-  # Champions Settings
+  # 冠军设置
   #=============================================================================
-  # When true, makes status, abilities, and moves function like in Pokemon Champions.
+  # 为true时，异常状态、特性和招式会按照《宝可梦冠军》的规则运作。
   #-----------------------------------------------------------------------------
-  # Updated Effects:
-  # -Freeze last up to 3 turns and 25% chance getting thaws.
-  # -12.5% Fully Paralysis chances.
-  # -Sleep last up to 2 turn, 1/3 chance to wake up at the 2nd turn.
-  # -Healer ability 50% chance cures allies status condition
-  # -Unseen Fist and Piercing Drill makes a quarter of damage from contact moves againts protections
-  # -Unselectable Fake Out and First Impression after the first turn of the pokemon on the field
-  # -0% chances of frozen by Freeze-Dry
-  # -Toxic Thread lowers speed stat by 2 stages
-  # -Salt Cure inflicted 1/16 or 1/8 (water and/or steel-type) of its maximum HP at the end of each turn
-  # -Fainted Pokemon keep their mega and primal form
-  # -Pokemon with Stalwart ability ignores the effects of targets' subtitutes
-  # -Toxic Boost ability boosts attack by 2 times while poisoned
+  # 已更新的效果：
+  # -冰冻最多持续3回合，每回合有25%的概率解冻。
+  # -完全麻痹的概率为12.5%。
+  # -睡眠最多持续2回合，第2回合有1/3的概率醒来。
+  # -治愈之心特性有50%的概率治愈队友的异常状态。
+  # -无形拳和贯穿钻使对守住状态的接触类招式造成四分之一伤害。
+  # -宝可梦出场后的第二回合起，无法选择击掌奇袭和迎头一击。
+  # -冷冻干燥造成冰冻的概率为0%。
+  # -毒丝使速度降低2级。
+  # -盐腌每回合结束时造成最大HP的1/16或1/8（水属性和/或钢属性）的伤害。
+  # -濒死的宝可梦会保留超级进化与原始回归后的形态。
+  # -拥有坚毅特性的宝可梦会无视目标的替身效果。
+  # -中毒激升特性在中毒状态下会将攻击提高至2倍。
   #-----------------------------------------------------------------------------
   CHAMPIONS_MECHANICS = true
 end

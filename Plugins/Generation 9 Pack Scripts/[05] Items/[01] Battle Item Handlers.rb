@@ -1,5 +1,5 @@
 ################################################################################
-# New item losability.
+# 新增道具是否可失去的判定。
 ################################################################################
 module GameData
   class Item
@@ -15,9 +15,9 @@ module GameData
 end
 
 #===============================================================================
-# Aspear Berry
+# 利木果
 #===============================================================================
-# Adds Frostbite as a status that may be healed.
+# 添加可被治愈的冻伤状态。
 #-------------------------------------------------------------------------------
 Battle::ItemEffects::StatusCure.add(:ASPEARBERRY,
   proc { |item, battler, battle, forced|
@@ -27,8 +27,8 @@ Battle::ItemEffects::StatusCure.add(:ASPEARBERRY,
     PBDebug.log("[Item triggered] #{battler.pbOfThis} #{itemName}") if forced
     battle.pbCommonAnimation("EatBerry", battler) if !forced
     case battler.status
-    when :FROZEN    then msg = _INTL("{1} {2} defrosted it!", battler.pbOfThis, itemName)
-    when :FROSTBITE then msg = _INTL("{1} {2} healed its frostbite!", battler.pbOfThis, itemName)
+    when :FROZEN    then msg = _INTL("{1}{2}治愈了冰冻状态！", battler.pbOfThis, itemName)
+    when :FROSTBITE then msg = _INTL("{1}{2}治愈了冻伤状态！", battler.pbOfThis, itemName)
     end
     battler.pbCureStatus(forced)
     battle.pbDisplay(msg) if !forced
@@ -37,9 +37,9 @@ Battle::ItemEffects::StatusCure.add(:ASPEARBERRY,
 )
 
 #===============================================================================
-# Chesto Berry
+# 零余果
 #===============================================================================
-# Adds Drowsiness as a status that may be healed.
+# 添加可被治愈的瞌睡状态。
 #-------------------------------------------------------------------------------
 Battle::ItemEffects::StatusCure.add(:CHESTOBERRY,
   proc { |item, battler, battle, forced|
@@ -49,8 +49,8 @@ Battle::ItemEffects::StatusCure.add(:CHESTOBERRY,
     PBDebug.log("[Item triggered] #{battler.pbOfThis} #{itemName}") if forced
     battle.pbCommonAnimation("EatBerry", battler) if !forced
     case battler.status
-    when :SLEEP  then msg = _INTL("{1} {2} woke it up!", battler.pbOfThis, itemName)
-    when :DROWSY then msg = _INTL("{1} {2} made it alert again!", battler.pbOfThis, itemName)
+    when :SLEEP  then msg = _INTL("{1}{2}让自己醒过来了！", battler.pbOfThis, itemName)
+    when :DROWSY then msg = _INTL("{1}{2}让自己清醒过来了！", battler.pbOfThis, itemName)
     end
     battler.pbCureStatus(forced)
     battle.pbDisplay(msg) if !forced
@@ -59,9 +59,9 @@ Battle::ItemEffects::StatusCure.add(:CHESTOBERRY,
 )
 
 #===============================================================================
-# Lum Berry
+# 木子果
 #===============================================================================
-# Adds Drowsy/Frostbite as statuses that may be healed.
+# 添加可被治愈的瞌睡/冻伤状态。
 #-------------------------------------------------------------------------------
 Battle::ItemEffects::StatusCure.add(:LUMBERRY,
   proc { |item, battler, battle, forced|
@@ -76,26 +76,26 @@ Battle::ItemEffects::StatusCure.add(:LUMBERRY,
     battler.pbCureStatus(forced)
     battler.pbCureConfusion
     if forced
-      battle.pbDisplay(_INTL("{1} snapped out of its confusion.", battler.pbThis)) if oldConfusion
+      battle.pbDisplay(_INTL("{1}的混乱解除了！", battler.pbThis)) if oldConfusion
     else
       case oldStatus
       when :SLEEP
-        battle.pbDisplay(_INTL("{1} {2} woke it up!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}让自己醒过来了！", battler.pbOfThis, itemName))
       when :POISON
-        battle.pbDisplay(_INTL("{1} {2} cured its poisoning!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了中毒状态！", battler.pbOfThis, itemName))
       when :BURN
-        battle.pbDisplay(_INTL("{1} {2} healed its burn!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了烧伤状态！", battler.pbOfThis, itemName))
       when :PARALYSIS
-        battle.pbDisplay(_INTL("{1} {2} cured its paralysis!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了麻痹状态！", battler.pbOfThis, itemName))
       when :FROZEN
-        battle.pbDisplay(_INTL("{1} {2} defrosted it!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了冰冻状态！", battler.pbOfThis, itemName))
       when :DROWSY
-        battle.pbDisplay(_INTL("{1} {2} made it alert again!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}让自己清醒过来了！", battler.pbOfThis, itemName))
       when :FROSTBITE
-        battle.pbDisplay(_INTL("{1} {2} healed its frostbite!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}治愈了冻伤状态！", battler.pbOfThis, itemName))
       end
       if oldConfusion
-        battle.pbDisplay(_INTL("{1} {2} snapped it out of its confusion!", battler.pbOfThis, itemName))
+        battle.pbDisplay(_INTL("{1}{2}摆脱了混乱状态！", battler.pbOfThis, itemName))
       end
     end
     next true
@@ -103,17 +103,17 @@ Battle::ItemEffects::StatusCure.add(:LUMBERRY,
 )
 
 #===============================================================================
-# Blank Plate
+# 空白石板
 #===============================================================================
 Battle::ItemEffects::DamageCalcFromUser.copy(:SILKSCARF, :BLANKPLATE)
 
 #===============================================================================
-# Hopo Berry
+# 花啤果
 #===============================================================================
 Battle::ItemEffects::OnEndOfUsingMove.copy(:LEPPABERRY, :HOPOBERRY)
 
 ################################################################################
-# New Poke Ball handlers.
+# 新增精灵球处理器。
 ################################################################################
 Battle::PokeBallEffects::ModifyCatchRate.add(:HISUIANPOKEBALL, proc { |ball, catchRate, battle, battler|
   next catchRate * 0.75

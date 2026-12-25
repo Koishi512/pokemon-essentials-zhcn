@@ -1,5 +1,5 @@
 #===============================================================================
-# Drowses the target.
+# 使目标陷入瞌睡。
 #===============================================================================
 Battle::AI::Handlers::MoveFailureAgainstTargetCheck.add("DrowseTarget",
   proc { |move, user, target, ai, battle|
@@ -9,19 +9,19 @@ Battle::AI::Handlers::MoveFailureAgainstTargetCheck.add("DrowseTarget",
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("DrowseTarget",
   proc { |score, move, user, target, ai, battle|
     useless_score = (move.statusMove?) ? Battle::AI::MOVE_USELESS_SCORE : score
-    next useless_score if target.effects[PBEffects::Yawn] > 0   # Target is going to fall asleep anyway
-    # No score modifier if the sleep will be removed immediately
+    next useless_score if target.effects[PBEffects::Yawn] > 0   # 目标反正都会陷入睡眠
+    # 若睡眠会立即被解除，则不修改评分
     next useless_score if target.has_active_item?([:CHESTOBERRY, :LUMBERRY])
     next useless_score if target.faster_than?(user) &&
                           target.has_active_ability?(:HYDRATION) &&
                           [:Rain, :HeavyRain].include?(target.battler.effectiveWeather)
     if target.battler.pbCanDrowse?(user.battler, false, move.move)
       add_effect = move.get_score_change_for_additional_effect(user, target)
-      next useless_score if add_effect == -999   # Additional effect will be negated
+      next useless_score if add_effect == -999   # 追加效果会被无效化
       score += add_effect
-      # Inherent preference
+      # 固有优先度
       score += 15
-      # Prefer if the user or an ally has a move/ability that is better if the target is asleep
+      # 若使用者或队友拥有在目标睡眠时更强的招式/特性，则优先选择
       ai.each_same_side_battler(user.side) do |b, i|
         score += 5 if b.has_move_with_function?("DoublePowerIfTargetAsleepCureTarget",
                                                 "DoublePowerIfTargetStatusProblem",
@@ -29,15 +29,15 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("DrowseTarget",
                                                 "StartDamageTargetEachTurnIfTargetAsleep")
         score += 10 if b.has_active_ability?(:BADDREAMS)
       end
-      # Don't prefer if target benefits from having the sleep status problem
-      # NOTE: The target's Guts/Quick Feet will benefit from the target being
-      #       asleep, but the target won't (usually) be able to make use of
-      #       them, so they're not worth considering.
+      # 若目标能从睡眠异常状态中获益，则不要优先选择
+      # 注：目标的毅力/飞毛腿会因其陷入睡眠而受益，
+      #       但目标（通常）无法加以利用，
+      #       因此不考虑这些特性。
       score -= 10 if target.has_active_ability?(:EARLYBIRD)
       score -= 8 if target.has_active_ability?(:MARVELSCALE)
-      # Don't prefer if target has a move it can use while asleep
+      # 若目标拥有可在睡眠时使用的招式，则不要优先选择
       score -= 8 if target.check_for_move { |m| m.usableWhenAsleep? }
-      # Don't prefer if the target can heal itself (or be healed by an ally)
+      # 若目标能治愈自身（或被队友治愈），则不要优先选择
       if target.has_active_ability?(:SHEDSKIN)
         score -= 8
       elsif target.has_active_ability?(:HYDRATION) &&
@@ -53,7 +53,7 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("DrowseTarget",
 )
 
 #===============================================================================
-# Frostbites the target.
+# 使目标陷入冻伤。
 #===============================================================================
 Battle::AI::Handlers::MoveFailureAgainstTargetCheck.add("FrostbiteTarget",
   proc { |move, user, target, ai, battle|
@@ -63,29 +63,29 @@ Battle::AI::Handlers::MoveFailureAgainstTargetCheck.add("FrostbiteTarget",
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("FrostbiteTarget",
   proc { |score, move, user, target, ai, battle|
     useless_score = (move.statusMove?) ? Battle::AI::MOVE_USELESS_SCORE : score
-    # No score modifier if the freeze will be removed immediately
+    # 若冰冻会立即被解除，则不修改评分
     next useless_score if target.has_active_item?([:ASPEARBERRY, :LUMBERRY])
     next useless_score if target.faster_than?(user) &&
                           target.has_active_ability?(:HYDRATION) &&
                           [:Rain, :HeavyRain].include?(target.battler.effectiveWeather)
     if target.battler.pbCanFrostbite?(user.battler, false, move.move)
       add_effect = move.get_score_change_for_additional_effect(user, target)
-      next useless_score if add_effect == -999   # Additional effect will be negated
+      next useless_score if add_effect == -999   # 追加效果会被无效化
       score += add_effect
-      # Inherent preference
+      # 固有优先度
       score += 15
-      # Prefer if the user or an ally has a move/ability that is better if the target is frozen
+      # 若使用者或队友拥有在目标冰冻时更强的招式/特性，则优先选择
       ai.each_same_side_battler(user.side) do |b, i|
         score += 5 if b.has_move_with_function?("DoublePowerIfTargetStatusProblem")
       end
-      # Don't prefer if target benefits from having the frozen status problem
-      # NOTE: The target's Guts/Quick Feet will benefit from the target being
-      #       frozen, but the target won't be able to make use of them, so
-      #       they're not worth considering.
+      # 若目标能从冰冻异常状态中获益，则不要优先选择
+      # 注：目标的毅力/飞毛腿会因其陷入冰冻而受益，
+      #       但目标无法加以利用，因此
+      #       不考虑这些特性。
       score -= 8 if target.has_active_ability?(:MARVELSCALE)
-      # Don't prefer if the target knows a move that can thaw it
+      # 若目标拥有可解冻的招式，则不要优先选择
       score -= 15 if target.check_for_move { |m| m.thawsUser? }
-      # Don't prefer if the target can heal itself (or be healed by an ally)
+      # 若目标能治愈自身（或被队友治愈），则不要优先选择
       if target.has_active_ability?(:SHEDSKIN)
         score -= 8
       elsif target.has_active_ability?(:HYDRATION) &&
@@ -101,18 +101,18 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("FrostbiteTarget",
 )
 
 #===============================================================================
-# Splinters
+# 尖刺碎片
 #===============================================================================
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("StartSplintersTarget",
   proc { |score, move, user, target, ai, battle|
     next score if move.move.addlEffect > 0 && !target.battler.affectedByAdditionalEffects?
     if target.effects[PBEffects::SplintersType]
       battlerTypes = target.pbTypes(true)
-      # Current
+      # 当前效果
       splinterType = target.effects[PBEffects::SplintersType] || :QMARKS
       effectiveness = [1, Effectiveness.calculate(splinterType, *battlerTypes)].max
       cur_val = effectiveness.to_f / Effectiveness::NORMAL_EFFECTIVE
-      # This Move
+      # 本招式
       effectiveness = [1, Effectiveness.calculate(move.pbType(user), *battlerTypes)].max
       new_val = effectiveness.to_f / Effectiveness::NORMAL_EFFECTIVE
       score += 8 if new_val > cur_val
@@ -125,23 +125,23 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("StartSplintersTarget",
 
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.copy("StartSplintersTarget", "StartSplintersTarget4Turns")
 #===============================================================================
-# Judgment
+# 制裁光砾
 #===============================================================================
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("TypeDependsOnUserPlate",
 proc { |score, move, user, target, ai, battle|
-    # Prefer if the user has Legend Plate
+    # 若使用者携带传说石板，则优先选择
     score += 20 if user.battler.hasLegendPlateJudgment?
     next score
   }
 )
 
 #===============================================================================
-# Wake-Up Slap
+# 清醒巴掌
 #===============================================================================
-# Add Drowsy as a sleep
+# 将瞌睡视为睡眠
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("DoublePowerIfTargetAsleepCureTarget",
   proc { |score, move, user, target, ai, battle|
-    if (target.status == :SLEEP && target.statusCount > 1) || # Will cure status
+    if (target.status == :SLEEP && target.statusCount > 1) || # 会治愈异常状态
        target.status == :DROWSY
       if target.wants_status_problem?(target.status)
         score += 15
@@ -154,7 +154,7 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("DoublePowerIfTargetAslee
 )
 
 #===============================================================================
-# Freeze-Dry
+# 冷冻干燥
 #===============================================================================
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("FreezeTargetSuperEffectiveAgainstWater",
   proc { |score, move, user, target, ai, battle|
@@ -167,7 +167,7 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("FreezeTargetSuperEffecti
 )
 
 #===============================================================================
-# Dark Void
+# 暗黑洞
 #===============================================================================
 Battle::AI::Handlers::MoveBasePower.copy("DoublePowerIfTargetHPLessThanHalf",
                                          "SleepTargetIfUserDarkrai")
@@ -183,11 +183,11 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("SleepTargetIfUserDarkrai
       if user.battler.canHeal?
         score += 5 if user.has_active_item?(:BIGROOT)
         if ai.trainer.has_skill_flag?("HPAware")
-          # Consider how much HP will be restored
+          # 计算将回复多少HP
           heal_amt = rough_dmg / 2
           heal_amt *= 1.3 if user.has_active_item?(:BIGROOT)
           heal_amt = [heal_amt, user.totalhp - user.hp].min
-          if heal_amt > user.totalhp * 0.3   # Only modify the score if it'll heal a decent amount
+          if heal_amt > user.totalhp * 0.3   # 仅当回复量可观时才修改评分
             if user.hp < user.totalhp * 0.5
               score += 20 * (user.totalhp - user.hp) / user.totalhp   # +10 to +20
             end
@@ -204,13 +204,13 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("SleepTargetIfUserDarkrai
 )
 
 #===============================================================================
-# Overwrote to raise Toxic Boost score
+# 重写以提高中毒激升的评分
 #===============================================================================
 Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("PoisonTarget",
   proc { |score, move, user, target, ai, battle|
     useless_score = (move.statusMove?) ? Battle::AI::MOVE_USELESS_SCORE : score
     next useless_score if target.has_active_ability?(:POISONHEAL)
-    # No score modifier if the poisoning will be removed immediately
+    # 若中毒会立即被解除，则不修改评分
     next useless_score if target.has_active_item?([:PECHABERRY, :LUMBERRY])
     next useless_score if target.faster_than?(user) &&
                           target.has_active_ability?(:HYDRATION) &&
@@ -218,21 +218,21 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("PoisonTarget",
     next score if move.move.addlEffect > 0 && !target.battler.affectedByAdditionalEffects?
     if target.battler.pbCanPoison?(user.battler, false, move.move)
       add_effect = move.get_score_change_for_additional_effect(user, target)
-      next useless_score if add_effect == -999   # Additional effect will be negated
-      # Inherent preference
+      next useless_score if add_effect == -999   # 追加效果会被无效化
+      # 固有优先度
       poison_score = 8
       poison_score = 8 * target.hp / target.totalhp if ai.trainer.has_skill_flag?("HPAware")
       if user.has_active_ability?(:POISONPUPPETEER)
         poison_score = Battle::AI::Handlers.apply_move_effect_against_target_score("ConfuseTarget",
            poison_score, move, user, target, ai, battle)
       end
-      # Prefer if the user or an ally has a move/ability that is better if the target is poisoned
+      # 若使用者或队友拥有在目标中毒时更强的招式/特性，则优先选择
       ai.each_same_side_battler(user.side) do |b, i|
         poison_score += 4 if b.has_move_with_function?("DoublePowerIfTargetPoisoned",
                                                        "DoublePowerIfTargetStatusProblem")
         poison_score += 5 if b.has_active_ability?(:MERCILESS)
       end
-      # Don't prefer if target benefits from having the poison status problem
+      # 若目标能从中毒异常状态中获益，则不要优先选择
       poison_score -= 5 if target.has_active_ability?([:GUTS, :MARVELSCALE, :QUICKFEET, :TOXICBOOST])
       poison_score -= 5 if target.has_active_ability?(:TOXICBOOST) && Settings::CHAMPIONS_MECHANICS
       poison_score -= 15 if target.has_active_ability?(:POISONHEAL)
@@ -243,9 +243,9 @@ Battle::AI::Handlers::MoveEffectAgainstTargetScore.add("PoisonTarget",
       poison_score -= 8 if target.check_for_move do |m|
         m.function_code == "GiveUserStatusToTarget" && user.battler.pbCanPoison?(target.battler, false, m)
       end
-      # Don't prefer if the target won't take damage from the poison
+      # 若目标不会受到毒的伤害，则不要优先选择
       poison_score -= 10 if !target.battler.takesIndirectDamage?
-      # Don't prefer if the target can heal itself (or be healed by an ally)
+      # 若目标能治愈自身（或被队友治愈），则不要优先选择
       if target.has_active_ability?(:SHEDSKIN)
         poison_score -= 5
       elsif target.has_active_ability?(:HYDRATION) &&

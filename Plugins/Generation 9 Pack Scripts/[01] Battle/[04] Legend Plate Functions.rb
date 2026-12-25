@@ -1,35 +1,35 @@
 ################################################################################
 # 
-# Battle class additions.
+# Battle 类的新增内容。
 # 
 ################################################################################
 
 
 class Battle
   #-----------------------------------------------------------------------------
-  # Type calculation
+  # 属性计算
   #-----------------------------------------------------------------------------
-  # Used when an Arceus holding a Legend Plate uses the move Judgment.
-  # Calculates the ideal type to change to against the target of the move.
-  # Randomizes type if there are multiple types with equivalent strength. 
-  # Won't change type if check_type is already among the best types to use.
-  # If the target has no type, (for example a pure Fire-type who used Burn Up)
-  # and the target also has no abilities, item, or effects in play that would
-  # affect the type chosen, then the Normal type will be chosen.
+  # 用于阿尔宙斯携带传说石板使出招式“制裁光砾”时。
+  # 针对招式目标计算最适合变化的属性。
+  # 若有多种强度相同的属性，则随机选择一种。 
+  # 如果check_type已是最适合使用的属性之一，则不会改变属性。
+  # 如果目标没有属性（例如纯火属性宝可梦使用了燃尽），
+  # 且目标没有会影响所选属性的特性、道具或效果，
+  # 则将选择一般属性。
   #-----------------------------------------------------------------------------
-  # The following factors are considered when calculating a type:
-  #   -Type effectiveness.
-  #   -The target's third type, if any. (Forest's Curse, Trick-or-Treat)
-  #   -Type-based immunities, if any. (Considers Ring Target/Foresight/Miracle Eye)
-  #   -Ability-based immunities related to typing. (Levitate, Water Absorb, etc.)
-  #   -Ability-based power modifiers related to typing. (Heat Proof, Thick Fat, etc.)
-  #   -Item-based immunities related to typing. (Air Balloon, Iron Ball, etc.)
-  #   -User effect-based power modifiers related to typing. (Charge)
-  #   -Target effect-based immunities related to typing. (Magnet Rise, Smack Down, etc.)
-  #   -Field power modifiers related to typing. (Mud Sport, Water Sport)
-  #   -Weather and Terrain power modifiers related to typing.
+  # 计算属性时会考虑以下因素：
+  #   -属性相性。
+  #   -目标的第三属性（如有）。（森林咒术、万圣夜）
+  #   -基于属性的免疫（如有）。（会考虑标靶/识破/奇迹之眼）
+  #   -与属性相关的特性免疫。（飘浮、储水等）
+  #   -与属性相关的特性威力修正。（耐热、厚脂肪等）
+  #   -与属性相关的道具免疫。（气球、黑色铁球等）
+  #   -与属性相关的使用者效果威力修正。（充电）
+  #   -与属性相关的目标效果免疫。（电磁飘浮、击落等）
+  #   -与属性相关的场地威力修正。（玩泥巴、玩水）
+  #   -与属性相关的天气和场地威力修正。
   #-----------------------------------------------------------------------------
-  #   *Note: The opponent's type-weakening berries are not considered.
+  #   *注：不考虑对手的减伤树果。
   #-----------------------------------------------------------------------------
   def pbGetBestTypeJudgment(user, target, move = nil, check_type = nil)
     return :NORMAL if !target
@@ -62,7 +62,7 @@ class Battle
   end
   
   #-----------------------------------------------------------------------------
-  # Checks if the target is immune to a given type by its typing, ability, or effect.
+  # 检查目标是否因属性、特性或效果而对给定属性免疫。
   #-----------------------------------------------------------------------------
   def pbTargetHasTypeImmunity?(user, target, move, type, target_types)
     return true if type == :FIRE  && target.effectiveWeather == :HeavyRain
@@ -76,7 +76,7 @@ class Battle
   end
   
   #-----------------------------------------------------------------------------
-  # Calculates the effectiveness of a given type used against the target.
+  # 计算对目标使用给定属性时的相性。
   #-----------------------------------------------------------------------------
   def pbCalcTypeMultsJudgment(user, target, move, type, target_types, multipliers)
     if (pbCheckGlobalAbility(:DARKAURA)  && type == :DARK) ||
@@ -125,16 +125,16 @@ class Battle
   end
   
   #-----------------------------------------------------------------------------
-  # Determines the optimal type to select out of the array of most effective types.
+  # 从最有效的属性列表中确定最佳选择。
   #-----------------------------------------------------------------------------
-  # -Returns most effective type if only one type would be most effective.
-  # -If multiple effective types, returns the type that would be the best
-  #  defensive type vs the target's primary type.
-  # -If multiple effective types still exist, returns the type out of remaining
-  #  types that would be the best defensive type vs the target's secondary type.
-  # -If multiple effective types still exist, prefer selecting the last used
-  #  type if that type is among the remaining types.
-  # -Otherwise, select a random effective type.
+  # -若只有一种属性最有效，则返回该属性。
+  # -若有多种有效属性，则返回在对抗目标第一属性时
+  #  防御效果最佳的属性。
+  # -若仍然存在多种有效属性，则从剩余属性中返回
+  #  对抗目标第二属性时防御效果最佳的属性。
+  # -若仍然存在多种有效属性，则优先选择上次使用的属性
+  #  （如果该属性在剩余属性之中）。
+  # -否则，随机选择一个有效属性。
   #-----------------------------------------------------------------------------
   def pbCalcOptimalType(user, target, move, effective_types, target_types, check_type)
     return effective_types[0] if effective_types.length == 1
@@ -155,13 +155,13 @@ end
 
 ################################################################################
 # 
-# Battle::Battler class additions.
+# Battle::Battler 类的新增内容。
 # 
 ################################################################################
 
 
 class Battle::Battler
-  attr_accessor :legendPlateType # Stores the default type to display for Judgment when used with a Legend Plate.
+  attr_accessor :legendPlateType # 存储在携带传说石板时制裁光砾显示的默认属性。
 
   alias legendplate_pbInitEffects pbInitEffects
   def pbInitEffects(batonPass)
@@ -170,15 +170,15 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Type setter.
+  # 属性设置器。
   #-----------------------------------------------------------------------------
-  # Saves an ideal type to the user's @legendPlateType attribute.
-  # This attribute is continually reset throughout the battle to keep it updated
-  # based on what's most optimal at each stage of the fight.
+  # 将理想属性保存到使用者的@legendPlateType属性中。
+  # 该属性会在整场战斗中持续重置，以便根据战斗的每个阶段
+  # 保持更新为当前最优的属性。
   #-----------------------------------------------------------------------------
-  # *Note: Only the player's Pokemon has this attribute calculated continuously 
-  # so that the type icon displayed in the fight window can be updated. Opponents
-  # don't need this, so it'll only return :NORMAL until actually using the move.
+  # *注：只有玩家的宝可梦会持续计算该属性，
+  # 以便更新战斗窗口中显示的属性图标。对手无需此计算，
+  # 因此在实际使出招式之前只会返回:NORMAL。
   #-----------------------------------------------------------------------------
   def pbGetJudgmentType(check_type = nil)
     if pbOwnedByPlayer? && (hasLegendPlateJudgment? || hasHiddenPowerUnown?)
@@ -195,7 +195,7 @@ class Battle::Battler
   end
   
   #-----------------------------------------------------------------------------
-  # Used to simplify checking for a valid Pokemon using the Legend Plate.
+  # 用于简化检查宝可梦是否满足使用传说石板的条件。
   #-----------------------------------------------------------------------------
   def hasLegendPlateJudgment?
     return isSpecies?(:ARCEUS) && 
@@ -213,13 +213,13 @@ end
 
 ################################################################################
 # 
-# Form change animation.
+# 形态变化动画。
 # 
 ################################################################################
 
 
 #-------------------------------------------------------------------------------
-# Calls the animation for Arceus's transformation while using a Legend Plate.
+# 在使用传说石板时，调用阿尔宙斯的变身动画。
 #-------------------------------------------------------------------------------
 class Battle::Visuals
   def pbArceusTransform(index, type = :NORMAL)
@@ -231,7 +231,7 @@ class Battle::Visuals
 end
 
 #-------------------------------------------------------------------------------
-# Arceus Plate Transform Animation
+# 阿尔宙斯石板变身动画
 #-------------------------------------------------------------------------------
 class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
   PLATE_BURST_VARIANCES = {
@@ -271,14 +271,14 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
     effectZ = batSprite.z + 10
     num_particles = 15
     num_rays = 10
-    glare_fade_duration = 8   # Lifetimes/durations are in 20ths of a second
+    glare_fade_duration = 8   # 生命周期/持续时间以1/20秒为单位
     particle_lifetime = 15
     particle_fade_duration = 8
     ray_lifetime = 13
     ray_fade_duration = 5
-    ray_min_radius = 24   # How far out from the center a ray starts
+    ray_min_radius = 24   # 光线从距离中心多远的位置开始
     variances = PLATE_BURST_VARIANCES[@type] || PLATE_BURST_VARIANCES[:NORMAL]
-    # Set up Plate
+    # 设置石板
     plate = addNewSprite(battlerX, battlerY+40, "Graphics/Battle animations/Arceus_Plate", PictureOrigin::CENTER)
     plate.setZ(0, effectZ)
     plate.setZoom(0, 100)
@@ -292,7 +292,7 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
     plate.moveTone(delay, glare_fade_duration / 2, variances[1])
     plate.moveOpacity(delay + glare_fade_duration + 3, glare_fade_duration, 0)
     plate.setVisible(delay + 19, false) 
-    # Set up Battler
+    # 设置战斗者
     battler = addSprite(batSprite, nil)
     battler.setXY(0, battlerX, batSprite.y)
     # battler.setXY(0, battlerX - 8, batSprite.y + 18)
@@ -303,7 +303,7 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
     col.blue += 255
     battler.setTone(delay + 6, col)
     battler.moveTone(delay + glare_fade_duration + 3, glare_fade_duration, Tone.new(0,0,0,0))
-    # Set up glare particles
+    # 设置眩光粒子
     glare1 = addNewSprite(battlerX, battlerY, "Graphics/Battle animations/glow 1", PictureOrigin::CENTER)
     glare2 = addNewSprite(battlerX, battlerY, "Graphics/Battle animations/glow 1", PictureOrigin::CENTER)
     [glare1, glare2].each_with_index do |particle, num|
@@ -315,16 +315,16 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
     [glare1, glare2].each_with_index do |particle, num|
       particle.moveTone(delay + glare_fade_duration + 3, glare_fade_duration / 2, variances[1 - num])
     end
-    # Animate glare particles
+    # 播放眩光粒子动画
     [glare1, glare2].each { |p| p.setVisible(delay, true) }
     glare1.moveZoom(delay, glare_fade_duration, 250)
     glare1.moveOpacity(delay + glare_fade_duration + 3, glare_fade_duration, 0)
     glare2.moveZoom(delay, glare_fade_duration, 150)
     glare2.moveOpacity(delay + glare_fade_duration + 3, glare_fade_duration - 2, 0)
     [glare1, glare2].each { |p| p.setVisible(delay + 19, false) }
-    # Rays
+    # 光线
     num_rays.times do |i|
-      # Set up ray
+      # 设置光线
       angle = rand(360)
       radian = (angle + 90) * Math::PI / 180
       start_zoom = rand(50...100)
@@ -337,18 +337,18 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
       ray.setOpacity(0, 0)
       ray.setVisible(0, false)
       ray.setAngle(0, angle)
-      # Animate ray
+      # 播放光线动画
       start = delay + i / 2
       ray.setVisible(start, true)
       ray.moveZoomXY(start, ray_lifetime, 200, start_zoom * 6)
-      ray.moveOpacity(start, 2, 255)   # Quickly fade in
-      ray.moveOpacity(start + ray_lifetime - ray_fade_duration, ray_fade_duration, 0)   # Fade out
+      ray.moveOpacity(start, 2, 255)   # 快速淡入
+      ray.moveOpacity(start + ray_lifetime - ray_fade_duration, ray_fade_duration, 0)   # 淡出
       ray.moveTone(start + ray_lifetime - ray_fade_duration, ray_fade_duration, variances[1])
       ray.setVisible(start + ray_lifetime, false)
     end
-    # Particles
+    # 粒子
     num_particles.times do |i|
-      # Set up particles
+      # 设置粒子
       particle1 = addNewSprite(battlerX, battlerY, "Graphics/Battle animations/glow 1 [bottom]", PictureOrigin::CENTER)
       particle2 = addNewSprite(battlerX, battlerY, "Graphics/Battle animations/glow 1 [bottom]", PictureOrigin::CENTER)
       [particle1, particle2].each_with_index do |particle, num|
@@ -357,7 +357,7 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
         particle.setTone(0, variances[2 - (2 * num)])
         particle.setVisible(0, false)
       end
-      # Animate particles
+      # 播放粒子动画
       start = delay + i / 4
       max_radius = rand(256...384)
       angle = rand(360)
@@ -370,7 +370,7 @@ class Battle::Visuals::Animation::ArceusTransform < Battle::Visuals::Animation
                            particle_fade_duration / 2, variances[3 - (3 * num)])
         particle.moveOpacity(start + particle_lifetime - particle_fade_duration,
                              particle_fade_duration,
-                             0)   # Fade out at end
+                             0)   # 在末尾淡出
         particle.setVisible(start + particle_lifetime, false)
       end
     end

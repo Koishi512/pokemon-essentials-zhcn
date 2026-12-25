@@ -1,5 +1,5 @@
 #===============================================================================
-# Drowses the target.
+# 使目标陷入瞌睡。
 #===============================================================================
 class Battle::Move::DrowseTarget < Battle::Move
   def canMagicCoat?; return true; end
@@ -21,7 +21,7 @@ class Battle::Move::DrowseTarget < Battle::Move
 end
 
 #===============================================================================
-# Frostbites the target.
+# 使目标陷入冻伤。
 #===============================================================================
 class Battle::Move::FrostbiteTarget < Battle::Move
   def canMagicCoat?; return true; end
@@ -43,8 +43,8 @@ class Battle::Move::FrostbiteTarget < Battle::Move
 end
 
 #===============================================================================
-# Spike splinters left behind by this attack continue to damage the target for 
-# several turns. (Splinters)
+# 此攻击留下的尖刺碎片会持续对目标造成伤害， 
+# 持续数回合。（尖刺碎片）
 #===============================================================================
 class Battle::Move::StartSplintersTarget < Battle::Move
   def canMagicCoat?; return true; end
@@ -57,7 +57,7 @@ class Battle::Move::StartSplintersTarget < Battle::Move
   def pbFailsAgainstTarget?(user, target, show_message)
     return false if damagingMove?
     if target.effects[PBEffects::Splinters] > 0
-      @battle.pbDisplay(_INTL("But it failed!")) if show_message
+      @battle.pbDisplay(_INTL("但是失败了！")) if show_message
       return true
     end
     return false
@@ -67,7 +67,7 @@ class Battle::Move::StartSplintersTarget < Battle::Move
     return if damagingMove?
     target.effects[PBEffects::Splinters] = @splinter_turns
     target.effects[PBEffects::SplintersType] = @type
-    @battle.pbDisplay(_INTL("Jagged splinters dug into {1}!", target.pbThis(true)))
+    @battle.pbDisplay(_INTL("尖锐的碎片扎进了{1}！", target.pbThis(true)))
   end
 
   def pbAdditionalEffect(user, target)
@@ -75,13 +75,13 @@ class Battle::Move::StartSplintersTarget < Battle::Move
     return if target.effects[PBEffects::Splinters] > 0
     target.effects[PBEffects::Splinters] = @splinter_turns
     target.effects[PBEffects::SplintersType] = @type
-    @battle.pbDisplay(_INTL("Jagged splinters dug into {1}!", target.pbThis(true)))
+    @battle.pbDisplay(_INTL("尖锐的碎片扎进了{1}！", target.pbThis(true)))
   end
 end
 
 #===============================================================================
-# Spike splinters left behind by this attack continue to damage the target for 
-# several turns. (Pin Missile)
+# 此攻击留下的尖刺碎片会持续对目标造成伤害， 
+# 持续数回合。（飞弹针）
 #===============================================================================
 class StartSplintersTarget4Turns < Battle::Move::StartSplintersTarget
   def initialize(battle, move)
@@ -91,9 +91,9 @@ class StartSplintersTarget4Turns < Battle::Move::StartSplintersTarget
 end
 
 #===============================================================================
-# Make it Rain
+# 淘金潮
 #===============================================================================
-# Overwrites the stats drop
+# 覆盖能力降低效果
 #-------------------------------------------------------------------------------
 class Battle::Move::AddMoneyGainedFromBattleLowerUserSpAtk1 < Battle::Move::StatDownMove
   def initialize(battle, move)
@@ -104,9 +104,9 @@ class Battle::Move::AddMoneyGainedFromBattleLowerUserSpAtk1 < Battle::Move::Stat
 end
 
 #===============================================================================
-# Toxic Thread
+# 毒丝
 #===============================================================================
-# Overwrites the stats drop
+# 覆盖能力降低效果
 #-------------------------------------------------------------------------------
 class Battle::Move::PoisonTargetLowerTargetSpeed1 < Battle::Move
   attr_reader :statDown
@@ -119,9 +119,9 @@ class Battle::Move::PoisonTargetLowerTargetSpeed1 < Battle::Move
 end
 
 #===============================================================================
-# Judgment
+# 制裁光砾
 #===============================================================================
-# Adds Legend Plate functionality.
+# 添加传说石板功能。
 #-------------------------------------------------------------------------------
 class Battle::Move::TypeDependsOnUserPlate < Battle::Move
   def pbOnStartUse(user, targets)
@@ -138,7 +138,7 @@ class Battle::Move::TypeDependsOnUserPlate < Battle::Move
       if user.form != newForm
         @battle.visuals.pbArceusTransform(user.index, newType)
         user.pbChangeForm(newForm,
-        _INTL("{1} transformed into the {2} type!", user.pbThis, typeName))
+        _INTL("{1}变身成了{2}属性！", user.pbThis, typeName))
       end
     end
   end
@@ -154,9 +154,9 @@ class Battle::Move::TypeDependsOnUserPlate < Battle::Move
 end
 
 #===============================================================================
-# Hidden Power
+# 觉醒力量
 #===============================================================================
-# Added Tooglable PLA Hidden Power.
+# 添加可切换的《传说阿尔宙斯》觉醒力量机制。
 #-------------------------------------------------------------------------------
 class Battle::Move::TypeDependsOnUserIVs < Battle::Move
   def pbOnStartUse(user, targets)
@@ -189,7 +189,7 @@ class Battle::Move::TypeDependsOnUserIVs < Battle::Move
 end
 
 #===============================================================================
-# Dark Void
+# 暗黑洞
 #===============================================================================
 class Battle::Move::SleepTargetIfUserDarkrai < Battle::Move::SleepTarget
   def canMagicCoat?; return !damagingMove?; end
@@ -213,18 +213,18 @@ class Battle::Move::SleepTargetIfUserDarkrai < Battle::Move::SleepTarget
 end
 
 #===============================================================================
-# Water Shuriken
+# 飞水手里剑
 #===============================================================================
 class Battle::Move::HitTwoToFiveTimesOrThreeForAshGreninja < Battle::Move::HitTwoToFiveTimes
   def pbNumHits(user, targets)
-    return 1 if user.isSpecies?(:GRENINJA) && [3,4].include?(user.form) # Mega Greninja
-    return 3 if user.isSpecies?(:GRENINJA) && user.form == 2            # Ash-Greninja
+    return 1 if user.isSpecies?(:GRENINJA) && [3,4].include?(user.form) # 超级甲贺忍蛙
+    return 3 if user.isSpecies?(:GRENINJA) && user.form == 2            # 小智版甲贺忍蛙
     return super
   end
 
   def pbBasePower(base_power, user, target)
-    return 75 if user.isSpecies?(:GRENINJA) && [3,4].include?(user.form)  # Mega Greninja
-    return 20 if user.isSpecies?(:GRENINJA) && user.form == 2             # Ash-Greninja
+    return 75 if user.isSpecies?(:GRENINJA) && [3,4].include?(user.form)  # 超级甲贺忍蛙
+    return 20 if user.isSpecies?(:GRENINJA) && user.form == 2             # 小智版甲贺忍蛙
     return super
   end
 end

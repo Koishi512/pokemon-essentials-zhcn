@@ -1,47 +1,47 @@
 ################################################################################
-# Pokemon debug command edits.
+# 宝可梦调试命令修改。
 ################################################################################
 
 
 #-------------------------------------------------------------------------------
-# Allows you to set the status count for a Pokemon's Drowsy status in the party.
+# 允许在队伍中设置宝可梦瞌睡状态的持续回合数。
 #-------------------------------------------------------------------------------
 MenuHandlers.add(:pokemon_debug_menu, :set_status, {
-  "name"   => _INTL("Set status"),
+  "name"   => _INTL("设置状态"),
   "parent" => :hp_status_menu,
   "effect" => proc { |pkmn, party_index, setting_up_battle, screen|
     if pkmn.egg?
-      screen.show_message(_INTL("{1} is an egg.", pkmn.name))
+      screen.show_message(_INTL("{1} 是蛋。", pkmn.name))
       next false
     elsif pkmn.hp <= 0
-      screen.show_message(_INTL("{1} is fainted, can't change status.", pkmn.name))
+      screen.show_message(_INTL("{1} 已失去战斗能力，无法更改异常状态。", pkmn.name))
       next false
     end
-    commands = {:NONE => _INTL("[Cure]")}
+    commands = {:NONE => _INTL("[治愈]")}
     GameData::Status.each do |s|
-      commands[s.id] = _INTL("Set {1}", s.name) if s.id != :NONE
+      commands[s.id] = _INTL("设置{1}", s.name) if s.id != :NONE
     end
     cmd = commands.keys.first
     loop do
-      msg = _INTL("Current status: {1}", GameData::Status.get(pkmn.status).name)
+      msg = _INTL("当前状态：{1}", GameData::Status.get(pkmn.status).name)
       if [:SLEEP, :DROWSY].include?(pkmn.status) || (pkmn.status == :FROZEN && Settings::CHAMPIONS_MECHANICS)
-        msg = _INTL("Current status: {1} (turns: {2})", GameData::Status.get(pkmn.status).name, pkmn.statusCount)
+        msg = _INTL("当前状态：{1}（剩余{2}回合）", GameData::Status.get(pkmn.status).name, pkmn.statusCount)
       end
       cmd = screen.show_menu(msg, commands, commands.keys.index(cmd))
       break if cmd.nil?
       case cmd
-      when :NONE   # Cure
+      when :NONE   # 治愈
         pkmn.heal_status
         screen.refresh
-      else   # Give status problem
+      else   # 赋予异常状态
         count = 0
         cancel = false
         if [:SLEEP, :DROWSY].include?(cmd) || (pkmn.status == :FROZEN && Settings::CHAMPIONS_MECHANICS)
           params = ChooseNumberParams.new
           params.setRange(0, 9)
           params.setDefaultValue(3)
-          msg = _INTL("Set the Pokémon's sleep count.")
-          msg = _INTL("Set the Pokémon's frozen count.") if pkmn.status == :FROZEN
+          msg = _INTL("设置宝可梦的睡眠回合数（0-9）。")
+          msg = _INTL("设置宝可梦的冰冻回合数（0-9）。") if pkmn.status == :FROZEN
           count = screen.choose_number("\\se[]" + msg, params)
           cancel = true if count <= 0
         end
@@ -57,49 +57,49 @@ MenuHandlers.add(:pokemon_debug_menu, :set_status, {
 })
 
 #-------------------------------------------------------------------------------
-# Allows you to set the status count for a Pokemon's Drowsy status in battle.
+# 允许在对战中设置宝可梦瞌睡状态的持续回合数。
 #-------------------------------------------------------------------------------
 MenuHandlers.add(:battle_pokemon_debug_menu, :set_status, {
-  "name"   => _INTL("Set status"),
+  "name"   => _INTL("设置状态"),
   "parent" => :hp_status_menu,
   "usage"  => :both,
   "effect" => proc { |pkmn, battler, battle|
     if pkmn.egg?
-      pbMessage("\\ts[]" + _INTL("{1} is an egg.", pkmn.name))
+      pbMessage("\\ts[]" + _INTL("{1} 是蛋。", pkmn.name))
       next
     elsif pkmn.hp <= 0
-      pbMessage("\\ts[]" + _INTL("{1} is fainted, can't change status.", pkmn.name))
+      pbMessage("\\ts[]" + _INTL("{1} 已失去战斗能力，无法更改异常状态。", pkmn.name))
       next
     end
     cmd = 0
-    commands = [_INTL("[Cure]")]
+    commands = [_INTL("[治愈]")]
     ids = [:NONE]
     GameData::Status.each do |s|
       next if s.id == :NONE
-      commands.push(_INTL("Set {1}", s.name))
+      commands.push(_INTL("设置{1}", s.name))
       ids.push(s.id)
     end
     loop do
-      msg = _INTL("Current status: {1}", GameData::Status.get(pkmn.status).name)
+      msg = _INTL("当前状态：{1}", GameData::Status.get(pkmn.status).name)
       if [:SLEEP, :DROWSY].include?(pkmn.status) || (pkmn.status == :FROZEN && Settings::CHAMPIONS_MECHANICS)
-        msg += " " + _INTL("(turns: {1})", pkmn.statusCount)
+        msg += " " + _INTL("（剩余{1}回合）", pkmn.statusCount)
       elsif pkmn.status == :POISON && pkmn.statusCount > 0
         if battler
-          msg += " " + _INTL("(toxic, count: {1})", battler.effects[PBEffects::Toxic])
+          msg += " " + _INTL("（剧毒，计数：{1}）", battler.effects[PBEffects::Toxic])
         else
-          msg += " " + _INTL("(toxic)")
+          msg += " " + _INTL("（剧毒）")
         end
       end
       cmd = pbMessage("\\ts[]" + msg, commands, -1, nil, cmd)
       break if cmd < 0
       case cmd
-      when 0   # Cure
+      when 0   # 治愈
         if battler
           battler.status = :NONE
         else
           pkmn.heal_status
         end
-      else   # Give status problem
+      else   # 赋予异常状态
         pkmn_name = (battler) ? battler.pbThis(true) : pkmn.name
         case ids[cmd]
         when :SLEEP, :DROWSY
@@ -107,8 +107,8 @@ MenuHandlers.add(:battle_pokemon_debug_menu, :set_status, {
           params.setRange(0, 99)
           params.setDefaultValue((pkmn.status == :SLEEP) ? pkmn.statusCount : 3)
           params.setCancelValue(-1)
-          status = ids[cmd] == :DROWSY ? _INTL("drowsy") : _INTL("sleep")
-          count = pbMessageChooseNumber("\\ts[]" + _INTL("Set {1}'s {2} count (0-99).", pkmn_name, status), params)
+          status = ids[cmd] == :DROWSY ? _INTL("瞌睡") : _INTL("睡眠")
+          count = pbMessageChooseNumber("\\ts[]" + _INTL("设置{1}的{2}回合数（0-99）。", pkmn_name, status), params)
           next if count < 0
           (battler || pkmn).statusCount = count
         when :FROZEN
@@ -117,19 +117,19 @@ MenuHandlers.add(:battle_pokemon_debug_menu, :set_status, {
             params.setRange(0, 99)
             params.setDefaultValue((pkmn.status == :FROZEN) ? pkmn.statusCount : 3)
             params.setCancelValue(-1)
-            count = pbMessageChooseNumber("\\ts[]" + _INTL("Set {1}'s frozen count (0-99).", pkmn_name), params)
+            count = pbMessageChooseNumber("\\ts[]" + _INTL("设置{1}的冰冻回合数（0-99）。", pkmn_name), params)
             next if count < 0
             (battler || pkmn).statusCount = count
           end
         when :POISON
-          if pbConfirmMessage("\\ts[]" + _INTL("Make {1} badly poisoned (toxic)?", pkmn_name))
+          if pbConfirmMessage("\\ts[]" + _INTL("要让{1}陷入剧毒状态吗？", pkmn_name))
             if battler
               params = ChooseNumberParams.new
               params.setRange(0, 16)
               params.setDefaultValue(battler.effects[PBEffects::Toxic])
               params.setCancelValue(-1)
               count = pbMessageChooseNumber(
-                "\\ts[]" + _INTL("Set {1}'s toxic count (0-16).", pkmn_name), params
+                "\\ts[]" + _INTL("设置{1}的剧毒计数（0-16）。", pkmn_name), params
               )
               next if count < 0
               battler.statusCount = 1

@@ -1,5 +1,5 @@
 #===============================================================================
-# Unseen Fist
+# 无形拳
 #===============================================================================
 Battle::AbilityEffects::DamageCalcFromUser.add(:UNSEENFIST,
   proc { |ability, user, target, move, mults, power, type|
@@ -35,19 +35,19 @@ Battle::AbilityEffects::OnDealingHit.add(:UNSEENFIST,
             !target.pbOwnSide.effects[PBEffects::QuickGuard]   &&
             !target.pbOwnSide.effects[PBEffects::WideGuard]
     battle.pbShowAbilitySplash(user)
-    battle.pbDisplay(_INTL("The opposing {1} couldn't fully protect itself and got hurt!", target.pbThis))
+    battle.pbDisplay(_INTL("对手的{1}没能完全保护住自己，受到了伤害！", target.pbThis))
     battle.pbHideAbilitySplash(user)
   }
 )
 
 #===============================================================================
-# Piercing Drill
+# 贯穿钻
 #===============================================================================
 Battle::AbilityEffects::DamageCalcFromUser.copy(:UNSEENFIST, :PIERCINGDRILL)
 Battle::AbilityEffects::OnDealingHit.copy(:UNSEENFIST, :PIERCINGDRILL)
 
 #===============================================================================
-# Toxic Boost
+# 中毒激升
 #===============================================================================
 Battle::AbilityEffects::DamageCalcFromUser.add(:TOXICBOOST,
   proc { |ability, user, target, move, mults, power, type|
@@ -58,7 +58,7 @@ Battle::AbilityEffects::DamageCalcFromUser.add(:TOXICBOOST,
 )
 
 #===============================================================================
-# Special Order
+# 特级
 #===============================================================================
 Battle::AbilityEffects::OnSwitchIn.add(:SPECIALORDER,
   proc { |ability, battler, battle, switch_in|

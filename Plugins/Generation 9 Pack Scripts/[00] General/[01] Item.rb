@@ -16,7 +16,7 @@ def pbUseItem(bag, item, bag_screen = nil)
   item_data = GameData::Item.get(item)
   if item_data.is_TradeEvolutionItem? && Settings::TRADE_ITEM_CAN_BE_USED_DIRECTLY
     if $player.pokemon_count == 0
-      pbMessage(_INTL("There is no Pokémon."))
+      pbMessage(_INTL("没有宝可梦。"))
       return 0
     end
     ret = false
@@ -25,8 +25,8 @@ def pbUseItem(bag, item, bag_screen = nil)
       use_proc = proc { |pkmn| next (pkmn.check_evolution_on_use_item(item)) ? :can_use : :cannot_use }
       valid_values = [:can_use]
       use_annotations = {
-        :can_use    => _INTL("Can Use"),
-        :cannot_use => _INTL("Cannot Use")
+        :can_use    => _INTL("能使用！"),
+        :cannot_use => _INTL("不能使用")
       }
       party_screen.set_able_annotation_proc(use_proc, valid_values, use_annotations)
       party_screen.choose_pokemon do |pkmn, party_index|
@@ -38,7 +38,7 @@ def pbUseItem(bag, item, bag_screen = nil)
         if max_at_once > 1
           pbPlayDecisionSE
           qty = party_screen.choose_number(
-            _INTL("How many {1} do you want to use?", GameData::Item.get(item).portion_name_plural), max_at_once
+            _INTL("要使用多少个{1}？", GameData::Item.get(item).portion_name_plural), max_at_once
           )
           party_screen.set_help_text("")
         end
@@ -47,7 +47,7 @@ def pbUseItem(bag, item, bag_screen = nil)
         if ret && item_data.consumed_after_use?
           bag.remove(item, qty)
           if !bag.has?(item)
-            party_screen.show_message(_INTL("You used your last {1}.", item_data.portion_name))
+            party_screen.show_message(_INTL("你使用了最后一个{1}。", item_data.portion_name))
             next true
           end
         end

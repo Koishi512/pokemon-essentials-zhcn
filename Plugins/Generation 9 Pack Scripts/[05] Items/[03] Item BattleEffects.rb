@@ -1,7 +1,7 @@
 #===============================================================================
-# Awakening, Chesto Berry, Blue Flute
+# 解眠药、零余果、蓝色玻璃哨
 #===============================================================================
-# Adds Drowsiness as a status that may be healed.
+# 添加可被治愈的瞌睡状态。
 #-------------------------------------------------------------------------------
 ItemHandlers::CanUseInBattle.add(:AWAKENING, proc { |item, pokemon, battler, move, firstAction, battle, visuals, showMessages|
   next pbBattleItemCanCureStatus?(:SLEEP, pokemon, visuals, showMessages) ||
@@ -12,7 +12,7 @@ ItemHandlers::CanUseInBattle.copy(:AWAKENING, :CHESTOBERRY)
 
 ItemHandlers::CanUseInBattle.add(:BLUEFLUTE, proc { |item, pokemon, battler, move, firstAction, battle, visuals, showMessages|
   if battler&.hasActiveAbility?(:SOUNDPROOF)
-    visuals.pbDisplay(_INTL("It won't have any effect.")) if showMessages
+    visuals.pbDisplay(_INTL("即便使用也无效果哦。")) if showMessages
     next false
   end
   next pbBattleItemCanCureStatus?(:SLEEP, pokemon, visuals, showMessages) ||
@@ -26,21 +26,21 @@ ItemHandlers::BattleUseOnPokemon.add(:AWAKENING, proc { |item, pokemon, battler,
   name = (battler) ? battler.pbThis : pokemon.name
   visuals.pbRefresh
   case oldStatus
-  when :SLEEP  then visuals.pbDisplay(_INTL("{1} woke up.", name))
-  when :DROWSY then visuals.pbDisplay(_INTL("{1} became alert again.", name))
+  when :SLEEP  then visuals.pbDisplay(_INTL("{1}醒过来了！", name))
+  when :DROWSY then visuals.pbDisplay(_INTL("{1}清醒过来了！", name))
   end
 })
 
 ItemHandlers::BattleUseOnPokemon.copy(:AWAKENING, :CHESTOBERRY, :BLUEFLUTE)
 
 #===============================================================================
-# Poke Flute
+# 宝可梦之笛
 #===============================================================================
-# Adds Drowsiness as a status that may be healed.
+# 添加可被治愈的瞌睡状态。
 #-------------------------------------------------------------------------------
 ItemHandlers::CanUseInBattle.add(:POKEFLUTE, proc { |item, pokemon, battler, move, firstAction, battle, visuals, showMessages|
   if battle.allBattlers.none? { |b| [:SLEEP, :DROWSY].include?(b.status) && !b.hasActiveAbility?(:SOUNDPROOF) }
-    visuals.pbDisplay(_INTL("It won't have any effect.")) if showMessages
+    visuals.pbDisplay(_INTL("即便使用也无效果哦。")) if showMessages
     next false
   end
   next true
@@ -50,13 +50,13 @@ ItemHandlers::UseInBattle.add(:POKEFLUTE, proc { |item, battler, battle|
   battle.allBattlers.each do |b|
     b.pbCureStatus(false) if [:SLEEP, :DROWSY].include?(b.status) && !b.hasActiveAbility?(:SOUNDPROOF)
   end
-  battle.pbDisplay(_INTL("All Pokémon were roused by the tune!"))
+  battle.pbDisplay(_INTL("所有的宝可梦都被旋律唤醒了！"))
 })
 
 #===============================================================================
-# Ice Heal, Aspear Berry
+# 解冻药、利木果
 #===============================================================================
-# Adds Frostbite as a status that may be healed.
+# 添加可被治愈的冻伤状态。
 #-------------------------------------------------------------------------------
 ItemHandlers::CanUseInBattle.add(:ICEHEAL, proc { |item, pokemon, battler, move, firstAction, battle, visuals, showMessages|
   next pbBattleItemCanCureStatus?(:FROZEN, pokemon, visuals, showMessages) ||
@@ -73,23 +73,23 @@ ItemHandlers::BattleUseOnPokemon.add(:ICEHEAL, proc { |item, pokemon, battler, c
   name = (battler) ? battler.pbThis : pokemon.name
   visuals.pbRefresh
   case oldStatus
-  when :FROZEN    then scene.pbDisplay(_INTL("{1} was thawed out.", name))
-  when :FROSTBITE then scene.pbDisplay(_INTL("{1}'s frostbite was healed.", name))
+  when :FROZEN    then scene.pbDisplay(_INTL("{1}的冰冻被融化了！", name))
+  when :FROSTBITE then scene.pbDisplay(_INTL("{1}的冻伤治愈了！", name))
   end
 })
 
 ItemHandlers::BattleUseOnPokemon.copy(:ICEHEAL, :ASPEARBERRY)
 
 #===============================================================================
-# Hopo Berry
+# 花啤果
 #===============================================================================
 ItemHandlers::CanUseInBattle.copy(:ETHER, :LEPPABERRY, :HOPOBERRY)
 ItemHandlers::BattleUseOnPokemon.copy(:ETHER, :LEPPABERRY, :HOPOBERRY)
 
 #===============================================================================
-# Canari Bread
+# 卡娜莉面包
 #===============================================================================
-ItemHandlers::CanUseInBattle.copy(:POTION,:CANARIBREAD)
+ItemHandlers::CanUseInBattle.copy(:POTION, :CANARIBREAD)
 
 ItemHandlers::BattleUseOnPokemon.add(:CANARIBREAD, proc { |item, pokemon, battler, choices, scene|
   pbBattleHPItem(pokemon, battler, 100, scene)

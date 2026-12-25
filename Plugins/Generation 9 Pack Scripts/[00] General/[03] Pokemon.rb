@@ -1,8 +1,8 @@
 class Pokemon
-  # Aliased to add Linking Cord and Trade Item
+  # 添加联系绳与通信交换进化道具的别名方法
   alias gen9pack_check_evolution_on_use_item check_evolution_on_use_item
   def check_evolution_on_use_item(item_used)
-    # Linking Cord
+    # 联系绳
     if item_used == :LINKINGCORD
       ret = check_evolution_internal do |pkmn, new_sp, method, param|
         success = false
@@ -11,7 +11,7 @@ class Pokemon
       end
     end
     return ret if ret
-    # Trade Item
+    # 通信交换进化道具
     if Settings::TRADE_ITEM_CAN_BE_USED_DIRECTLY && GameData::Item.get(item_used).is_TradeEvolutionItem?
       ret = check_evolution_internal do |pkmn, new_sp, method, param|
         next (method == :TradeItem && param == item_used) ?  new_sp : nil
@@ -23,10 +23,20 @@ class Pokemon
 end
 
 #-------------------------------------------------------------------------------
-# Shaymin - Sky Forme.
+# 谢米 - 天空形态。
 #-------------------------------------------------------------------------------
 MultipleForms.register(:SHAYMIN, {
   "getForm" => proc { |pkmn|
     next 0 if pkmn.fainted? || [:FROZEN, :FROSTBITE].include?(pkmn.status) || PBDayNight.isNight?
   }
 })
+
+class UI::PokedexEntryVisuals < UI::BaseVisuals
+  alias gen9pack_refresh_sprite_species refresh_sprite_species
+  def refresh_sprite_species
+    gen9pack_refresh_sprite_species
+    if @sprites[:back_form]
+      @sprites[:back_form].zoom_x = @sprites[:back_form].zoom_y = 2.0 / 3
+    end
+  end
+end

@@ -1,693 +1,693 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [LINKINGCORD]
-Name = Linking Cord
-NamePlural = Linking Cords
+Name = 联系绳
+NamePlural = 联系绳
 Pocket = Items
 Price = 2100
 FieldUse = OnPokemon
 Flags = Fling_30,EvolutionStone
-Description = A string exuding a mysterious energy of connection. It’s loved by certain Pokémon.
+Description = 蕴藏着不可思议能量的绳子，能从中感受到某种联系。某种宝可梦们很喜欢它。
 #-------------------------------
 [LEGENDPLATE]
-Name = Legend Plate
-NamePlural = Legend Plates
+Name = 传说石板
+NamePlural = 传说石板
 Pocket = Items
 Price = 20000
 SellPrice = 0
 Flags = Fling_90,Plate
-Description = A stone tablet to be held by a certain Pokémon. It the holder the power of every type there is.
+Description = 蕴含着万物之力的石板。让某种宝可梦携带后，可以获得一切属性的力量。
 #-------------------------------
 [BLANKPLATE]
-Name = Blank Plate
-NamePlural = Blank Plates
+Name = 净空石板
+NamePlural = 净空石板
 Pocket = Items
 Price = 10000
 SellPrice = 500
 Flags = Fling_90,Plate
-Description = An item to be held by a Pokémon. It is a stone tablet that boosts the power of Normal-type moves.
+Description = 一般属性的石板。让宝可梦携带后，可以增强一般属性招式的力量。
 #-------------------------------
 [HOPOBERRY]
-Name = Hopo Berry
-NamePlural = Hopo Berries
+Name = 花啤果
+NamePlural = 花啤果
 Pocket = Berries
 Price = 20
 Flags = Berry,Fling_10,NaturalGift_FIGHTING_80
-Description = A Berry that can be fed to a Pokémon to restore its PP.
+Description = 让宝可梦吃下后，可以回复PP。野生的宝可梦吃下后，对周围的反应会变得迟钝。
 #-------------------------------
 [HISUIANPOKEBALL]
-Name = Poké Ball
-NamePlural = Poké Balls
+Name = 精灵球
+NamePlural = 精灵球
 Pocket = PokeBalls
 Price = 500
 BattleUse = OnFoe
 Flags = PokeBall
-Description = A mysterious ball that can be thrown at wild Pokémon in order to catch them.
+Description = 不可思议的球。用于投向野生宝可梦并将其捕捉。需收集材料并通过工艺制作来生产。
 #-------------------------------
 [HISUIANGREATBALL]
-Name = Great Ball
-NamePlural = Great Balls
+Name = 超级球
+NamePlural = 超级球
 Pocket = PokeBalls
 Price = 900
 BattleUse = OnFoe
 Flags = PokeBall
-Description = A mysterious ball that provides a higher success catch rate than a standard Poké Ball.
+Description = 不可思议的球。比起精灵球来更容易捉到宝可梦的，性能还算不错的球。
 #-------------------------------
 [HISUIANULTRABALL]
-Name = Ultra Ball
-NamePlural = Ultra Balls
+Name = 高级球
+NamePlural = 高级球
 Pocket = PokeBalls
 Price = 1500
 BattleUse = OnFoe
 Flags = PokeBall
-Description = A mysterious ball that provides an even higher success catch rate than a Great Ball does.
+Description = 不可思议的球。比起超级球来更容易捉到宝可梦的，性能非常不错的球。
 #-------------------------------
 [FEATHERBALL]
-Name = Feather Ball
-NamePlural = Feather Balls
+Name = 飞羽球
+NamePlural = 飞羽球
 Pocket = PokeBalls
 Price = 700
 BattleUse = OnFoe
 Flags = PokeBall
-Description = A ball that flies fast and true ideal for catching nimble Pokémon or Pokémon that fly high in the air.
+Description = 能直线高速飞行的球。在捕捉动作快速的宝可梦及飞在高空的宝可梦时十分有效。
 #-------------------------------
 [WINGBALL]
-Name = Wing Ball
-NamePlural = Wing Balls
+Name = 飞翼球
+NamePlural = 飞翼球
 Pocket = PokeBalls
 Price = 1000
 BattleUse = OnFoe
 Flags = PokeBall
-Description = An improvement on the original Feather Ball design. It has a higher success rate than the Feather Ball.
+Description = 强化后的飞羽球。能直线高速飞行，在捕捉动作快速的宝可梦及飞在高空的宝可梦时十分有效。
 #-------------------------------
 [JETBALL]
-Name = Jet Ball
-NamePlural = Jet Balls
+Name = 飞梭球
+NamePlural = 飞梭球
 Pocket = PokeBalls
 Price = 1500
 BattleUse = OnFoe
 Flags = PokeBall
-Description = The ultimate iteration of the Feather Ball. It has an even higher success rate than the Wing Ball does.
+Description = 强化到最高阶的飞羽球。能直线高速飞行，在捕捉动作快速的宝可梦及飞在高空的宝可梦时十分有效。
 #-------------------------------
 [HISUIANHEAVYBALL]
-Name = Heavy Ball
-NamePlural = Heavy Balls
+Name = 沉重球
+NamePlural = 沉重球
 Pocket = PokeBalls
 Price = 700
 BattleUse = OnFoe
 Flags = PokeBall
-Description = A ball that is too heavy to throw, but it is highly effective to an unsuspecting Pokémon.
+Description = 沉重而无法远投，但若能命中掉以轻心的宝可梦，就能发挥强大的捕获能力。
 #-------------------------------
 [LEADENBALL]
-Name = Leaden Ball
-NamePlural = Leaden Balls
+Name = 超重球
+NamePlural = 超重球
 Pocket = PokeBalls
 Price = 1000
 BattleUse = OnFoe
 Flags = PokeBall
-Description = An improvement on the original Heavy Ball design. It has a higher success rate than the Heavy Ball.
+Description = 强化后的沉重球。沉重而无法远投，但若能命中掉以轻心的宝可梦，就能发挥强大的捕获能力。
 #-------------------------------
 [GIGATONBALL]
-Name = Gigaton Ball
-NamePlural = Gigaton Balls
+Name = 巨重球
+NamePlural = 巨重球
 Pocket = PokeBalls
 Price = 1500
 BattleUse = OnFoe
 Flags = PokeBall
-Description = The ultimate iteration of the Heavy Ball. It has an even higher success rate than the Leaden Ball does.
+Description = 强化到最高阶的沉重球。沉重而无法远投，但若能命中掉以轻心的宝可梦，就能发挥强大的捕获能力。
 #-------------------------------
 [ORIGINBALL]
-Name = Origin Ball
-NamePlural = Origin Balls
+Name = 起源球
+NamePlural = 起源球
 Pocket = PokeBalls
 Price = 0
 BattleUse = OnFoe
 Flags = PokeBall
-Description = An irreplicable Poké Ball that was once used to catch the frenzied Pokémon at the Temple of Sinnoh.
+Description = 独一无二的特殊精灵球。能够捕捉在神奥神殿狂暴大闹的宝可梦。
 #-------------------------------
 [STRANGEBALL]
-Name = Strange Ball
-NamePlural = Strange Balls
+Name = 奇异球
+NamePlural = 奇异球
 Pocket = PokeBalls
 Price = 0
 BattleUse = OnFoe
 Flags = PokeBall
-Description = A strange looking Poke Ball that arrived from the past Sinnoh.
+Description = 来自过去神奥地区的、外观奇特的精灵球。
 #-------------------------------
 [GIMMIGHOULCOIN]
-Name = Gimmighoul Coin
-NamePlural = Gimmighoul Coins
+Name = 索财灵的硬币
+NamePlural = 索财灵的硬币
 Pocket = Items
 Price = 0
 Flags = Fling_10
-Description = An item that accidentally dropped by a Pokémon. It seems that Gimmighoul treasure and hoard these.
+Description = 宝可梦不小心掉落的物品。索财灵似乎会把它们收集并囤积起来。
 #-------------------------------
 [ROTOMPHONE]
-Name = Rotom Phone
-NamePlural = Rotom Phones
+Name = 手机洛托姆
+NamePlural = 手机洛托姆
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = The latest model of smartphone. A Rotom lives within it, and it can be used to run all sorts of handy apps.
+Description = 被一种叫洛托姆的宝可梦潜入到了里面的最新型智能手机。能够启动便利的App。
 #-------------------------------
 [SCARLETBOOK]
-Name = Scarlet Book
-NamePlural = Scarlet Books
+Name = 朱之书
+NamePlural = 朱之书
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A record of the Heath's expedition on the Great Crater of Paldea. It has the name "Sada" written on it.
+Description = 由海哲撰写的帕底亚巨坑探险记。以拙劣的字迹写着“奥琳”二字。
 #-------------------------------
 [VIOLETBOOK]
-Name = Violet Book
-NamePlural = Violet Books
+Name = 紫之书
+NamePlural = 紫之书
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A record of the Heath's expedition on the Great Crater of Paldea. It has the name "Turo" written on it.
+Description = 由海哲撰写的帕底亚巨坑探险记。以拙劣的字迹写着“弗图”二字。
 #-------------------------------
 [TEALMASK]
-Name = Teal Mask
-NamePlural = Teal Masks
+Name = 碧草面具
+NamePlural = 碧草面具
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem,Fling_60
-Description = A teal mask patterned after the face of an ogre. Dropped by Ogerpon after visiting the Festival of Masks.
+Description = 模仿鬼的脸制成的绿色面具。面具是捡到的，在掩面祭遇到的孩子把它掉在了台阶上。
 #-------------------------------
 [INDIGODISK]
-Name = Indigo Disk
-NamePlural = Indigo Disks
+Name = 蓝之光碟
+NamePlural = 蓝之光碟
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A mysterious disk with an indigo shine to it, given by the Top Champion. It seems to be tied to Area Zero.
+Description = 从首席冠军那里得到的散发着蓝色光辉的神秘光碟。似乎和第零区有关。
 #-------------------------------
 [MYTHICALPECHABERRY]
-Name = Mythical Pecha Berry
-NamePlural = Mythical Pecha Berries
+Name = 幻之桃桃果
+NamePlural = 幻之桃桃果
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Pecha Berry of the highest quality. It's one of every a few years berry that carefully tended by an expert.
+Description = 据说每隔数年才会在匠人精心栽培的桃桃树上结出一颗的最高级桃桃果。光泽与众不同。
 #-------------------------------
 [SYNCHROMACHINE]
-Name = Synchro Machine
-NamePlural = Synchro Machines
+Name = 同步器
+NamePlural = 同步器
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A device that synchronizes your mind and feelings with your Pokémon's as one. It's still a prototype—hence.
+Description = 能与宝可梦的情感同步，让宝可梦帮忙做各种事情的装置。由于是试制品，外观十分朴素。
 #-------------------------------
 [BRIARSBOOK]
-Name = Briar's Book
-NamePlural = Briar's Books
+Name = 零之秘宝
+NamePlural = 零之秘宝
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A proof copy of the exploration notes, along with Briar's thoughts covering the Area Zero Underdepths.
+Description = 零之大空洞探险记的样书。里面用长篇的文章记载着调查中发生的事件和白蕾雅老师的考察内容。
 #-------------------------------
 [MEGASHARD]
-Name = Mega Shard
-NamePlural = Mega Shards
+Name = 超级碎片
+NamePlural = 超级碎片
 Pocket = Items
 Price = 0
-Description = A mysterious shard found by smashing Mega Crystals. It seems that some people collect these shards.
+Description = 用宝可梦的招式破坏超级结晶就能获得的神奇碎片。
 #-------------------------------
 [REDCANARIPLUSHLV1]
-Name = Red Canari Plush
-NamePlural = Red Canari Plushies
+Name = 红色卡娜莉玩偶
+NamePlural = 红色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a red charm. It slightly boosts the Exp. Points that Pokémon can get.
+Description = 手持红色护符的卡娜莉的玩偶。拥有后，能获得的经验值就会增加。
 #-------------------------------
 [REDCANARIPLUSHLV2]
-Name = Red Canari Plush
-NamePlural = Red Canari Plushies
+Name = 红色卡娜莉玩偶
+NamePlural = 红色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a red charm. It boosts the Exp. Points that Pokémon can get.
+Description = 手持红色护符的卡娜莉的玩偶。拥有后，能获得的经验值就会增加很多。
 #-------------------------------
 [REDCANARIPLUSHLV3]
-Name = Red Canari Plush
-NamePlural = Red Canari Plushies
+Name = 红色卡娜莉玩偶
+NamePlural = 红色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a red charm. It greatly boosts the Exp. Points that Pokémon can get.
+Description = 手持红色护符的卡娜莉的玩偶。拥有后，能获得的经验值就会增加相当多。
 #-------------------------------
 [GOLDCANARIPLUSHLV1]
-Name = Gold Canari Plush
-NamePlural = Gold Canari Plushies
+Name = 金色卡娜莉玩偶
+NamePlural = 金色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a gold charm. It slightly increases the battle's prize money you get.
+Description = 手持金色护符的卡娜莉的玩偶。拥有后，能获得的奖金就会增加。
 #-------------------------------
 [GOLDCANARIPLUSHLV2]
-Name = Gold Canari Plush
-NamePlural = Gold Canari Plushies
+Name = 金色卡娜莉玩偶
+NamePlural = 金色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a gold charm. It increases the battle's prize money you get.
+Description = 手持金色护符的卡娜莉的玩偶。拥有后，能获得的奖金就会增加很多。
 #-------------------------------
 [GOLDCANARIPLUSHLV3]
-Name = Gold Canari Plush
-NamePlural = Gold Canari Plushies
+Name = 金色卡娜莉玩偶
+NamePlural = 金色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a gold charm. It greatly increases the battle's prize money you get.
+Description = 手持金色护符的卡娜莉的玩偶。拥有后，能获得的奖金就会增加相当多。
 #-------------------------------
 [PINKCANARIPLUSHLV1]
-Name = Pink Canari Plush
-NamePlural = Pink Canari Plushies
+Name = 粉红色卡娜莉玩偶
+NamePlural = 粉红色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a pink charm. It slightly increases the number of Mega Shards you get.
+Description = 手持粉红色护符的卡娜莉的玩偶。拥有后，出现的超级碎片就会增加。
 #-------------------------------
 [PINKCANARIPLUSHLV2]
-Name = Pink Canari Plush
-NamePlural = Pink Canari Plushies
+Name = 粉红色卡娜莉玩偶
+NamePlural = 粉红色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a pink charm. It increases the number of Mega Shards you get.
+Description = 手持粉红色护符的卡娜莉的玩偶。拥有后，出现的超级碎片就会增加很多。
 #-------------------------------
 [PINKCANARIPLUSHLV3]
-Name = Pink Canari Plush
-NamePlural = Pink Canari Plushies
+Name = 粉红色卡娜莉玩偶
+NamePlural = 粉红色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a pink charm. It greatly increases the number of Mega Shards you get.
+Description = 手持粉红色护符的卡娜莉的玩偶。拥有后，出现的超级碎片就会增加相当多。
 #-------------------------------
 [GREENCANARIPLUSHLV1]
-Name = Green Canari Plush
-NamePlural = Green Canari Plushies
+Name = 绿色卡娜莉玩偶
+NamePlural = 绿色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a green charm. It makes you a little less likely to black out from taking damage.
+Description = 手持绿色护符的卡娜莉的玩偶。拥有后，会不容易昏倒。
 #-------------------------------
 [GREENCANARIPLUSHLV2]
-Name = Green Canari Plush
-NamePlural = Green Canari Plushies
+Name = 绿色卡娜莉玩偶
+NamePlural = 绿色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a green charm. It makes you a less likely to black out from taking damage.
+Description = 手持绿色护符的卡娜莉的玩偶。拥有后，会很不容易昏倒。
 #-------------------------------
 [GREENCANARIPLUSHLV3]
-Name = Green Canari Plush
-NamePlural = Green Canari Plushies
+Name = 绿色卡娜莉玩偶
+NamePlural = 绿色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a green charm. It makes you a lot less likely to black out from taking damage.
+Description = 手持绿色护符的卡娜莉的玩偶。拥有后，会相当不容易昏倒。
 #-------------------------------
 [BLUECANARIPLUSHLV1]
-Name = Blue Canari Plush
-NamePlural = Blue Canari Plushies
+Name = 蓝色卡娜莉玩偶
+NamePlural = 蓝色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a blue charm. It slightly boosts your chance of catching Pokémon.
+Description = 手持蓝色护符的卡娜莉的玩偶。拥有后，能容易地捕捉宝可梦。
 #-------------------------------
 [BLUECANARIPLUSHLV2]
-Name = Blue Canari Plush
-NamePlural = Blue Canari Plushies
+Name = 蓝色卡娜莉玩偶
+NamePlural = 蓝色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a blue charm. It boosts your chance of catching Pokémon.
+Description = 手持蓝色护符的卡娜莉的玩偶。拥有后，能很容易地捕捉宝可梦。
 #-------------------------------
 [BLUECANARIPLUSHLV3]
-Name = Blue Canari Plush
-NamePlural = Blue Canari Plushies
+Name = 蓝色卡娜莉玩偶
+NamePlural = 蓝色卡娜莉玩偶
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A Canari plush holding a blue charm. It greatly boosts your chance of catching Pokémon.
+Description = 手持蓝色护符的卡娜莉的玩偶。拥有后，能相当容易地捕捉宝可梦。
 #-------------------------------
 [HYPERCHERIBERRY]
-Name = Hyper Cheri Berry
-NamePlural = Hyper Cheri Berries
+Name = 异次元樱子果
+NamePlural = 异次元樱子果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. Its spicy kick is great when added to curries.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。有辣味所以适合用来做咖喱。
 #-------------------------------
 [HYPERCHESTOBERRY]
-Name = Hyper Chesto Berry
-NamePlural = Hyper Chesto Berries
+Name = 异次元零余果
+NamePlural = 异次元零余果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. Its dry flavor offers a good balance in sweet cream.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。有涩味所以适合用来做奶油。
 #-------------------------------
 [HYPERPECHABERRY]
-Name = Hyper Pecha Berry
-NamePlural = Hyper Pecha Berries
+Name = 异次元桃桃果
+NamePlural = 异次元桃桃果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. Its sweet flavor makes it a great ingredient for meringue.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。有甜味所以适合用来做蛋白霜。
 #-------------------------------
 [HYPERRAWSTBERRY]
-Name = Hyper Rawst Berry
-NamePlural = Hyper Rawst Berries
+Name = 异次元莓莓果
+NamePlural = 异次元莓莓果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. Its bitter bite works beautifully in chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。有苦味所以适合用来做巧克力。
 #-------------------------------
 [HYPERASPEARBERRY]
-Name = Hyper Aspear Berry
-NamePlural = Hyper Aspear Berries
+Name = 异次元利木果
+NamePlural = 异次元利木果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. Its sour bite makes it perfect for stewing into a confiture.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。有酸味所以适合用来做蜜饯。
 #-------------------------------
 [HYPERORANBERRY]
-Name = Hyper Oran Berry
-NamePlural = Hyper Oran Berries
+Name = 异次元橙橙果
+NamePlural = 异次元橙橙果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries, meringue, chocolate, and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱、蛋白霜、巧克力和蜜饯。
 #-------------------------------
 [HYPERPERSIMBERRY]
-Name = Hyper Persim Berry
-NamePlural = Hyper Persim Berries
+Name = 异次元柿仔果
+NamePlural = 异次元柿仔果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries, cream, chocolate, and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱、奶油、巧克力和蜜饯。
 #-------------------------------
 [HYPERLUMBERRY]
-Name = Hyper Lum Berry
-NamePlural = Hyper Lum Berries
+Name = 异次元木子果
+NamePlural = 异次元木子果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries, cream, meringue, and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱、奶油、蛋白霜和蜜饯。
 #-------------------------------
 [HYPERSITRUSBERRY]
-Name = Hyper Sitrus Berry
-NamePlural = Hyper Sitrus Berries
+Name = 异次元文柚果
+NamePlural = 异次元文柚果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries, cream, meringue, and chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱、奶油、蛋白霜和巧克力。
 #-------------------------------
 [HYPERPOMEGBERRY]
-Name = Hyper Pomeg Berry
-NamePlural = Hyper Pomeg Berries
+Name = 异次元榴石果
+NamePlural = 异次元榴石果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries and meringue.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱和蛋白霜。
 #-------------------------------
 [HYPERKELPSYBERRY]
-Name = Hyper Kelpsy Berry
-NamePlural = Hyper Kelpsy Berries
+Name = 异次元藻根果
+NamePlural = 异次元藻根果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream and chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油和巧克力。
 #-------------------------------
 [HYPERQUALOTBERRY]
-Name = Hyper Qualot Berry
-NamePlural = Hyper Qualot Berries
+Name = 异次元比巴果
+NamePlural = 异次元比巴果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in meringue and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蛋白霜和蜜饯。
 #-------------------------------
 [HYPERHONDEWBERRY]
-Name = Hyper Hondew Berry
-NamePlural = Hyper Hondew Berries
+Name = 异次元哈密果
+NamePlural = 异次元哈密果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油和蜜饯。
 #-------------------------------
 [HYPERGREPABERRY]
-Name = Hyper Grepa Berry
-NamePlural = Hyper Grepa Berries
+Name = 异次元萄葡果
+NamePlural = 异次元萄葡果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱。
 #-------------------------------
 [HYPERTAMATOBERRY]
-Name = Hyper Tamato Berry
-NamePlural = Hyper Tamato Berries
+Name = 异次元茄番果
+NamePlural = 异次元茄番果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油。
 #-------------------------------
 [HYPEROCCABERRY]
-Name = Hyper Occa Berry
-NamePlural = Hyper Occa Berries
+Name = 异次元巧可果
+NamePlural = 异次元巧可果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in meringue.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蛋白霜。
 #-------------------------------
 [HYPERPASSHOBERRY]
-Name = Hyper Passho Berry
-NamePlural = Hyper Passho Berries
+Name = 异次元千香果
+NamePlural = 异次元千香果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做巧克力。
 #-------------------------------
 [HYPERWACANBERRY]
-Name = Hyper Wacan Berry
-NamePlural = Hyper Wacan Berries
+Name = 异次元烛木果
+NamePlural = 异次元烛木果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蜜饯。
 #-------------------------------
 [HYPERRINDOBERRY]
-Name = Hyper Rindo Berry
-NamePlural = Hyper Rindo Berries
+Name = 异次元罗子果
+NamePlural = 异次元罗子果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱。
 #-------------------------------
 [HYPERYACHEBERRY]
-Name = Hyper Yache Berry
-NamePlural = Hyper Yache Berries
+Name = 异次元番荔果
+NamePlural = 异次元番荔果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油。
 #-------------------------------
 [HYPERCHOPLEBERRY]
-Name = Hyper Chople Berry
-NamePlural = Hyper Chople Berries
+Name = 异次元莲蒲果
+NamePlural = 异次元莲蒲果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in meringue.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蛋白霜。
 #-------------------------------
 [HYPERKEBIABERRY]
-Name = Hyper Kebia Berry
-NamePlural = Hyper Kebia Berries
+Name = 异次元通通果
+NamePlural = 异次元通通果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做巧克力。
 #-------------------------------
 [HYPERSHUCABERRY]
-Name = Hyper Shuca Berry
-NamePlural = Hyper Shuca Berries
+Name = 异次元腰木果
+NamePlural = 异次元腰木果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蜜饯。
 #-------------------------------
 [HYPERCOBABERRY]
-Name = Hyper Coba Berry
-NamePlural = Hyper Coba Berries
+Name = 异次元棱瓜果
+NamePlural = 异次元棱瓜果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱。
 #-------------------------------
 [HYPERPAYAPABERRY]
-Name = Hyper Payapa Berry
-NamePlural = Hyper Payapa Berries
+Name = 异次元福禄果
+NamePlural = 异次元福禄果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油。
 #-------------------------------
 [HYPERTANGABERRY]
-Name = Hyper Tanga Berry
-NamePlural = Hyper Tanga Berries
+Name = 异次元扁樱果
+NamePlural = 异次元扁樱果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in meringue.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蛋白霜。
 #-------------------------------
 [HYPERCHARTIBERRY]
-Name = Hyper Charti Berry
-NamePlural = Hyper Charti Berries
+Name = 异次元草蚕果
+NamePlural = 异次元草蚕果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做巧克力。
 #-------------------------------
 [HYPERKASIBBERRY]
-Name = Hyper Kasib Berry
-NamePlural = Hyper Kasib Berries
+Name = 异次元佛柑果
+NamePlural = 异次元佛柑果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做蜜饯。
 #-------------------------------
 [HYPERHABANBERRY]
-Name = Hyper Haban Berry
-NamePlural = Hyper Haban Berries
+Name = 异次元莓榴果
+NamePlural = 异次元莓榴果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream and meringue.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油和蛋白霜。
 #-------------------------------
 [HYPERCOLBURBERRY]
-Name = Hyper Colbur Berry
-NamePlural = Hyper Colbur Berries
+Name = 异次元刺耳果
+NamePlural = 异次元刺耳果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in cream and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做奶油和蜜饯。
 #-------------------------------
 [HYPERBABIRIBERRY]
-Name = Hyper Babiri Berry
-NamePlural = Hyper Babiri Berries
+Name = 异次元霹霹果
+NamePlural = 异次元霹霹果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in chocolate and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做巧克力和蜜饯。
 #-------------------------------
 [HYPERCHILANBERRY]
-Name = Hyper Chilan Berry
-NamePlural = Hyper Chilan Berries
+Name = 异次元灯浆果
+NamePlural = 异次元灯浆果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries and chocolate.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱和巧克力。
 #-------------------------------
 [HYPERROSELIBERRY]
-Name = Hyper Roseli Berry
-NamePlural = Hyper Roseli Berries
+Name = 异次元洛玫果
+NamePlural = 异次元洛玫果
 Pocket = Berries
 Price = 0
 Flags = Berry
-Description = A mysterious Berry found in Hyperspace Lumiose. It goes well in curries and confitures.
+Description = 在异次元密阿雷找到的神奇树果。最适合作为甜甜圈的材料。适合用来做咖喱和蜜饯。
 #-------------------------------
 [CANARIBREAD]
-Name = Canari Bread
-NamePlural = Canari Breads
+Name = 卡娜莉面包
+NamePlural = 卡娜莉面包
 Pocket = Medicine
 Price = 0
 FieldUse = OnPokemon
 BattleUse = OnPokemon
 Flags = Fling_30
-Description = A bun made to look like Canari's face. It can be used to restore 100 HP to a Pokémon.
+Description = 以卡娜莉的脸为造型制成的面包。能让1只宝可梦回复100HP。
 #-------------------------------
 [LUMIOSIANBUTTER]
-Name = Lumiosian Butter
-NamePlural = Lumiosian Butters
-PortionName = pack of Lumiosian Butter
-PortionNamePlural = packs of Lumiosian Butter
+Name = 密阿雷黄油
+NamePlural = 密阿雷黄油
+PortionName = 密阿雷黄油
+PortionNamePlural = 密阿雷黄油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = Some of the best butter produced in the Kalos region. Highly sought after by the cooks of Lumiose.
+Description = 卡洛斯地区最高级的黄油。在密阿雷市也是懂行人才知道的佳品。可以用它制作好的甜甜圈。
 #-------------------------------
 [NICEBUTTER]
-Name = Nice Butter
-NamePlural = Nice Butters
-PortionName = pack of Nice Butter
-PortionNamePlural = packs of Nice Butter
+Name = 超级黄油
+NamePlural = 超级黄油
+PortionName = 超级黄油
+PortionNamePlural = 超级黄油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A nice pack of butter found in Hyperspace Lumiose. With it, you could make higher quality donuts.
+Description = 在异次元密阿雷找到的黄油。可以用它制作比迄今为止更高一档次的甜甜圈。
 #-------------------------------
 [GREATBUTTER]
-Name = Great Butter
-NamePlural = Great Butters
-PortionName = pack of Great Butter
-PortionNamePlural = packs of Great Butter
+Name = 高级黄油
+NamePlural = 高级黄油
+PortionName = 高级黄油
+PortionNamePlural = 高级黄油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A great pack of butter found in Hyperspace Lumiose. With it, you could make higher quality donuts.
+Description = 在异次元密阿雷找到的厉害的黄油。可以用它制作比迄今为止更高一档次的甜甜圈。
 #-------------------------------
 [AMAZINGBUTTER]
-Name = Amazing Butter
-NamePlural = Amazing Butters
-PortionName = pack of Amazing Butter
-PortionNamePlural = packs of Amazing Butter
+Name = 究极黄油
+NamePlural = 究极黄油
+PortionName = 究极黄油
+PortionNamePlural = 究极黄油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = An amazing pack of butter found in Hyperspace Lumiose. With it, you could make higher quality donuts.
+Description = 在异次元密阿雷找到的相当厉害的黄油。可以用它制作比迄今为止更高一档次的甜甜圈。
 #-------------------------------
 [SUPREMEBUTTER]
-Name = Supreme Butter
-NamePlural = Supreme Butters
-PortionName = pack of Supreme Butter
-PortionNamePlural = packs of Supreme Butter
+Name = 大师黄油
+NamePlural = 大师黄油
+PortionName = 大师黄油
+PortionNamePlural = 大师黄油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A supreme pack of butter found in Hyperspace Lumiose. With it, you could make higher quality donuts.
+Description = 在异次元密阿雷找到的极其厉害的黄油。可以用它制作比迄今为止更高一档次的甜甜圈。
 #-------------------------------
 [HYPERSPACEBUTTER]
-Name = Hyperspace Butter
-NamePlural = Hyperspace Butters
-PortionName = pack of Hyperspace Butter
-PortionNamePlural = packs of Hyperspace Butter
+Name = 异次元黄油
+NamePlural = 异次元黄油
+PortionName = 异次元黄油
+PortionNamePlural = 异次元黄油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = The absolute ultimate butter found in Hyperspace Lumiose. With it, you could make higher quality donuts.
+Description = 在异次元密阿雷找到的最高级的黄油。可以用它制作比迄今为止更高一档次的甜甜圈。
 #-------------------------------
 [HOENNIANSALT]
-Name = Hoennian Salt
-NamePlural = Hoennian Salts
+Name = 丰缘的粗盐
+NamePlural = 丰缘的粗盐
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A coarse salt harvested in the Hoenn region. A tiny pinch will impart a wondrous depth of flavor.
+Description = 在丰缘地区可获得的稀少粗盐。据说只用小小一撮就能让味道充满无限的层次感。
 #-------------------------------
 [EPICENOIRE]
-Name = Épice Noire
-NamePlural = Épice Noires
+Name = 黑香料
+NamePlural = 黑香料
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = A mysterious, highly prized spice of the Rust Syndicate that elevates any dish to dreamlike perfection.
+Description = 备受锈蚀组重用的神秘香料。听说只要轻轻一撒，不管什么菜肴都能变成最棒的滋味，吃了仿佛置身梦境。
 #-------------------------------
 [ARBOLIVAOIL]
-Name = Arboliva Oil
-NamePlural = Arboliva Oils
+Name = 奥利瓦油
+NamePlural = 奥利瓦油
 Pocket = KeyItems
 Price = 0
 Flags = KeyItem
-Description = Oil from Paldea's Arboliva, said to taste heavenly. How Corbeau obtained it remains a mystery.
+Description = 乌羽通过可疑的门路弄到手。是帕底亚地区的奥利瓦的油，据说味道好到升天。
 #-------------------------------

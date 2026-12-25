@@ -1,11 +1,11 @@
 ################################################################################
 # 
-# Battle::Battler class changes.
+# Battle::Battler 类的修改。
 # 
 ################################################################################
 class Battle::Battler
   #-----------------------------------------------------------------------------
-  # Sleep
+  # 睡眠
   #-----------------------------------------------------------------------------
   def pbSleepDuration(duration = -1)
     duration = 2 + @battle.pbRandom(3) if duration <= 0
@@ -15,7 +15,7 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Freeze
+  # 冰冻
   #-----------------------------------------------------------------------------
   def pbFreeze(user = nil, msg = nil)
     duration = Settings::CHAMPIONS_MECHANICS ? 3 : 0
@@ -23,7 +23,7 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Drowsy utilities. 
+  # 瞌睡相关方法。 
   #-----------------------------------------------------------------------------
   def drowsy?
     return pbHasStatus?(:DROWSY)
@@ -46,7 +46,7 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Frostbite utilities. 
+  # 冻伤相关方法。 
   #-----------------------------------------------------------------------------
   def frostbite?
     return pbHasStatus?(:FROSTBITE)
@@ -65,7 +65,7 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Aliased to check for Drowsy/Frostbite. 
+  # 添加检查瞌睡/冻伤的别名方法。 
   #-----------------------------------------------------------------------------
   alias gen9pack_pbHasStatus? pbHasStatus?
   def pbHasStatus?(checkStatus)
@@ -80,9 +80,9 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Aliased to check for Drowsy/Frostbite immunities.
-  # -Effects that make a battler immune to Sleep also make them immune to Drowsy.
-  # =Effects that make a battler immune to Freeze also make them immune to Frostbite.
+  # 添加检查瞌睡/冻伤免疫的别名方法。
+  # -使战斗者免疫睡眠的效果也会使其免疫瞌睡。
+  # -使战斗者免疫冰冻的效果也会使其免疫冻伤。
   #-----------------------------------------------------------------------------
   alias gen9pack_pbCanInflictStatus? pbCanInflictStatus?
   def pbCanInflictStatus?(newStatus, user, showMessages, move = nil, ignoreStatus = false)
@@ -95,56 +95,56 @@ class Battle::Battler
     if [:DROWSY, :FROSTBITE].include?(newStatus)
       self_inflicted = (user && user.index == @index)
       #-------------------------------------------------------------------------
-      # General immunities.
+      # 通用免疫。
       #-------------------------------------------------------------------------
-      # Already have that status problem
+      # 已经处于该异常状态
       if self.status == newStatus && !ignoreStatus
         if showMessages
-          @battle.pbDisplay(_INTL("{1} is already drowsy!", pbThis))      if newStatus == :DROWSY
-          @battle.pbDisplay(_INTL("{1} is already frostbitten!", pbThis)) if newStatus == :FROSTBITE
+          @battle.pbDisplay(_INTL("{1}已经陷入瞌睡状态了。", pbThis))      if newStatus == :DROWSY
+          @battle.pbDisplay(_INTL("{1}已经处于冻伤状态了。", pbThis)) if newStatus == :FROSTBITE
         end
         return false
       end
-      # Trying to replace a status problem with another one
-      if self.status != :NONE && !ignoreStatus && !(self_inflicted && move)   # Rest can replace a status problem
-        @battle.pbDisplay(_INTL("It doesn't affect {1}...", pbThis(true))) if showMessages
+      # 尝试用另一种异常状态替换当前异常状态
+      if self.status != :NONE && !ignoreStatus && !(self_inflicted && move)   # 睡觉可以替换异常状态
+        @battle.pbDisplay(_INTL("这对{1}，好像没有效果……", pbThis(true))) if showMessages
         return false
       end
-      # Trying to inflict a status problem on a Pokémon behind a substitute
+      # 尝试对替身后的宝可梦施加异常状态
       if @effects[PBEffects::Substitute] > 0 && !(move && move.ignoresSubstitute?(user)) &&
         !self_inflicted
-        @battle.pbDisplay(_INTL("It doesn't affect {1}...", pbThis(true))) if showMessages
+        @battle.pbDisplay(_INTL("这对{1}，好像没有效果……", pbThis(true))) if showMessages
         return false
       end
-      # Weather immunity
+      # 天气免疫
       if newStatus == :FROSTBITE && [:Sun, :HarshSun].include?(effectiveWeather)
-        @battle.pbDisplay(_INTL("It doesn't affect {1}...", pbThis(true))) if showMessages
+        @battle.pbDisplay(_INTL("这对{1}，好像没有效果……", pbThis(true))) if showMessages
         return false
       end
-      # Terrains immunity
+      # 场地免疫
       if affectedByTerrain? && @battle.field.terrain == :Electric && newStatus == :DROWSY
-        @battle.pbDisplay(_INTL("{1} surrounds itself with electrified terrain!", pbThis)) if showMessages
+        @battle.pbDisplay(_INTL("{1}正受到电气场地的保护！", pbThis)) if showMessages
         return false
       end
-      # Uproar immunity
+      # 吵闹免疫
       if newStatus == :DROWSY && !(hasActiveAbility?(:SOUNDPROOF) && !beingMoldBroken?)
         @battle.allBattlers(true).each do |b|
           next if b.effects[PBEffects::Uproar] == 0
-          @battle.pbDisplay(_INTL("But the uproar kept {1} awake!", pbThis(true))) if showMessages
+          @battle.pbDisplay(_INTL("但是，{1}被吵得无法入睡！", pbThis(true))) if showMessages
           return false
         end
       end
-      # Type immunities
+      # 属性免疫
       hasImmuneType = false
       hasImmuneType |= pbHasType?(:ICE) if newStatus == :FROSTBITE
       if hasImmuneType
-        @battle.pbDisplay(_INTL("It doesn't affect {1}...", pbThis(true))) if showMessages
+        @battle.pbDisplay(_INTL("这对{1}，好像没有效果……", pbThis(true))) if showMessages
         return false
       end
       #-------------------------------------------------------------------------
-      # Ability immunities. 
-      # Abilities that block Sleep also block Drowsiness.
-      # Abilities that block Freeze also block Frostbites.
+      # 特性免疫。 
+      # 阻挡睡眠的特性也会阻挡瞌睡。
+      # 阻挡冰冻的特性也会阻挡冻伤。
       #-------------------------------------------------------------------------
       immuneByAbility = false
       immAlly = nil
@@ -168,18 +168,18 @@ class Battle::Battler
           msg = ""
           if Battle::Visuals::USE_ABILITY_SPLASH
             case originalStatus
-            when :SLEEP  then msg = _INTL("{1} stays alert!", pbThis)
-            when :FROZEN then msg = _INTL("{1} cannot be frostbitten!", pbThis)
+            when :SLEEP  then msg = _INTL("{1}不会睡着！", pbThis)
+            when :FROZEN then msg = _INTL("{1}不会被冻伤！", pbThis)
             end
           elsif immAlly
             case originalStatus
-            when :SLEEP  then msg = _INTL("{1} stays alert because of {2}'s {3}!", pbThis, immAlly.pbThis(true), immAlly.abilityName)
-            when :FROZEN then msg = _INTL("{1} cannot be frostbitten because of {2}'s {3}!", pbThis, immAlly.pbThis(true), immAlly.abilityName)
+            when :SLEEP  then msg = _INTL("因为{2}{3}，{1}不会睡着！", pbThis, immAlly.pbThis(true), immAlly.abilityName)
+            when :FROZEN then msg = _INTL("因为{2}{3}，{1}不会被冻伤！", pbThis, immAlly.pbThis(true), immAlly.abilityName)
             end
           else
             case originalStatus
-            when :SLEEP  then msg = _INTL("{1}'s {2} prevents drowsiness!", pbThis, abilityName)
-            when :FROZEN then msg = _INTL("{1}'s {2} prevents frostbites!", pbThis, abilityName)
+            when :SLEEP  then msg = _INTL("由于{2}，{1}不会陷入瞌睡状态！", pbThis, abilityName)
+            when :FROZEN then msg = _INTL("由于{2}，{1}不会被冻伤！", pbThis, abilityName)
             end
           end
           @battle.pbDisplay(msg)
@@ -187,10 +187,10 @@ class Battle::Battler
         end
         return false
       end
-      # Safeguard immunity
+      # 神秘之幕免疫
       if pbOwnSide.effects[PBEffects::Safeguard] > 0 && !self_inflicted && move &&
         !(user && user.hasActiveAbility?(:INFILTRATOR))
-        @battle.pbDisplay(_INTL("{1}'s team is protected by Safeguard!", pbThis)) if showMessages
+        @battle.pbDisplay(_INTL("{1}正受到神秘之幕的保护！", pbThis)) if showMessages
         return false
       end
       return true
@@ -200,7 +200,7 @@ class Battle::Battler
   end
 
   #-----------------------------------------------------------------------------
-  # Aliased for inflicting the Drowsy/Frostbite status conditions.
+  # 添加施加瞌睡/冻伤异常状态的别名方法。
   #-----------------------------------------------------------------------------
   alias gen9pack_pbInflictStatus pbInflictStatus
   def pbInflictStatus(newStatus, newStatusCount = 0, msg = nil, user = nil)
@@ -213,32 +213,32 @@ class Battle::Battler
       self.status      = newStatus
       self.statusCount = newStatusCount
       @effects[PBEffects::Toxic] = 0
-      # Show animation
+      # 播放动画
       anim_name = GameData::Status.get(newStatus).animation
       anim_name = GameData::Status.get(oldStatus).animation if !anim_name
       @battle.pbCommonAnimation(anim_name, self) if anim_name
-      # Show message
+      # 显示消息
       if msg && !msg.empty?
         @battle.pbDisplay(msg)
       else
         case newStatus
         when :DROWSY
-          @battle.pbDisplay(_INTL("{1} grew drowsy!\nIt may be too sleepy to move!", pbThis))
+          @battle.pbDisplay(_INTL("{1}打起了瞌睡！\n它可能困得无法行动！", pbThis))
         when :FROSTBITE
-          @battle.pbDisplay(_INTL("{1} was frostbitten!", pbThis))
+          @battle.pbDisplay(_INTL("{1}被冻伤了！", pbThis))
         end
       end
-      # Form change check
+      # 检查形态变化
       pbCheckFormOnStatusChange
-      # Poison Puppeteer
+      # 毒傀儡
       if user&.abilityActive?
         Battle::AbilityEffects.triggerOnDealingStatus(user.ability, user, self, newStatus)
       end
-      # Synchronize
+      # 同步
       if abilityActive?
         Battle::AbilityEffects.triggerOnStatusInflicted(self.ability, self, user, newStatus)
       end
-      # Status cures
+      # 治愈异常状态
       pbItemStatusCureCheck
       pbAbilityStatusCureCheck
     else
@@ -247,7 +247,7 @@ class Battle::Battler
   end
   
   #-----------------------------------------------------------------------------
-  # Generalised status displays.
+  # 通用的异常状态显示。
   #-----------------------------------------------------------------------------
 
   def pbContinueStatus
@@ -260,26 +260,26 @@ class Battle::Battler
     yield if block_given?
     case self.status
     when :SLEEP
-      @battle.pbDisplay(_INTL("{1} is fast asleep.", pbThis))
+      @battle.pbDisplay(_INTL("{1}正在呼呼大睡。", pbThis))
     when :POISON
-      @battle.pbDisplay(_INTL("{1} was hurt by poison!", pbThis))
+      @battle.pbDisplay(_INTL("{1}受到了毒的伤害！", pbThis))
     when :BURN
-      @battle.pbDisplay(_INTL("{1} was hurt by its burn!", pbThis))
+      @battle.pbDisplay(_INTL("{1}受到了灼伤的伤害！", pbThis))
     when :PARALYSIS
-      @battle.pbDisplay(_INTL("{1} is paralyzed! It can't move!", pbThis))
+      @battle.pbDisplay(_INTL("{1}因身体麻痹而无法行动！", pbThis))
     when :FROZEN
-      @battle.pbDisplay(_INTL("{1} is frozen solid!", pbThis))
+      @battle.pbDisplay(_INTL("{1}因冻住了而无法行动！", pbThis))
     when :DROWSY
-      @battle.pbDisplay(_INTL("{1} is too drowsy to move!", pbThis))
+      @battle.pbDisplay(_INTL("{1}太困了，无法行动！", pbThis))
 	  PBDebug.log("[Status continues] #{pbThis}'s drowsy count is #{@statusCount}")
     when :FROSTBITE
-      @battle.pbDisplay(_INTL("{1} was hurt by its frostbite!", pbThis))
+      @battle.pbDisplay(_INTL("{1}受到了冻伤的伤害！", pbThis))
     end
     PBDebug.log("[Status continues] #{pbOfThis} sleep count is #{@statusCount}") if self.status == :SLEEP
   end
 
   #-----------------------------------------------------------------------------
-  # Aliased for curing the Drowsy/Frostbite status conditions.
+  # 添加治愈瞌睡/冻伤异常状态的别名方法。
   #-----------------------------------------------------------------------------
   alias gen9pack_pbCureStatus pbCureStatus
   def pbCureStatus(showMessages = true)
@@ -288,8 +288,8 @@ class Battle::Battler
       self.status = :NONE
       if showMessages
         case oldStatus
-        when :DROWSY    then @battle.pbDisplay(_INTL("{1} became alert again.", pbThis))
-        when :FROSTBITE then @battle.pbDisplay(_INTL("{1}'s frostbite was healed.", pbThis))
+        when :DROWSY    then @battle.pbDisplay(_INTL("{1}清醒过来了！", pbThis))
+        when :FROSTBITE then @battle.pbDisplay(_INTL("{1}的冻伤治愈了！", pbThis))
         end
       end
       PBDebug.log("[Status change] #{pbThis}'s status was cured") if !showMessages
@@ -300,13 +300,13 @@ class Battle::Battler
 
 
   #-----------------------------------------------------------------------------
-  # Aliased so the Frostbite status also reverts Shaymin's form.
+  # 添加使冻伤状态也能让谢米变回原形的别名方法。
   #-----------------------------------------------------------------------------
   alias gen9pack_pbCheckFormOnStatusChange pbCheckFormOnStatusChange
   def pbCheckFormOnStatusChange
     return if fainted? || @effects[PBEffects::Transform]
     if isSpecies?(:SHAYMIN) && frostbite?
-      pbChangeForm(0, _INTL("{1} transformed!", pbThis))
+      pbChangeForm(0, _INTL("{1}变成其他样子了！", pbThis))
     end
     gen9pack_pbCheckFormOnStatusChange
   end
