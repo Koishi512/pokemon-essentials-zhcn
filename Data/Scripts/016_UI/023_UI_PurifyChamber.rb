@@ -662,9 +662,9 @@ class Window_PurifyChamberSets < Window_DrawableCommand
     textpos = []
     rect = drawCursor(index, rect)
     if index == @switching
-      textpos.push([(index + 1).to_s, rect.x, rect.y, :left, Color.new(248, 0, 0), self.shadowColor])
+      textpos.push([(index + 1).to_s, rect.x, rect.y + (self.contents.text_offset_y || 0), :left, Color.new(248, 0, 0), self.shadowColor])
     else
-      textpos.push([(index + 1).to_s, rect.x, rect.y, :left, self.baseColor, self.shadowColor])
+      textpos.push([(index + 1).to_s, rect.x, rect.y + (self.contents.text_offset_y || 0), :left, self.baseColor, self.shadowColor])
     end
     if @chamber.setCount(index) > 0
       pbDrawGauge(self.contents, Rect.new(rect.x + 16, rect.y + 6, 48, 8),

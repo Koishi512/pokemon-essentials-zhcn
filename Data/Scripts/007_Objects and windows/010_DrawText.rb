@@ -50,6 +50,10 @@ def is_CJK?(str)
   return (str[/[\u4E00-\u9FFF\u3040-\u309F\u30A0-\u30FF\uAC00-\uD7AF]/]) ? true : false
 end
 
+# Punctuation that must not appear at the start of a line.
+CJK_NO_LINE_START_PUNCTUATION = "、。，．：；？！）］｝」』》〉】〕〗〙〟’”｠»…‥—―‐‑‒–～〜·・％‰℃°′″々〻｡｣､"
+ASCII_NO_LINE_START_PUNCTUATION = ",.;:!?%)]}"
+
 #===============================================================================
 # Format text.
 #===============================================================================
@@ -879,10 +883,49 @@ def getLineBrokenChunks(bitmap, value, width, dims, plain = false)
   reNoMatch = /<c=[^>]+>/
   return ret if !bitmap || bitmap.disposed? || width <= 0
   textmsg = value.clone
-  color = Font.default_color
+  raw_chunks = []
   while (c = textmsg.slice!(/\n|(([^\u4E00-\u9FFF\u3040-\u309F\u30A0-\u30FF\uAC00-\uD7AF]*[\u4E00-\u9FFF\u3040-\u309F\u30A0-\u30FF\uAC00-\uD7AF]))|[^ \r\t\f\n\-]*\-+|(\S*([ \r\t\f]?))/)) != nil
     break if c == ""
-    ccheck = c
+    raw_chunks.push(c)
+  end
+  # Move line-start-prohibited punctuation from the start of a chunk to the
+  # preceding chunk. This keeps closing punctuation attached to the character
+  # before it, so Chinese line breaking cannot put punctuation at a line start.
+  chunks = []
+  raw_chunks.each do |chunk|
+    if chunk == "\n"
+      chunks.push(chunk)
+      next
+    end
+    leading = 0
+    while leading < chunk.length && CJK_NO_LINE_START_PUNCTUATION.include?(chunk[leading])
+      leading += 1
+    end
+    if leading == 0 && !chunks.empty? && chunks[-1] != "\n" &&
+       ASCII_NO_LINE_START_PUNCTUATION.include?(chunk[0])
+      ascii_leading = 0
+      while ascii_leading < chunk.length &&
+            ASCII_NO_LINE_START_PUNCTUATION.include?(chunk[ascii_leading])
+        ascii_leading += 1
+      end
+      following = chunk[ascii_leading..]
+      following = following.lstrip if following
+      previous = chunks[-1].rstrip
+      if previous && !previous.empty? &&
+         (is_CJK?(previous[-1]) || CJK_NO_LINE_START_PUNCTUATION.include?(previous[-1])) &&
+         (following.nil? || following.empty? || is_CJK?(following[0]) ||
+          CJK_NO_LINE_START_PUNCTUATION.include?(following[0]))
+        leading = ascii_leading
+      end
+    end
+    if leading > 0 && !chunks.empty? && chunks[-1] != "\n"
+      chunks[-1] += chunk[0, leading]
+      chunk = chunk[leading..]
+    end
+    chunks.push(chunk) if !chunk.empty?
+  end
+  color = Font.default_color
+  chunks.each do |ccheck|
     if ccheck == "\n"
       x = 0
       y += 32

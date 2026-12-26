@@ -31,17 +31,17 @@ class Window_PokemonItemStorage < Window_DrawableCommand
     rect = drawCursor(index, rect)
     textpos = []
     if index == @bag.length
-      textpos.push([_INTL("取消"), rect.x, rect.y, :left, self.baseColor, self.shadowColor])
+      textpos.push([_INTL("取消"), rect.x, rect.y + (self.contents.text_offset_y || 0), :left, self.baseColor, self.shadowColor])
     else
       item     = @bag[index][0]
       itemname = GameData::Item.get(item).display_name
       baseColor = (index == @sortIndex) ? Color.new(248, 24, 24) : self.baseColor
-      textpos.push([itemname, rect.x, rect.y, :left, self.baseColor, self.shadowColor])
+      textpos.push([itemname, rect.x, rect.y + (self.contents.text_offset_y || 0), :left, self.baseColor, self.shadowColor])
       if GameData::Item.get(item).show_quantity?
         qty     = _ISPRINTF("×{1: 2d}", @bag[index][1])
         sizeQty = self.contents.text_size(qty).width
         xQty = rect.x + rect.width - sizeQty - 2
-        textpos.push([qty, xQty, rect.y, :left, baseColor, self.shadowColor])
+        textpos.push([qty, xQty, rect.y + (self.contents.text_offset_y || 0), :left, baseColor, self.shadowColor])
       end
     end
     pbDrawTextPositions(self.contents, textpos)
@@ -77,7 +77,7 @@ class ItemStorage_Scene
     @sprites["background"].setBitmap("Graphics/UI/itemstorage_bg")
     @sprites["icon"] = ItemIconSprite.new(48, Graphics.height - 48, nil, @viewport)
     # Item list
-    @sprites["itemwindow"] = Window_PokemonItemStorage.new(@bag, 98, 14, 334, 32 + (ITEMSVISIBLE * 32))
+    @sprites["itemwindow"] = Window_PokemonItemStorage.new(@bag, 98, 16, 334, 32 + (ITEMSVISIBLE * 32))
     @sprites["itemwindow"].viewport    = @viewport
     @sprites["itemwindow"].index       = 0
     @sprites["itemwindow"].baseColor   = ITEMLISTBASECOLOR

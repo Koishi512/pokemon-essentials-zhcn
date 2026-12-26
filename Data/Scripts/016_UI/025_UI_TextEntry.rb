@@ -51,16 +51,16 @@ class Window_CharacterEntry < Window_DrawableCommand
   def drawItem(index, _count, rect)
     rect = drawCursor(index, rect)
     if index == @charset.length # -1
-      pbDrawShadowText(self.contents, rect.x, rect.y, rect.width, rect.height, "[ ]",
+      pbDrawShadowText(self.contents, rect.x, rect.y + (self.contents.text_offset_y || 0), rect.width, rect.height, "[ ]",
                        self.baseColor, self.shadowColor)
     elsif index == @charset.length + 1 # -2
-      pbDrawShadowText(self.contents, rect.x, rect.y, rect.width, rect.height, @othercharset,
+      pbDrawShadowText(self.contents, rect.x, rect.y + (self.contents.text_offset_y || 0), rect.width, rect.height, @othercharset,
                        self.baseColor, self.shadowColor)
     elsif index == @charset.length + 2 # -3
-      pbDrawShadowText(self.contents, rect.x, rect.y, rect.width, rect.height, _INTL("好了"),
+      pbDrawShadowText(self.contents, rect.x, rect.y + (self.contents.text_offset_y || 0), rect.width, rect.height, _INTL("好了"),
                        self.baseColor, self.shadowColor)
     else
-      pbDrawShadowText(self.contents, rect.x, rect.y, rect.width, rect.height, @charset[index],
+      pbDrawShadowText(self.contents, rect.x, rect.y + (self.contents.text_offset_y || 0), rect.width, rect.height, @charset[index],
                        self.baseColor, self.shadowColor)
     end
   end

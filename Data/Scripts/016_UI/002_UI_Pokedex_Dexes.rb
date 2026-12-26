@@ -31,7 +31,7 @@ class UI::PokedexDexesVisualsList < Window_CommandPokemon
     # Draw seen Poké Ball icon
     all_seen = (entry[2] >= entry[4])
     pbDrawImagePositions(self.contents,
-                         [[pokedex_folder + "icon_dexes_seen_own", rect.x + 208, rect.y + 6,
+                         [[pokedex_folder + "icon_dexes_seen_own", rect.x + 208, rect.y + 2,
                            (all_seen) ? SEEN_OWNED_ICON_SIZE[0] : 0, 0, *SEEN_OWNED_ICON_SIZE]])
     # Draw seen number
     pbDrawShadowText(self.contents, rect.x + 220, rect.y + (self.contents.text_offset_y || 0),
@@ -39,7 +39,7 @@ class UI::PokedexDexesVisualsList < Window_CommandPokemon
     # Draw owned Poké Ball icon
     all_owned = (entry[3] >= entry[4])
     pbDrawImagePositions(self.contents,
-                         [[pokedex_folder + "icon_dexes_seen_own", rect.x + 308, rect.y + 6,
+                         [[pokedex_folder + "icon_dexes_seen_own", rect.x + 308, rect.y + 2,
                            (all_owned) ? SEEN_OWNED_ICON_SIZE[0] : 0, SEEN_OWNED_ICON_SIZE[1], *SEEN_OWNED_ICON_SIZE]])
     # Draw owned number
     pbDrawShadowText(self.contents, rect.x + 320, rect.y + (self.contents.text_offset_y || 0),

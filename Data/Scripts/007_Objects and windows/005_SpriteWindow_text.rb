@@ -99,7 +99,7 @@ class Window_UnformattedTextPokemon < SpriteWindow_Base
     self.contents = pbDoEnsureBitmap(self.contents, self.width - self.borderX,
                                      self.height - self.borderY)
     self.contents.clear
-    drawTextEx(self.contents, 0, -2, self.contents.width, 0,   # TEXT OFFSET
+    drawTextEx(self.contents, 0, -2 + (self.contents.text_offset_y || 0), self.contents.width, 0,
                @text.gsub(/\r/, ""), @baseColor, @shadowColor)
   end
 end
@@ -309,7 +309,7 @@ class Window_AdvancedTextPokemon < SpriteWindow_Base
     else
       if @letterbyletter
         @fmtchars = []
-        fmt = getFormattedText(self.contents, 0, 0,
+        fmt = getFormattedText(self.contents, 0, (self.contents.text_offset_y || 0),
                                self.width - self.borderX - SpriteWindow_Base::TEXT_PADDING, -1,
                                shadowc3tag(@baseColor, @shadowColor) + value, @lineHeight, true)
         @oldfont = self.contents.font.clone
@@ -336,7 +336,7 @@ class Window_AdvancedTextPokemon < SpriteWindow_Base
         end
         fmt.clear
       else
-        @fmtchars = getFormattedText(self.contents, 0, 0,
+        @fmtchars = getFormattedText(self.contents, 0, (self.contents.text_offset_y || 0),
                                      self.width - self.borderX - SpriteWindow_Base::TEXT_PADDING, -1,
                                      shadowc3tag(@baseColor, @shadowColor) + value, @lineHeight, true)
         @oldfont = self.contents.font.clone
@@ -445,7 +445,8 @@ class Window_AdvancedTextPokemon < SpriteWindow_Base
     case cursor
     when 0   # End of text
       @pausesprite.x = self.x + self.startX + @endOfText.x + @endOfText.width - 2
-      @pausesprite.y = self.y + self.startY + @endOfText.y - @scrollY
+      @pausesprite.y = self.y + self.startY + @endOfText.y - @scrollY -
+                       (self.contents.text_offset_y || 0)
     when 1   # Lower right
       pauseWidth  = (@pausesprite.bitmap) ? @pausesprite.framewidth : 16
       pauseHeight = (@pausesprite.bitmap) ? @pausesprite.frameheight : 16

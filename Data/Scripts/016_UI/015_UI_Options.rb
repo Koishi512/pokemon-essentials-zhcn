@@ -330,8 +330,8 @@ class UI::OptionsVisualsList < Window_DrawableCommand
     when :use
       option_colors = [self.baseColor, self.shadowColor]
     end
-    pbDrawShadowText(self.contents, option_name_x, rect.y, option_start_x, rect.height,
-                     option_name, *option_colors)
+    pbDrawShadowText(self.contents, option_name_x, rect.y + (self.contents.text_offset_y || 0),
+                     option_start_x, rect.height, option_name, *option_colors)
   end
 
   def draw_option_values(this_index, rect, option_start_x)
@@ -345,11 +345,11 @@ class UI::OptionsVisualsList < Window_DrawableCommand
       spacing = 0 if spacing < 0
       x_pos = option_start_x
       option[:parameters].each_with_index do |value, i|
-        pbDrawShadowText(self.contents, x_pos, rect.y, option_width, rect.height,
-                         value,
+        pbDrawShadowText(self.contents, x_pos, rect.y + (self.contents.text_offset_y || 0), 
+                         option_width, rect.height, value,
                          (i == @values[this_index]) ? self.selectedColor : self.baseColor,
                          (i == @values[this_index]) ? self.selectedShadowColor : self.shadowColor)
-        draw_selection_brackets(x_pos, rect.y, value, rect, option_width) if i == @values[this_index]
+        draw_selection_brackets(x_pos, rect.y + (self.contents.text_offset_y || 0), value, rect, option_width) if i == @values[this_index]
         if option[:parameters].length == 2
           x_pos += @array_second_value_x
         else
@@ -360,8 +360,8 @@ class UI::OptionsVisualsList < Window_DrawableCommand
       lowest = lowest_value(option)
       highest = highest_value(option)
       value = _INTL("类型 {1}/{2}", lowest + @values[this_index], highest - lowest + 1)
-      pbDrawShadowText(self.contents, option_start_x, rect.y, option_width, rect.height,
-                       value, self.baseColor, self.shadowColor)
+      pbDrawShadowText(self.contents, option_start_x, rect.y + (self.contents.text_offset_y || 0), 
+                       option_width, rect.height, value, self.baseColor, self.shadowColor)
     when :number_slider
       lowest = lowest_value(option)
       highest = highest_value(option)
@@ -378,8 +378,8 @@ class UI::OptionsVisualsList < Window_DrawableCommand
       )
       # Draw text
       value = @values[this_index].to_s
-      pbDrawShadowText(self.contents, x_pos - rect.x, rect.y, option_width, rect.height,
-                       value, self.selectedColor, self.selectedShadowColor, 2)
+      pbDrawShadowText(self.contents, x_pos - rect.x, rect.y + (self.contents.text_offset_y || 0), 
+                       option_width, rect.height, value, self.selectedColor, self.selectedShadowColor, 2)
     when :control
       x_pos = option_start_x
       spacing = option_width / 2
@@ -391,7 +391,7 @@ class UI::OptionsVisualsList < Window_DrawableCommand
           text = "---"
           text_colors = [self.unsetColor, self.unsetShadowColor]
         end
-        pbDrawShadowText(self.contents, x_pos, rect.y, option_width, rect.height,
+        pbDrawShadowText(self.contents, x_pos, rect.y + (self.contents.text_offset_y || 0), option_width, rect.height,
                          text, *text_colors)
         x_pos += spacing
       end
@@ -399,15 +399,17 @@ class UI::OptionsVisualsList < Window_DrawableCommand
       # Draw nothing
     else
       value = option[:parameters][@values[this_index]]
-      pbDrawShadowText(self.contents, option_start_x, rect.y, option_width, rect.height,
+      pbDrawShadowText(self.contents, option_start_x, rect.y + (self.contents.text_offset_y || 0), option_width, rect.height,
                        value, self.baseColor, self.shadowColor)
     end
   end
 
   def draw_selection_brackets(text_x, text_y, text, rect, option_width)
-    pbDrawShadowText(self.contents, text_x - option_width, text_y, option_width, rect.height,
+    pbDrawShadowText(self.contents, text_x - option_width, text_y + (self.contents.text_offset_y || 0), 
+                     option_width, rect.height,
                      "[", self.selectedColor, self.selectedShadowColor, 2)
-    pbDrawShadowText(self.contents, text_x + self.contents.text_size(text).width, text_y, option_width, rect.height,
+    pbDrawShadowText(self.contents, text_x + self.contents.text_size(text).width, text_y + (self.contents.text_offset_y || 0), 
+                     option_width, rect.height,
                      "]", self.selectedColor, self.selectedShadowColor, 0)
   end
 

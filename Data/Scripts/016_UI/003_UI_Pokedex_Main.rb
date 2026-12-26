@@ -91,11 +91,11 @@ class UI::PokedexVisualsList < Window_DrawableCommand
     end
     # Draw Dex number
     num_text = sprintf("%03d", @dex[this_index][0])
-    pbDrawShadowText(self.contents, rect.x + 36, rect.y + 6, rect.width, rect.height,
+    pbDrawShadowText(self.contents, rect.x + 36, rect.y + 14, rect.width, rect.height,
                      num_text, self.baseColor, self.shadowColor)
     # Draw species name
     name_text = ($player.seen?(@dex[this_index][1])) ? GameData::Species.get(@dex[this_index][1]).name : "----------"
-    pbDrawShadowText(self.contents, rect.x + 84 + ((@dex[this_index][0] >= 1000) ? 8 : 0), rect.y + 6, rect.width, rect.height,
+    pbDrawShadowText(self.contents, rect.x + 84 + ((@dex[this_index][0] >= 1000) ? 8 : 0), rect.y + 14, rect.width, rect.height,
                      name_text, self.baseColor, self.shadowColor)
   end
 

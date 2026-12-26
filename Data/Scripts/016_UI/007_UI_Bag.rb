@@ -98,7 +98,7 @@ class UI::BagVisualsList < Window_DrawableCommand
   def drawItem(index, _count, rect)
     rect = Rect.new(rect.x + 16, rect.y + 16, rect.width - 16, rect.height)
     if index == self.itemCount - 1
-      pbDrawShadowText(self.contents, rect.x, rect.y + 2, rect.width, rect.height,
+      pbDrawShadowText(self.contents, rect.x, rect.y + 10, rect.width, rect.height,
                        _INTL("合上包包"), self.baseColor, self.shadowColor)
       return
     end
@@ -134,13 +134,13 @@ class UI::BagVisualsList < Window_DrawableCommand
       qty = @items[index][1]
       qtytext = _ISPRINTF("× {1:d}", qty)
       xQty    = rect.x + rect.width - self.contents.text_size(qtytext).width - 16
-      pbDrawShadowText(self.contents, xQty, rect.y + 2, rect.width, rect.height,
+      pbDrawShadowText(self.contents, xQty, rect.y + 10, rect.width, rect.height,
                        qtytext, this_base_color, this_shadow_color)
       max_text_width = xQty - rect.x - 4
     end
     # Draw item name
     item_name = crop_text(item_data.display_name, max_text_width)
-    pbDrawShadowText(self.contents, rect.x, rect.y + 2, rect.width, rect.height,
+    pbDrawShadowText(self.contents, rect.x, rect.y + 10, rect.width, rect.height,
                      item_name, this_base_color, this_shadow_color)
   end
 
