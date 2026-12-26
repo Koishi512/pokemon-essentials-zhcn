@@ -1,0 +1,78 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,VITALTHROW]
+Name = Essentials
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    FoeInvertX = true
+    FoeInvertY = true
+    SetX = 0,0
+    MoveX = 0,10,48
+    SetY = 5,0
+    MoveY = 5,10,16
+    MoveX = 10,10,-48
+    MoveY = 15,10,-16
+    MoveX = 20,7,48
+    MoveY = 25,3,-16
+    MoveX = 27,1,32
+    SetX = 30,32
+    SetY = 30,-16
+    MoveX = 30,2,0
+    MoveY = 30,2,0
+<Target>
+    FoeInvertX = true
+    SetX = 30,0
+    MoveX = 30,3,-60
+    SetX = 36,-60
+    MoveX = 36,5,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 30,10
+    SetZoomX = 30,75
+    SetZoomY = 30,75
+    SetColor = 30,F8F8C0FF
+    MoveZoomX = 30,1,100
+    MoveZoomY = 30,1,100
+    SetVisible = 31,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 31,10
+    SetZoomX = 31,60
+    SetZoomY = 31,60
+    SetColor = 31,F8C000FF
+    SetFrame = 31,1
+    MoveZoomX = 31,4,100
+    MoveZoomY = 31,4,100
+    MoveOpacity = 31,4,0
+    SetVisible = 35,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 2
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 30,5
+    SetZoomX = 30,50
+    SetZoomY = 30,50
+    SetOpacity = 30,0
+    SetColor = 30,F8F880FF
+    MoveOpacity = 30,1,255
+    MoveZoomX = 34,9,0
+    MoveZoomY = 34,9,0
+    MoveOpacity = 34,9,0
+    MoveColor = 34,9,F86020FF,EaseOut
+    SetVisible = 43,false
+    SetEmitting = 30,true
+    SetEmitting = 32,false
+    SetEmitSpeed = 26,300
+    SetEmitSpeedRange = 26,75
+    SetEmitDirection = 26,90
+    SetEmitDirectionRange = 26,120
+    SetEmitGravity = 26,500
+<SE>
+    Play = 0,Fighting/Vital Throw
+    Play = 12,Fighting/Vital Throw
+    Play = 24,Fighting/Vital Throw
+    Play = 30,Normal/Tackle

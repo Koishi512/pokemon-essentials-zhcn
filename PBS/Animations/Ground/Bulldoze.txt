@@ -1,0 +1,47 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,BULLDOZE]
+Name = Essentials
+Scripts = bulldoze
+Credit = Clara
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomY = 0,2,50
+    MoveZoomY = 2,2,100
+    MoveZoomY = 4,2,50
+    MoveZoomY = 6,2,100
+    MoveZoomY = 8,2,50
+    MoveZoomY = 10,2,100
+    MoveZoomY = 12,2,50
+    MoveZoomY = 14,2,100
+    MoveZoomY = 16,2,50
+    MoveZoomY = 18,2,100
+    MoveZoomY = 20,2,50
+    MoveZoomY = 22,2,100
+<Target>
+    SetY = 1,-8
+    MoveY = 1,1,0
+    MoveY = 2,1,-8
+    MoveY = 3,1,0
+    MoveY = 4,1,0
+    MoveY = 5,1,-8
+    MoveY = 6,1,0
+    MoveY = 7,1,-8
+    MoveY = 8,1,0
+    MoveY = 9,1,-8
+    MoveY = 10,1,0
+    MoveY = 11,1,-8
+    MoveY = 12,1,0
+    MoveY = 13,1,-8
+    MoveY = 14,1,0
+    MoveY = 15,1,-8
+    MoveY = 16,1,0
+    MoveY = 17,1,-8
+    MoveY = 18,1,0
+    MoveY = 19,1,-8
+    MoveY = 20,1,0
+    MoveY = 21,1,-8
+    MoveY = 22,1,0
+<SE>
+    Play = 0,Ground/Bulldoze

@@ -1,0 +1,64 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,WITHDRAW]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,14,90
+    MoveZoomY = 0,14,70
+    MoveZoomX = 14,4,100
+    MoveZoomY = 14,4,100
+<Bubbles>
+    Focus = User
+    Graphic = bubble 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 12
+    SetZoomX = 10,50
+    SetZoomY = 10,50
+    SetVisible = 10,true
+    SetOpacity = 10,0
+    MoveOpacity = 10,1,255
+    MoveOpacity = 11,4,255
+    MoveOpacity = 15,3,0
+    SetEmitting = 10,true
+    SetSpawnXRange = 10,30
+    SetSpawnYRange = 10,10
+    SetEmitSpeed = 10,250
+    SetEmitDirection = 10,90
+    SetEmitDirectionRange = 10,20
+    SetEmitZoomRange = 10,50
+    SetEmitZoomMultiplier = 10,100
+<Shell Left>
+    Focus = User
+    Graphic = shell
+    InitialAngle = None
+    SetX = 0,-71
+    SetY = 0,0
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetVisible = 0,true
+    SetColor = 0,006EFF7D
+    MoveX = 0,12,-20
+    SetOpacity = 12,255
+    MoveOpacity = 12,6,0
+<Shell Right>
+    Focus = User
+    Graphic = shell
+    InitialAngle = None
+    SetX = 0,71
+    SetY = 0,0
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetAngle = 0,0
+    SetFlip = 0,true
+    SetVisible = 0,true
+    SetColor = 0,006EFF7D
+    MoveX = 0,12,16
+    SetOpacity = 12,255
+    MoveOpacity = 12,6,0
+<SE>
+    Play = 0,Water/Withdraw

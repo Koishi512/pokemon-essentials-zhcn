@@ -1,0 +1,101 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,METALSOUND]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<BG>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,2,120
+    SetOpacity = 28,120
+    MoveOpacity = 28,2,0
+<User>
+    SetX = 0,0
+    MoveX = 0,1,4
+    MoveX = 1,2,-4
+    MoveX = 3,1,0
+<Metal sound1>
+    Focus = UserAndTarget
+    Graphic = circle multiple 2
+    InitialAngle = None
+    RandomAngleRange = 180
+    SetX = 3,0
+    SetY = 3,0
+    SetZ = 3,-1
+    SetZoomX = 3,0
+    SetZoomY = 3,0
+    SetAngle = 3,0
+    SetVisible = 3,true
+    MoveZoomX = 3,25,120
+    MoveZoomY = 3,25,120
+    MoveX = 3,27,200
+    MoveY = 3,27,-180
+    MoveAngle = 3,27,2000
+    SetOpacity = 28,255
+    MoveOpacity = 28,2,0
+<Metal sound1 (copy)>
+    Focus = UserAndTarget
+    Graphic = circle multiple 2
+    InitialAngle = None
+    RandomAngleRange = 180
+    SetX = 3,0
+    SetY = 3,0
+    SetZ = 3,-1
+    SetZoomX = 3,0
+    SetZoomY = 3,0
+    SetAngle = 3,0
+    SetVisible = 3,true
+    MoveZoomX = 3,25,75
+    MoveZoomY = 3,25,75
+    MoveX = 3,27,200
+    MoveY = 3,27,-180
+    MoveAngle = 3,27,1000
+    SetOpacity = 28,255
+    MoveOpacity = 28,2,0
+<Metal sound2>
+    Focus = UserAndTarget
+    Graphic = circle multiple 2
+    InitialAngle = None
+    RandomAngleRange = 180
+    SetX = 3,0
+    SetY = 3,0
+    SetZ = 3,-1
+    SetZoomX = 3,0
+    SetZoomY = 3,0
+    SetAngle = 3,0
+    SetVisible = 3,true
+    SetColor = 3,F4A800B4
+    MoveZoomX = 3,25,100
+    MoveZoomY = 3,25,100
+    MoveX = 3,27,200
+    MoveY = 3,27,-180
+    MoveAngle = 3,27,2000
+    SetOpacity = 28,255
+    MoveOpacity = 28,2,0
+<Metal sound2 (copy)>
+    Focus = UserAndTarget
+    Graphic = circle multiple 2
+    InitialAngle = None
+    RandomAngleRange = 180
+    SetX = 3,0
+    SetY = 3,0
+    SetZ = 3,-1
+    SetZoomX = 3,0
+    SetZoomY = 3,0
+    SetAngle = 3,0
+    SetVisible = 3,true
+    SetColor = 3,F4A800B4
+    MoveZoomX = 3,25,50
+    MoveZoomY = 3,25,50
+    MoveX = 3,27,200
+    MoveY = 3,27,-180
+    MoveAngle = 3,27,1000
+    SetOpacity = 28,255
+    MoveOpacity = 28,2,0
+<Target>
+<SE>
+    Play = 2,Steel/Metal Sound,80

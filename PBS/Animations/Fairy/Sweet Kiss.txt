@@ -1,0 +1,83 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SWEETKISS]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<Angel>
+    Focus = Target
+    Graphic = spirit
+    FoeFlip = true
+    InitialAngle = None
+    SetX = 0,20
+    SetY = 0,-80
+    SetZ = 0,1
+    SetFlip = 0,true
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetFrame = 0,0
+    MoveOpacity = 0,2,255
+    MoveFrame = 0,3,1
+    MoveX = 0,10,0
+    MoveY = 0,39,0
+    MoveFrame = 3,3,2
+    MoveFrame = 6,3,1
+    MoveFrame = 9,3,0
+    MoveX = 10,15,20
+    MoveFrame = 12,3,1
+    MoveFrame = 15,3,2
+    MoveFrame = 18,3,1
+    MoveFrame = 21,3,0
+    MoveFrame = 24,3,1
+    MoveX = 25,14,0
+    MoveFrame = 27,3,2
+    SetZoomX = 30,100
+    SetZoomY = 30,100
+    SetOpacity = 30,255
+    MoveFrame = 30,3,1
+    MoveZoomX = 30,9,75
+    MoveZoomY = 30,9,75
+    MoveOpacity = 30,9,0
+    MoveFrame = 33,3,0
+    MoveFrame = 36,3,1
+<Target>
+    SetX = 54,0
+    MoveX = 54,2,-8
+    MoveX = 56,4,8
+    MoveX = 60,2,0
+<Kiss>
+    Focus = Target
+    Graphic = heart
+    SecondLayer = true
+    InitialAngle = None
+    SetZoomX = 44,0
+    SetZoomY = 44,0
+    SetVisible = 44,true
+    SetColor = 44,F8408080
+    MoveZoomX = 44,10,300
+    MoveZoomY = 44,10,300
+    SetOpacity = 52,255
+    MoveOpacity = 52,2,0
+    SetVisible = 54,false
+    SetZoomX2 = 44,90
+    SetZoomY2 = 44,90
+<Heart>
+    Focus = Target
+    Graphic = heart
+    FoeInvertX = true
+    InitialAngle = None
+    SetX = 52,50
+    SetY = 52,0
+    SetVisible = 52,true
+    SetOpacity = 52,0
+    SetColor = 52,F8408080
+    MoveOpacity = 52,2,255
+    MoveX = 52,4,80
+    MoveY = 52,12,-50
+    MoveX = 56,4,50
+    MoveX = 60,4,80
+    SetOpacity = 62,255
+    MoveOpacity = 62,2,0
+<SE>
+    Play = 0,Fairy/Sweet Kiss

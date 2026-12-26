@@ -407,9 +407,15 @@ end
 def pbDoEnsureBitmap(bitmap, dwidth, dheight)
   if !bitmap || bitmap.disposed? || bitmap.width < dwidth || bitmap.height < dheight
     oldfont = (bitmap && !bitmap.disposed?) ? bitmap.font : nil
+    oldoffset = (bitmap && !bitmap.disposed?) ? bitmap.text_offset_y : nil
     bitmap&.dispose
     bitmap = Bitmap.new([1, dwidth].max, [1, dheight].max)
-    (oldfont) ? bitmap.font = oldfont : pbSetSystemFont(bitmap)
+    if oldfont
+      bitmap.font = oldfont
+      bitmap.text_offset_y = oldoffset
+    else
+      pbSetSystemFont(bitmap)
+    end
     bitmap.font.shadow = false if bitmap.font.respond_to?("shadow")
   end
   return bitmap

@@ -1,0 +1,77 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,TAILGLOW]
+Name = V22 Animtation Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetZ = 6,0
+<Glow>
+    Focus = User
+    Graphic = glow 1
+    InitialAngle = None
+    SetX = 6,0
+    SetY = 6,0
+    SetZ = 6,0
+    SetZoomX = 6,100
+    SetZoomY = 6,100
+    SetVisible = 6,true
+    SetOpacity = 6,255
+    SetColor = 6,FFE100FF
+    SetTone = 6,+00+00+00+00
+    SetBlending = 6,1
+    MoveZoomX = 6,2,125
+    MoveZoomY = 6,2,125
+    MoveColor = 6,2,FFE10087
+    MoveOpacity = 6,3,0
+    MoveZoomX = 8,2,150
+    MoveZoomY = 8,2,150
+    MoveColor = 8,2,FFE100FF
+    MoveOpacity = 9,3,255
+    MoveZoomX = 10,2,125
+    MoveZoomY = 10,2,125
+    MoveColor = 10,2,FFE10087
+    MoveZoomX = 12,2,100
+    MoveZoomY = 12,2,100
+    MoveColor = 12,2,FFE100FF
+    MoveOpacity = 12,3,0
+    MoveZoomX = 14,2,125
+    MoveZoomY = 14,2,125
+    MoveColor = 14,2,FFE10087
+    MoveOpacity = 15,3,255
+    MoveZoomX = 16,2,150
+    MoveZoomY = 16,2,150
+    MoveColor = 16,2,FFE100FF
+    MoveZoomX = 18,2,125
+    MoveZoomY = 18,2,125
+    MoveColor = 18,2,FFE10087
+    MoveOpacity = 18,3,0
+    MoveZoomX = 20,2,100
+    MoveZoomY = 20,2,100
+    MoveColor = 20,2,FFE100FF
+    MoveOpacity = 21,3,255
+    MoveZoomX = 22,2,125
+    MoveZoomY = 22,2,125
+    MoveColor = 22,2,FFE10087
+    MoveZoomX = 24,2,150
+    MoveZoomY = 24,2,150
+    MoveColor = 24,2,FFE100FF
+    MoveOpacity = 24,3,0
+    MoveZoomX = 26,2,125
+    MoveZoomY = 26,2,125
+    MoveColor = 26,2,FFE10087
+    MoveOpacity = 27,2,255
+    MoveZoomX = 28,2,100
+    MoveZoomY = 28,2,100
+    MoveColor = 28,2,FFE100FF
+    MoveOpacity = 29,2,0
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    SetOpacity = 0,0
+    MoveOpacity = 0,6,200
+    MoveOpacity = 6,24,200
+    MoveOpacity = 30,5,0
+<SE>
+    Play = 6,Bug/Tail Glow

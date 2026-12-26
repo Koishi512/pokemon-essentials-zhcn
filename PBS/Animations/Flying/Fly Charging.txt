@@ -1,0 +1,55 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FLY,1]
+Name = V22 Animation Pack Charging
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetOpacity = 5,255
+    MoveOpacity = 5,2,0
+<Flight Background>
+    Focus = Background
+    Graphic = Screens/FlyHGSS
+    TiledGraphic = true
+    InitialAngle = None
+    SetX = 5,0
+    SetY = 5,0
+    SetVisible = 5,true
+    MoveY = 5,37,-2500
+    SetVisible = 32,false
+    SetVisible = 42,false
+<Target>
+<Fade Into White>
+    Focus = Background
+    Graphic = Screens/white
+    InitialAngle = None
+    SetZ = 0,10
+    SetOpacity = 0,0
+    MoveOpacity = 0,5,255
+    MoveOpacity = 5,5,0
+    MoveOpacity = 10,17,0
+    MoveOpacity = 27,5,255
+    MoveOpacity = 32,5,0
+<Flight Motion>
+    Focus = User
+    Graphic = bubble 1
+    InitialAngle = None
+    SetZoomX = 7,250
+    SetZoomY = 7,250
+    SetVisible = 7,true
+    MoveZoomX = 7,8,100
+    MoveZoomY = 7,8,100
+    MoveZoomX = 15,2,150
+    MoveZoomY = 15,2,150
+    MoveZoomX = 17,1,200
+    MoveZoomY = 17,1,200
+    MoveZoomY = 18,1,100
+    MoveZoomX = 18,2,250
+    MoveZoomY = 19,2,200
+    MoveZoomX = 20,1,200
+    MoveZoomX = 21,2,50
+    MoveZoomY = 21,2,300
+    SetY = 24,0
+    MoveY = 24,3,-400
+<SE>
+    Play = 5,Flying/Fly Charging

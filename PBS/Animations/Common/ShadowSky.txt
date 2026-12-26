@@ -1,0 +1,82 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,ShadowSky]
+Name = V22 Animation Pack
+NoUser = true
+NoTarget = true
+HidesDataBoxes = true
+Credit = Maruno
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    SetOpacity = 0,0
+    SetColor = 0,000000FF
+    MoveOpacity = 0,7,192
+    MoveColor = 0,53,281E56FF
+    MoveOpacity = 53,7,0
+<Rain emitter>
+    Focus = Foreground
+    Graphic = strobe 1
+    Emitter = Straight
+    EmitterRate = 30
+    EmitterIntensity = 6
+    SetZoomX = 0,5
+    SetZoomY = 0,150
+    SetAngle = 0,10
+    SetColor = 0,623C81FF
+    MoveColor = 0,3,9D4FC4FF
+    MoveColor = 3,3,623C81FF
+    MoveColor = 6,3,9D4FC4FF
+    MoveColor = 9,3,623C81FF
+    MoveColor = 12,3,9D4FC4FF
+    MoveColor = 15,3,623C81FF
+    MoveColor = 18,3,9D4FC4FF
+    MoveColor = 21,3,623C81FF
+    MoveColor = 24,3,9D4FC4FF
+    SetVisible = 27,false
+    SetEmitting = 0,true
+    SetEmitting = 33,false
+    SetEmitterX = 0,224
+    SetEmitterY = 0,-80
+    MoveEmitterX = 0,3,225
+    MoveEmitterX = 3,6,226
+    MoveEmitterX = 9,6,227
+    MoveEmitterX = 15,6,228
+    MoveEmitterX = 21,6,229
+    SetSpawnXRange = 0,256
+    SetEmitSpeed = 0,1200
+    SetEmitDirection = 0,-80
+<Ball emitter>
+    Focus = Foreground
+    Graphic = glow 2
+    Emitter = Straight
+    EmitterRate = 18
+    EmitterIntensity = 6
+    SetZoomX = 0,10
+    SetZoomY = 0,150
+    SetAngle = 0,10
+    SetColor = 0,FF78FFFF
+    MoveColor = 0,3,FFC0FFFF
+    MoveColor = 3,3,FF78FFFF
+    MoveColor = 6,3,FFC0FFFF
+    MoveColor = 9,3,FF78FFFF
+    MoveColor = 12,3,FFC0FFFF
+    MoveColor = 15,3,FF78FFFF
+    MoveColor = 18,3,FFC0FFFF
+    MoveColor = 21,3,FF78FFFF
+    MoveColor = 24,3,FFC0FFFF
+    SetVisible = 27,false
+    SetEmitting = 0,true
+    SetEmitting = 33,false
+    SetEmitterX = 0,224
+    SetEmitterY = 0,-80
+    MoveEmitterX = 0,3,225
+    MoveEmitterX = 3,6,226
+    MoveEmitterX = 9,6,227
+    MoveEmitterX = 15,6,228
+    MoveEmitterX = 21,6,229
+    SetSpawnXRange = 0,256
+    SetEmitSpeed = 0,700
+    SetEmitDirection = 0,-80
+<SE>
+    Play = 0,Common/ShadowSky,80

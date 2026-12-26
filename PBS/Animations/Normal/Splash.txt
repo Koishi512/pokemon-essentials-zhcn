@@ -1,0 +1,54 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SPLASH]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetY = 0,0
+    SetZoomX = 0,100
+    MoveY = 0,5,16
+    MoveZoomX = 0,5,110
+    MoveY = 5,3,16
+    MoveZoomX = 5,3,110
+    MoveY = 8,4,0
+    MoveZoomX = 8,4,100
+    MoveY = 12,5,16
+    MoveZoomX = 12,5,110
+    MoveY = 17,3,16
+    MoveZoomX = 17,3,110
+    MoveY = 20,4,0
+    MoveZoomX = 20,4,100
+    MoveY = 24,5,16
+    MoveZoomX = 24,5,110
+    MoveY = 29,3,16
+    MoveZoomX = 29,3,110
+    MoveY = 32,4,0
+    MoveZoomX = 32,4,100
+<Splashes>
+    Focus = User
+    Graphic = bubble 1
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 50
+    SetZoomX = 1,50
+    SetZoomY = 1,50
+    SetVisible = 1,true
+    SetOpacity = 1,125
+    MoveOpacity = 1,1,255
+    MoveOpacity = 2,9,255
+    MoveOpacity = 11,1,0
+    SetEmitting = 1,true
+    SetEmitting = 2,false
+    SetEmitting = 13,true
+    SetEmitting = 14,false
+    SetEmitting = 25,true
+    SetEmitting = 26,false
+    SetEmitSpeed = 1,300
+    SetEmitSpeedRange = 1,75
+    SetEmitDirection = 1,90
+    SetEmitDirectionRange = 1,120
+    SetEmitGravity = 1,500
+    SetEmitDeceleration = 1,234
+<SE>
+    Play = 0,Normal/Splash

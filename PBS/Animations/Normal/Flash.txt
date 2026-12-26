@@ -1,0 +1,22 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FLASH]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+    SetColor = 0,00000000
+    MoveColor = 0,5,000000FF
+    MoveColor = 5,5,000000FF
+    MoveColor = 10,20,00000000
+<Target>
+<Flash>
+    Focus = Background
+    Graphic = Screens/white
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,2,255
+    MoveOpacity = 2,8,255
+    MoveOpacity = 10,20,0
+<SE>
+    Play = 0,Normal/Flash

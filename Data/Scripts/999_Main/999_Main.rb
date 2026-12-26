@@ -31,7 +31,7 @@ def mainFunctionDebug
     MessageTypes.load_default_messages if FileTest.exist?("Data/messages_core.dat")
     if $DEBUG && !FileTest.exist?("Game.rgssad") && Settings::PROMPT_TO_COMPILE
       pbSetResizeFactor(1)   # Needed to make the message look good
-      if pbConfirmMessage("\\ts[]" + "Do you want to compile your data and plugins?")
+      if pbConfirmMessage("\\ts[]" + "你要编译所有数据和插件吗？")
         $full_compile = true
       end
     end

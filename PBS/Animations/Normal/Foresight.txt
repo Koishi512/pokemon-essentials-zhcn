@@ -1,0 +1,56 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FORESIGHT]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Magnifying Glass>
+    Focus = User
+    Graphic = magnify
+    InitialAngle = None
+    SetX = 0,194
+    SetY = 0,-189
+    SetVisible = 0,true
+    MoveX = 0,5,312
+    MoveY = 0,5,-189
+    MoveX = 5,5,211
+    MoveY = 5,5,-125
+    MoveX = 10,3,264
+    MoveY = 10,3,-121
+    SetOpacity = 13,255
+    MoveOpacity = 13,2,0
+    SetVisible = 19,false
+<Target>
+    SetColor = 15,00000001
+    MoveColor = 15,4,FFFFFFAF
+    MoveColor = 19,5,FFFFFF00
+<SE>
+    Play = 0,Normal/Foresight
+#-------------------------------
+[OppMove,FORESIGHT]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Magnifying Glass>
+    Focus = User
+    Graphic = magnify
+    InitialAngle = None
+    SetX = 0,-304
+    SetY = 0,73
+    SetVisible = 0,true
+    MoveX = 0,5,-210
+    MoveY = 0,5,73
+    MoveX = 5,5,-302
+    MoveY = 5,5,137
+    MoveX = 10,3,-256
+    MoveY = 10,3,118
+    SetOpacity = 13,255
+    MoveOpacity = 13,2,0
+    SetVisible = 19,false
+<Target>
+    SetZ = 0,0
+    SetColor = 15,00000001
+    MoveColor = 15,4,FFFFFFAF
+    MoveColor = 19,5,FFFFFF00
+<SE>
+    Play = 0,Normal/Foresight

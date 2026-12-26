@@ -1,0 +1,59 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,ROAR]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,3,120
+    MoveZoomY = 0,3,120
+    MoveZoomX = 3,5,100
+    MoveZoomY = 3,5,100
+<Sound>
+    Focus = User
+    Graphic = hit
+    InitialAngle = None
+    SetZoomX = 0,0
+    SetZoomY = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,200
+    SetColor = 0,B40000DC
+    SetFrame = 0,1
+    MoveOpacity = 0,3,200
+    MoveZoomX = 0,8,200
+    MoveZoomY = 0,8,200
+    SetOpacity = 5,200
+    MoveOpacity = 5,3,0
+<New particle>
+    Focus = UserAndTarget
+    Graphic = electricity 3
+    InitialAngle = None
+    RandomInvertFlip = true
+    Emitter = Dampened
+    EmitterRate = 6
+    SetZoomY = 0,200
+    SetAngle = 0,110
+    SetVisible = 0,true
+    SetColor = 0,C00000FF
+    MoveColor = 0,3,C000009B
+    MoveColor = 3,3,C00000FF
+    SetOpacity = 5,255
+    MoveOpacity = 5,7,0
+    MoveColor = 6,3,C000009B
+    SetEmitting = 0,true
+    SetEmitting = 12,false
+    SetEmitterX = 0,100
+    SetEmitterY = 0,-50
+    SetSpawnYRange = 0,100
+    SetEmitSpeed = 0,300
+    SetEmitDirection = 0,35
+    SetEmitXMultiplier = 0,100
+    SetEmitYMultiplier = 0,150
+<Target>
+    FoeInvertX = true
+    SetX = 20,0
+    MoveX = 20,5,-250
+<SE>
+    PlayUserCry = 3

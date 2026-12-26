@@ -1,0 +1,59 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,CUT]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Target>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,1,140
+    MoveZoomY = 0,1,75
+    MoveZoomX = 1,1,100
+    MoveZoomY = 1,1,100
+<Slash>
+    Focus = Target
+    Graphic = strobe 1
+    InitialAngle = None
+    SetX = 0,45
+    SetY = 0,-45
+    SetZoomX = 0,50
+    SetZoomY = 0,200
+    SetAngle = 0,-40
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    SetColor = 0,FFFF00FF
+    MoveX = 0,2,0
+    MoveY = 0,2,0
+    MoveOpacity = 0,2,255
+    MoveColor = 0,2,FFFFFFFF
+    MoveZoomY = 0,9,100
+    MoveX = 2,2,-43
+    MoveY = 2,2,45
+    MoveOpacity = 2,2,0
+    MoveColor = 2,2,FFFF00FF
+<Impact Particles>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 1,5
+    SetZoomX = 1,50
+    SetZoomY = 1,50
+    SetOpacity = 1,0
+    SetColor = 1,F8F880FF
+    MoveOpacity = 1,1,255
+    MoveZoomX = 4,9,0
+    MoveZoomY = 4,9,0
+    MoveOpacity = 4,9,0
+    MoveColor = 4,9,F86020FF,EaseOut
+    SetVisible = 13,false
+    SetEmitting = 1,true
+    SetEmitting = 2,false
+    SetEmitSpeed = 1,300
+    SetEmitSpeedRange = 1,75
+    SetEmitDirection = 1,90
+    SetEmitDirectionRange = 1,120
+    SetEmitGravity = 1,500
+<SE>
+    Play = 0,Normal/Cut

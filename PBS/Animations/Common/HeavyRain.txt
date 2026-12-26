@@ -1,0 +1,41 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,HeavyRain]
+Name = V22 Animation Pack
+NoUser = true
+NoTarget = true
+HidesDataBoxes = true
+Credit = Maruno
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    SetOpacity = 0,0
+    SetColor = 0,003280FF
+    MoveOpacity = 0,7,192
+    MoveColor = 0,7,0452AAFF
+    MoveColor = 7,7,003280FF
+    MoveColor = 14,7,0452AAFF
+    MoveColor = 21,7,003280FF
+    MoveColor = 28,7,0452AAFF
+    MoveColor = 35,7,003280FF
+    MoveColor = 42,7,0452AAFF
+    MoveOpacity = 53,7,0
+<Rain emitter>
+    Focus = Foreground
+    Graphic = strobe 1
+    Emitter = Straight
+    EmitterRate = 30
+    EmitterIntensity = 3
+    SetZoomX = 0,5
+    SetZoomY = 0,150
+    SetAngle = 0,10
+    SetVisible = 7,false
+    SetEmitting = 0,true
+    SetEmitting = 49,false
+    SetEmitterX = 0,224
+    SetEmitterY = 0,-80
+    SetSpawnXRange = 0,256
+    SetEmitSpeed = 0,1200
+    SetEmitDirection = 0,-80
+<SE>
+    Play = 0,Common/HeavyRain,80

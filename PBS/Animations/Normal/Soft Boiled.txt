@@ -1,0 +1,78 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SOFTBOILED]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,2,125
+    MoveZoomY = 0,2,75
+    MoveZoomX = 2,3,100
+    MoveZoomY = 2,3,100
+<Outwards Ring>
+    Focus = User
+    Graphic = circle wave
+    InitialAngle = None
+    SetY = 12,10
+    SetZ = 12,1
+    SetZoomX = 12,30
+    SetZoomY = 12,30
+    SetVisible = 12,true
+    SetColor = 12,BCF0F07D
+    MoveZoomX = 12,4,300
+    MoveZoomY = 12,4,300
+    SetOpacity = 14,255
+    MoveOpacity = 14,10,0
+<Egg>
+    Focus = User
+    Graphic = egg
+    InitialAngle = None
+    SetY = 3,0
+    SetZoomX = 3,40
+    SetZoomY = 3,40
+    SetAngle = 3,0
+    SetVisible = 3,true
+    MoveY = 3,2,-92
+    MoveZoomX = 3,2,100
+    MoveZoomY = 3,2,100
+    MoveAngle = 3,9,360
+    MoveY = 5,1,-92
+    MoveZoomX = 5,7,100
+    MoveZoomY = 5,7,100
+    MoveY = 6,1,-92
+    MoveY = 7,5,0
+    MoveZoomX = 12,1,125
+    MoveZoomY = 12,1,100
+    MoveY = 12,2,-92
+    SetFrame = 13,1
+    MoveZoomX = 13,1,100
+    SetOpacity = 14,255
+    MoveY = 14,5,-55
+    MoveOpacity = 14,5,0
+<Heal Sparkle>
+    Focus = User
+    Graphic = shine 2
+    Emitter = Projectile
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetOpacity = 4,0
+    SetColor = 4,F8F8FFFF
+    MoveOpacity = 4,1,255
+    MoveOpacity = 8,9,0
+    MoveColor = 8,9,0096FFFF,EaseOut
+    SetZ = 12,5
+    SetZoomX = 12,50
+    SetZoomY = 12,50
+    MoveZoomX = 12,5,0
+    MoveZoomY = 12,5,0
+    SetEmitting = 12,true
+    SetEmitting = 13,false
+    SetEmitSpeed = 12,300
+    SetEmitSpeedRange = 12,77
+    SetEmitDirection = 12,90
+    SetEmitDirectionRange = 12,120
+    SetEmitGravity = 12,500
+<SE>
+    Play = 0,Normal/Soft Boiled

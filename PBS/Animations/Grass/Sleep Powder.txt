@@ -1,0 +1,42 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SLEEPPOWDER]
+Name = V22 Animation Pack
+NoUser = true
+Credit = Hazy Crazy
+<Target>
+    SetOpacity = 0,255
+    SetColor = 0,60F0B500
+    MoveColor = 0,13,60F0B5AF
+    MoveOpacity = 0,26,255
+    SetX = 10,0
+    MoveX = 10,10,0
+    MoveColor = 13,13,60F0B500
+<Powder>
+    Focus = Target
+    Graphic = glow 2
+    InitialAngle = AlwaysParticleToFocus
+    Emitter = Projectile
+    EmitterRate = 26
+    SetZoomX = 0,70
+    SetZoomY = 0,70
+    SetVisible = 0,true
+    SetColor = 0,60F0B5FF
+    SetOpacity = 8,255
+    MoveOpacity = 8,3,0
+    SetEmitting = 0,true
+    SetEmitting = 15,false
+    SetSpawnX = 0,-50
+    SetSpawnY = 0,-100
+    SetEmitSpeed = 0,50
+    SetEmitSpeedRange = 0,0
+    SetEmitDirection = 0,0
+    SetEmitDirectionRange = 0,180
+    SetEmitGravity = 0,800
+    MoveSpawnX = 0,3,0
+    MoveSpawnX = 3,3,50
+    MoveSpawnX = 6,3,0
+    MoveSpawnX = 9,3,-50
+    MoveSpawnX = 12,3,0
+<SE>
+    Play = 0,Grass/Sleep Powder

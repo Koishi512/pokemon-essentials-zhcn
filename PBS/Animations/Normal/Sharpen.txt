@@ -1,0 +1,31 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SHARPEN]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+<Sharpen Object>
+    Focus = User
+    Graphic = sharpen
+    InitialAngle = None
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetVisible = 0,true
+    SetFrame = 0,0
+    MoveZoomX = 0,5,110
+    MoveZoomY = 0,5,110
+    MoveFrame = 0,11,1
+    MoveZoomX = 5,5,120
+    MoveZoomY = 5,5,120
+    MoveZoomX = 10,5,130
+    MoveZoomY = 10,5,130
+    MoveFrame = 11,6,2
+    MoveZoomX = 15,12,130
+    MoveZoomY = 15,12,130
+    SetOpacity = 27,255
+    MoveZoomX = 27,5,200
+    MoveZoomY = 27,5,200
+    MoveOpacity = 27,5,0
+<SE>
+    Play = 0,Normal/Sharpen

@@ -14,13 +14,14 @@ Credit = Maruno
     MoveZoomY = 8,3,100
 <Hit>
     Focus = Target
-    Graphic = hit half
+    Graphic = hit
     SetY = 7,-32
     SetZ = 7,10
     SetZoomX = 7,0
     SetZoomY = 7,0
     SetOpacity = 7,0
     SetColor = 7,F8F82000
+    SetFrame = 7,1
     MoveOpacity = 7,3,255
     MoveColor = 7,3,F8F820FF
     MoveZoomX = 7,5,160

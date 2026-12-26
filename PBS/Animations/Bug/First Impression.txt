@@ -1,0 +1,225 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FIRSTIMPRESSION]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomY = 0,1,130
+    MoveZoomY = 1,1,100
+    SetX = 6,0
+    MoveX = 6,1,60
+    SetY = 7,0
+    MoveX = 7,1,0
+<User Exclamation Fill>
+    Focus = User
+    Graphic = exclamation
+    SecondLayer = true
+    InitialAngle = None
+    SetY = 0,-100
+    SetVisible = 0,false
+    SetColor = 0,FFFF00FF
+    MoveColor = 0,1,FFAF00FF
+    SetZoomX = 1,110
+    SetZoomY = 1,110
+    SetVisible = 1,true
+    MoveZoomY = 1,1,150
+    MoveZoomY = 2,1,100
+    SetOpacity = 5,255
+    MoveOpacity = 5,1,0
+    SetZoomX2 = 1,70
+    SetZoomY2 = 1,90
+    SetColor2 = 1,FFFF00FF
+<Target Exclamation>
+    Focus = Target
+    Graphic = exclamation
+    SecondLayer = true
+    InitialAngle = None
+    SetY = 0,-100
+    SetVisible = 0,false
+    SetColor = 0,FFFF00FF
+    MoveColor = 0,1,FFAF00FF
+    SetZoomX = 1,110
+    SetZoomY = 1,110
+    SetVisible = 1,true
+    MoveZoomY = 1,1,150
+    MoveZoomY = 2,1,100
+    SetOpacity = 5,255
+    MoveOpacity = 5,1,0
+    SetZoomX2 = 1,70
+    SetZoomY2 = 1,90
+    SetColor2 = 1,FFFF00FF
+<Target>
+    SetZoomY = 0,100
+    MoveZoomY = 0,1,130
+    MoveZoomY = 1,1,100
+    SetX = 7,0
+    MoveX = 7,1,-10
+    MoveX = 8,1,0
+    MoveX = 9,1,10
+    MoveX = 10,1,0
+    MoveX = 11,1,-10
+    MoveX = 12,1,0
+    MoveX = 13,1,10
+    MoveX = 14,1,0
+    MoveX = 15,1,-10
+    MoveX = 16,1,0
+    MoveX = 17,1,10
+    MoveX = 18,1,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 7,10
+    SetColor = 7,F8F800FF
+    MoveZoomX = 7,4,225
+    MoveZoomY = 7,4,225
+    MoveOpacity = 9,2,0
+    SetVisible = 11,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 7,10
+    SetZoomX = 7,80
+    SetZoomY = 7,80
+    MoveZoomX = 7,4,200
+    MoveZoomY = 7,4,200
+    MoveOpacity = 9,2,0
+    SetVisible = 11,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Straight
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetZ = 7,5
+    SetZoomX = 7,60
+    SetZoomY = 7,60
+    SetOpacity = 7,0
+    MoveOpacity = 7,1,255
+    SetColor = 9,E0E02000
+    MoveColor = 9,4,E0E020E0
+    MoveZoomX = 13,4,0
+    MoveZoomY = 13,4,0
+    MoveOpacity = 13,4,0
+    SetVisible = 17,false
+    SetEmitting = 7,true
+    SetEmitting = 9,false
+    SetEmitSpeed = 7,400
+    SetEmitSpeedRange = 7,75
+    SetEmitDirectionRange = 7,180
+<SE>
+    Play = 1,Bug/First Impression
+#-------------------------------
+[OppMove,FIRSTIMPRESSION]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomY = 0,1,130
+    MoveZoomY = 1,1,100
+    SetX = 6,0
+    MoveX = 6,1,-60
+    SetY = 7,0
+    MoveX = 7,1,0
+<User Exclamation Fill>
+    Focus = User
+    Graphic = exclamation
+    SecondLayer = true
+    InitialAngle = None
+    SetY = 0,-100
+    SetVisible = 0,false
+    SetColor = 0,FFFF00FF
+    MoveColor = 0,1,FFAF00FF
+    SetZoomX = 1,110
+    SetZoomY = 1,110
+    SetVisible = 1,true
+    MoveZoomY = 1,1,150
+    MoveZoomY = 2,1,100
+    SetOpacity = 5,255
+    MoveOpacity = 5,1,0
+    SetZoomX2 = 1,70
+    SetZoomY2 = 1,90
+    SetColor2 = 1,FFFF00FF
+<Target Exclamation>
+    Focus = Target
+    Graphic = exclamation
+    SecondLayer = true
+    InitialAngle = None
+    SetY = 0,-100
+    SetVisible = 0,false
+    SetColor = 0,FFFF00FF
+    MoveColor = 0,1,FFAF00FF
+    SetZoomX = 1,110
+    SetZoomY = 1,110
+    SetVisible = 1,true
+    MoveZoomY = 1,1,150
+    MoveZoomY = 2,1,100
+    SetOpacity = 5,255
+    MoveOpacity = 5,1,0
+    SetZoomX2 = 1,70
+    SetZoomY2 = 1,90
+    SetColor2 = 1,FFFF00FF
+<Target>
+    SetZoomY = 0,100
+    MoveZoomY = 0,1,130
+    MoveZoomY = 1,1,100
+    SetX = 7,0
+    MoveX = 7,1,-10
+    MoveX = 8,1,0
+    MoveX = 9,1,10
+    MoveX = 10,1,0
+    MoveX = 11,1,-10
+    MoveX = 12,1,0
+    MoveX = 13,1,10
+    MoveX = 14,1,0
+    MoveX = 15,1,-10
+    MoveX = 16,1,0
+    MoveX = 17,1,10
+    MoveX = 18,1,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 7,10
+    SetColor = 7,F8F800FF
+    MoveZoomX = 7,4,225
+    MoveZoomY = 7,4,225
+    MoveOpacity = 9,2,0
+    SetVisible = 11,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 7,10
+    SetZoomX = 7,80
+    SetZoomY = 7,80
+    MoveZoomX = 7,4,200
+    MoveZoomY = 7,4,200
+    MoveOpacity = 9,2,0
+    SetVisible = 11,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Straight
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetZ = 7,5
+    SetZoomX = 7,60
+    SetZoomY = 7,60
+    SetOpacity = 7,0
+    MoveOpacity = 7,1,255
+    SetColor = 9,E0E02000
+    MoveColor = 9,4,E0E020E0
+    MoveZoomX = 13,4,0
+    MoveZoomY = 13,4,0
+    MoveOpacity = 13,4,0
+    SetVisible = 17,false
+    SetEmitting = 7,true
+    SetEmitting = 9,false
+    SetEmitSpeed = 7,400
+    SetEmitSpeedRange = 7,75
+    SetEmitDirectionRange = 7,180
+<SE>
+    Play = 1,Bug/First Impression

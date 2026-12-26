@@ -1,0 +1,159 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,STOMP]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+    SetY = 0,0
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetAngle = 0,0
+    MoveY = 0,2,-20
+    MoveZoomX = 0,2,150
+    MoveZoomY = 0,2,110
+    MoveAngle = 0,2,20
+    MoveY = 2,2,0
+    MoveZoomX = 2,2,100
+    MoveZoomY = 2,2,100
+    MoveAngle = 2,2,0
+<Foot>
+    Focus = Target
+    Graphic = foot
+    InitialAngle = None
+    SetY = 0,-84
+    SetVisible = 0,true
+    SetOpacity = 0,125
+    SetColor = 0,000000FF
+    MoveY = 0,4,45
+    MoveOpacity = 0,4,125
+    SetZoomX = 1,100
+    SetZoomY = 1,100
+    MoveZoomX = 1,3,150
+    MoveZoomY = 1,3,80
+    MoveY = 4,3,0
+    MoveZoomX = 4,3,100
+    MoveZoomY = 4,3,100
+    MoveOpacity = 4,3,255
+    MoveOpacity = 7,4,0
+<Target>
+    SetZoomX = 2,100
+    SetZoomY = 2,100
+    MoveZoomX = 2,2,150
+    MoveZoomY = 2,2,70
+    MoveZoomX = 4,3,150
+    MoveZoomY = 4,3,70
+    MoveZoomX = 7,8,100
+    MoveZoomY = 7,8,100
+<Hit>
+    Focus = Target
+    Graphic = hit
+    SetZ = 3,10
+    SetColor = 3,F8F800FF
+    SetFrame = 3,1
+    MoveOpacity = 3,2,0
+    MoveZoomX = 3,4,225
+    MoveZoomY = 3,4,225
+    SetVisible = 11,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Straight
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetZ = 1,5
+    SetZoomX = 1,60
+    SetZoomY = 1,60
+    SetOpacity = 1,0
+    SetColor = 1,E0E02000
+    MoveOpacity = 1,1,255
+    MoveColor = 1,4,E0E020E0
+    MoveZoomX = 4,4,0
+    MoveZoomY = 4,4,0
+    MoveOpacity = 6,4,0
+    SetVisible = 10,false
+    SetEmitting = 1,true
+    SetEmitting = 3,false
+    SetEmitSpeed = 1,400
+    SetEmitSpeedRange = 1,75
+    SetEmitDirectionRange = 1,180
+<SE>
+    Play = 0,Normal/Stomp
+#-------------------------------
+[OppMove,STOMP]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+    SetY = 0,0
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetAngle = 0,0
+    MoveY = 0,2,-20
+    MoveZoomX = 0,2,150
+    MoveZoomY = 0,2,110
+    MoveAngle = 0,2,-20
+    MoveY = 2,2,0
+    MoveZoomX = 2,2,100
+    MoveZoomY = 2,2,100
+    MoveAngle = 2,2,0
+<Foot>
+    Focus = Target
+    Graphic = foot
+    InitialAngle = None
+    SetY = 0,-84
+    SetVisible = 0,true
+    SetOpacity = 0,125
+    SetColor = 0,000000FF
+    MoveY = 0,4,45
+    MoveOpacity = 0,4,125
+    SetZoomX = 1,100
+    SetZoomY = 1,100
+    MoveZoomX = 1,3,150
+    MoveZoomY = 1,3,80
+    MoveY = 4,3,0
+    MoveZoomX = 4,3,100
+    MoveZoomY = 4,3,100
+    MoveOpacity = 4,3,255
+    MoveOpacity = 7,4,0
+<Target>
+    SetZoomX = 2,100
+    SetZoomY = 2,100
+    MoveZoomX = 2,2,150
+    MoveZoomY = 2,2,70
+    MoveZoomX = 4,3,150
+    MoveZoomY = 4,3,70
+    MoveZoomX = 7,8,100
+    MoveZoomY = 7,8,100
+<Hit>
+    Focus = Target
+    Graphic = hit
+    SetZ = 3,10
+    SetColor = 3,F8F800FF
+    SetFrame = 3,1
+    MoveOpacity = 3,2,0
+    MoveZoomX = 3,4,225
+    MoveZoomY = 3,4,225
+    SetVisible = 11,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Straight
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetZ = 1,5
+    SetZoomX = 1,60
+    SetZoomY = 1,60
+    SetOpacity = 1,0
+    SetColor = 1,E0E02000
+    MoveOpacity = 1,1,255
+    MoveColor = 1,4,E0E020E0
+    MoveZoomX = 4,4,0
+    MoveZoomY = 4,4,0
+    MoveOpacity = 6,4,0
+    SetVisible = 10,false
+    SetEmitting = 1,true
+    SetEmitting = 3,false
+    SetEmitSpeed = 1,400
+    SetEmitSpeedRange = 1,75
+    SetEmitDirectionRange = 1,180
+<SE>
+    Play = 0,Normal/Stomp

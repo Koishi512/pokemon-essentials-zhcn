@@ -1,0 +1,54 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,EXTRASENSORY]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<User Copy>
+    Focus = User
+    Graphic = USER
+    SetZoomX = 37,100
+    SetZoomY = 37,100
+    SetVisible = 37,true
+    SetOpacity = 37,100
+    MoveZoomX = 37,7,170
+    MoveZoomY = 37,7,170
+    MoveZoomX = 44,5,100
+    MoveZoomY = 44,5,100
+    SetVisible = 49,false
+<Target>
+    SetX = 10,0
+    MoveX = 10,2,-16
+    MoveX = 12,3,16
+    MoveX = 15,3,-16
+    MoveX = 18,3,16
+    MoveX = 21,3,-16
+    MoveX = 24,3,16
+    MoveX = 27,2,0
+<Bg>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 2,true
+    SetOpacity = 2,0
+    MoveOpacity = 2,3,200
+    MoveOpacity = 5,45,200
+    MoveOpacity = 50,3,0
+<crcle1 user>
+    Focus = User
+    Graphic = circle wave
+    InitialAngle = None
+    SetZoomX = 2,10
+    SetZoomY = 2,10
+    SetOpacity = 2,200
+    SetColor = 2,FF00C0BC
+    SetBlending = 2,1
+    MoveOpacity = 2,6,200
+    MoveZoomX = 2,7,300
+    MoveZoomY = 2,7,300
+    MoveOpacity = 8,2,0
+    SetVisible = 10,false
+<SE>
+    Play = 2,Psychic/Extrasensory
+    Play = 35,Normal/Leer

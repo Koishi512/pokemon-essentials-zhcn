@@ -1,0 +1,54 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,BUBBLEBEAM]
+Name = Essentials
+HidesDataBoxes = true
+Credit = Dawn Bronze, Maruno
+<User>
+<Target>
+    FoeInvertX = true
+    MoveX = 13,2,-8
+    MoveX = 15,5,8
+    MoveX = 20,5,-8
+    MoveX = 25,5,8
+    MoveX = 30,5,-8
+    MoveX = 35,2,0
+<Bubble stream emitter>
+    Focus = UserAndTarget
+    Graphic = bubble pop
+    Emitter = NoMovement
+    EmitterRate = 9
+    SetX = 0,32
+    SetY = 0,-16
+    SetZ = 0,-10
+    SetZoomX = 0,30
+    SetZoomY = 0,30
+    SetOpacity = 0,224
+    MoveX = 0,25,200,EaseOut
+    MoveY = 0,25,-192,EaseOut
+    MoveZ = 0,25,-90
+    MoveZoomX = 0,25,70,EaseBoth
+    MoveZoomY = 0,25,70,EaseBoth
+    SetOpacity = 18,200
+    SetFrame = 18,1
+    SetOpacity = 20,200
+    MoveOpacity = 20,3,0
+    SetVisible = 23,false
+    SetEmitting = 0,true
+    SetEmitting = 15,false
+    SetEmitXMultiplier = 0,100
+    SetEmitYMultiplier = 0,100
+    SetEmitZoomRange = 0,20
+    MoveEmitXMultiplier = 0,4,105,EaseOut
+    MoveEmitYMultiplier = 0,4,80,EaseIn
+    MoveEmitXMultiplier = 4,4,95,EaseOut
+    MoveEmitYMultiplier = 4,4,100,EaseIn
+    MoveEmitXMultiplier = 8,4,100,EaseOut
+    MoveEmitYMultiplier = 8,4,80,EaseIn
+    MoveEmitXMultiplier = 12,4,105,EaseOut
+    MoveEmitYMultiplier = 12,4,100,EaseIn
+    MoveEmitXMultiplier = 16,4,100,EaseOut
+    MoveEmitXMultiplier = 20,4,95,EaseOut
+<SE>
+    Play = 0,Water/Bubble 1
+    Play = 19,Water/Bubble Beam

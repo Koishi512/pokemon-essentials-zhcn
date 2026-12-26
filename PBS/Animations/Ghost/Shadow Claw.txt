@@ -1,0 +1,93 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SHADOWCLAW]
+Name = V22 Animation Pack
+NoUser = true
+Credit = Hazy Crazy
+<Target>
+    FoeInvertX = true
+    SetZoomX = 0,110
+    SetZoomY = 0,80
+    MoveX = 0,1,-2
+    MoveZoomX = 0,2,100
+    MoveZoomY = 0,3,100
+    MoveX = 1,2,2
+    MoveZoomX = 2,2,110
+    MoveX = 3,2,-2
+    MoveZoomY = 3,3,80
+    MoveZoomX = 4,2,100
+    MoveX = 5,2,2
+    MoveZoomX = 6,1,120
+    MoveZoomY = 6,3,100
+    MoveX = 7,1,0
+    MoveZoomX = 7,2,100
+<Scratch 1>
+    Focus = Target
+    Graphic = scratch
+    SetX = 0,51
+    SetY = 0,-102
+    SetZ = 0,30
+    SetZoomX = 0,120
+    SetAngle = 0,150
+    SetOpacity = 0,0
+    SetColor = 0,1E1E1EFF
+    MoveOpacity = 0,1,255
+    MoveX = 0,3,-43
+    MoveY = 0,3,60
+    MoveColor = 2,1,D070FFFF
+    MoveOpacity = 2,5,0
+    SetVisible = 7,false
+<Scratch afterimage 1>
+    Focus = Target
+    Graphic = scratch
+    SetX = 1,20
+    SetY = 1,-50
+    SetZ = 1,25
+    SetZoomX = 1,120
+    SetAngle = 1,150
+    SetOpacity = 1,128
+    SetColor = 1,D070FFFF
+    MoveOpacity = 1,7,0
+    SetVisible = 8,false
+<Scratch afterimage 2>
+    Focus = Target
+    Graphic = scratch
+    SetX = 2,-9
+    SetY = 2,6
+    SetZ = 2,25
+    SetZoomX = 2,125
+    SetAngle = 2,150
+    SetOpacity = 2,128
+    SetColor = 2,D070FFFF
+    MoveOpacity = 2,7,0
+    SetVisible = 9,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    SecondLayer = true
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 0,5
+    SetZoomX = 0,40
+    SetZoomY = 0,40
+    SetOpacity = 0,0
+    SetColor = 0,141414FF
+    MoveOpacity = 0,1,255
+    MoveZoomX = 4,9,0
+    MoveZoomY = 4,9,0
+    MoveOpacity = 4,9,0
+    MoveColor = 4,9,000000FF,EaseOut
+    SetVisible = 13,false
+    SetZ2 = 0,1
+    SetZoomX2 = 0,50
+    SetZoomY2 = 0,50
+    SetColor2 = 0,D070FFFF
+    SetEmitting = 0,true
+    SetEmitting = 3,false
+    SetEmitSpeed = 0,300
+    SetEmitSpeedRange = 0,75
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,120
+    SetEmitGravity = 0,500
+<SE>
+    Play = 0,Ghost/Shadow Claw

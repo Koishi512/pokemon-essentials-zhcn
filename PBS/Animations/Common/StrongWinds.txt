@@ -1,0 +1,62 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,StrongWinds]
+Name = V22 Animation Pack
+NoUser = true
+NoTarget = true
+HidesDataBoxes = true
+Credit = Clara
+<Wind>
+    Focus = Foreground
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetAngle = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,FFFFFFFF
+    SetBlending = 0,0
+    MoveX = 0,3,72
+    MoveOpacity = 0,3,150
+    MoveColor = 0,3,80D090FF
+    MoveColor = 3,7,F8E880FF
+    MoveX = 3,14,402
+    MoveOpacity = 3,46,100
+    MoveColor = 10,7,80D090FF
+    MoveColor = 17,7,F8E880FF
+    MoveX = 17,14,732
+    MoveColor = 24,7,80D090FF
+    MoveColor = 31,7,F8E880FF
+    MoveX = 31,14,1062
+    MoveColor = 38,7,80D090FF
+    MoveColor = 45,4,FFFFFFFF
+    MoveX = 45,8,1250
+    MoveOpacity = 49,4,0
+<Wind Particle>
+    Focus = Foreground
+    Graphic = strobe 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 34
+    EmitterIntensity = 8
+    SetZoomX = 0,50
+    SetZoomY = 0,200
+    SetAngle = 0,90
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,200
+    MoveOpacity = 3,22,200
+    MoveOpacity = 25,7,0
+    SetEmitting = 3,true
+    SetEmitting = 28,false
+    SetEmitterX = 0,0
+    SetSpawnX = 0,0
+    SetSpawnY = 0,0
+    SetSpawnYRange = 0,320
+    SetEmitSpeed = 0,2000
+    SetEmitSpeedRange = 0,400
+    SetSpawnXRange = 3,400
+<SE>
+    Play = 0,Common/StrongWinds,80

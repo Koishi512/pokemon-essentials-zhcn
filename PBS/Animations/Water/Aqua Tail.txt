@@ -1,0 +1,68 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,AQUATAIL]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    SetY = 0,0
+    MoveY = 0,3,20
+    MoveY = 3,3,0
+<Circle>
+    Focus = User
+    Graphic = circle 1
+    InitialAngle = None
+    SetY = 0,50
+    SetZ = 0,-1
+    SetZoomX = 0,0
+    SetZoomY = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,200
+    SetColor = 0,00ACA470
+    MoveOpacity = 0,18,200
+    MoveZoomX = 0,20,600
+    MoveZoomY = 0,20,100
+    SetX = 10,0
+    MoveOpacity = 18,2,0
+<Target>
+    SetX = 23,0
+    MoveX = 23,2,4
+    MoveX = 25,2,-4
+    MoveX = 27,2,4
+    MoveX = 29,2,0
+<Hit>
+    Focus = Target
+    Graphic = smog 3
+    SecondLayer = true
+    InitialAngle = None
+    RandomAngleRange = 180
+    RandomInvertFlip = true
+    RandomFrameMax = 2
+    Emitter = Projectile
+    EmitterRate = 40
+    SetZoomX = 20,75
+    SetZoomY = 20,75
+    SetVisible = 20,true
+    SetOpacity = 20,200
+    SetColor = 20,0078B450
+    SetTone = 20,+00+00+00+00
+    MoveOpacity = 20,7,200
+    MoveOpacity = 27,6,0
+    SetZoomX2 = 20,80
+    SetZoomY2 = 25,80
+    SetEmitting = 20,true
+    SetEmitting = 35,false
+    SetEmitDeceleration = 18,200
+    SetEmitDecelerationRange = 18,50
+    SetSpawnX = 20,0
+    SetSpawnXRange = 20,50
+    SetEmitSpeed = 20,100
+    SetEmitSpeedRange = 20,10
+    SetEmitDirection = 20,90
+    SetEmitDirectionRange = 20,90
+    SetEmitGravity = 20,500
+    SetEmitGravityRange = 20,50
+    MoveEmitSpeed = 20,1,100
+    MoveEmitSpeedRange = 20,1,50
+<SE>
+    Play = 0,Water/Surf

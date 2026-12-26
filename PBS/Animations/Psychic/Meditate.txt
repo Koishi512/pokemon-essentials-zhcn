@@ -1,0 +1,26 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,MEDITATE]
+Name = V22 Animations Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    MoveZoomX = 3,6,150
+    MoveZoomY = 3,6,50
+    SetZoomX = 10,175
+    MoveZoomX = 10,6,50
+    MoveZoomY = 10,6,150
+    MoveZoomX = 17,4,100
+    MoveZoomY = 17,4,100
+<BG>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,2,150
+    MoveOpacity = 2,20,150
+    MoveOpacity = 22,2,0
+<SE>
+    Play = 2,Psychic/Meditate

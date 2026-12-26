@@ -1,0 +1,92 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,DREAMEATER]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    SetColor = 22,FFFFFF00
+    MoveColor = 22,5,FFFFFF96
+    MoveColor = 27,10,FFFFFF96
+    MoveColor = 37,5,FFFFFF00
+<Light emitter>
+    Focus = UserAndTarget
+    Graphic = glow 2
+    SecondLayer = true
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 20
+    SetZoomX = 0,75
+    SetZoomY = 0,75
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,FFD80090
+    MoveColor = 0,3,FFD85C90
+    MoveOpacity = 0,22,255
+    MoveZoomX = 0,29,25
+    MoveZoomY = 0,29,25
+    MoveOpacity = 22,7,0
+    SetVisible = 29,false
+    SetZoomX2 = 0,80
+    SetZoomY2 = 0,80
+    SetEmitting = 0,false
+    SetEmitting = 2,true
+    SetEmitting = 19,false
+    SetEmitterX = 2,200
+    SetEmitterY = 2,-200
+    SetSpawnXRange = 0,0
+    SetSpawnYRange = 0,0
+    SetEmitSpeed = 0,200
+    SetEmitSpeedRange = 0,50
+    SetEmitDirection = 0,-130
+    SetEmitDirectionRange = 0,0
+    MoveSpawnXRange = 0,19,60
+    MoveSpawnYRange = 0,19,60
+<Bg>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,200
+    MoveOpacity = 3,39,200
+    MoveOpacity = 42,3,0
+<Target>
+<Sparkles emitter>
+    Focus = User
+    Graphic = shines
+    SecondLayer = true
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 20
+    SetZ = 29,10
+    SetZoomX = 29,50
+    SetZoomY = 29,50
+    SetVisible = 29,true
+    SetColor = 29,8000F884
+    SetFrame = 29,1
+    MoveZoomX = 29,4,90
+    MoveZoomY = 29,4,90
+    SetColor = 32,80C0F8FF
+    MoveColor = 32,1,80C0F800
+    SetOpacity = 33,255
+    MoveZoomX = 33,3,50
+    MoveZoomY = 33,3,50
+    MoveOpacity = 33,3,0
+    SetColor = 35,80E08000
+    MoveColor = 35,1,80E080FF
+    SetVisible = 36,false
+    SetZ2 = 29,1
+    SetZoomX2 = 29,60
+    SetZoomY2 = 29,60
+    SetOpacity2 = 33,0
+    MoveOpacity2 = 33,3,-128
+    SetEmitting = 29,true
+    SetEmitting = 35,false
+    SetSpawnXRange = 29,64
+    SetSpawnYRange = 29,48
+    SetEmitSpeed = 29,50
+    SetEmitDirection = 29,90
+<SE>
+    Play = 0,Psychic/Dream Eater
+    Play = 29,Common/HealthUp

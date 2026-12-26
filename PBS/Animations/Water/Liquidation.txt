@@ -1,0 +1,98 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,LIQUIDATION]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    FoeInvertX = true
+    FoeInvertY = true
+    SetY = 0,0
+    MoveY = 0,3,30
+    MoveY = 3,3,0
+    SetX = 6,0
+    MoveX = 6,2,20
+    MoveX = 8,2,0
+<Target>
+    SetColor = 10,20A0D000
+    MoveColor = 10,2,20A0D064
+    SetX = 11,4
+    MoveX = 11,2,-4
+    MoveColor = 12,11,20A0D064
+    MoveX = 13,2,4
+    MoveX = 15,2,-4
+    MoveX = 17,2,4
+    MoveX = 19,2,-4
+    MoveX = 21,2,4
+    MoveX = 23,1,0
+    MoveColor = 23,2,20A0D000
+<Bubble>
+    Focus = User
+    Graphic = bubble 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 30
+    SetZoomX = 0,0
+    SetZoomY = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,192
+    MoveZoomX = 0,5,34
+    MoveZoomY = 0,5,34
+    MoveOpacity = 0,6,192
+    MoveOpacity = 6,2,0
+    SetEmitting = 0,true
+    SetEmitting = 8,false
+    SetSpawnXRange = 0,48
+    SetSpawnYRange = 0,48
+    SetEmitSpeed = 0,80
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,10
+    SetEmitZoomRange = 0,10
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 10,10
+    SetZoomX = 10,75
+    SetZoomY = 10,75
+    SetColor = 10,0000BCA4
+    MoveZoomX = 10,1,100
+    MoveZoomY = 10,1,100
+    SetVisible = 11,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 11,10
+    SetZoomX = 11,60
+    SetZoomY = 11,60
+    SetColor = 11,0000BCA4
+    SetFrame = 11,1
+    MoveZoomX = 11,4,100
+    MoveZoomY = 11,4,100
+    MoveOpacity = 11,4,0
+    SetVisible = 15,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 2
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 10,5
+    SetZoomX = 10,50
+    SetZoomY = 10,50
+    SetOpacity = 10,0
+    SetColor = 10,0000A064
+    MoveOpacity = 10,1,255
+    MoveZoomX = 14,9,0
+    MoveZoomY = 14,9,0
+    MoveOpacity = 14,9,0
+    MoveColor = 14,9,0000A000,EaseOut
+    SetVisible = 23,false
+    SetEmitting = 10,true
+    SetEmitting = 12,false
+    SetEmitSpeed = 6,300
+    SetEmitSpeedRange = 6,75
+    SetEmitDirection = 6,90
+    SetEmitDirectionRange = 6,120
+    SetEmitGravity = 6,500
+<SE>
+    Play = 0,Water/Bubble 1
+    Play = 9,Water/Waterfall

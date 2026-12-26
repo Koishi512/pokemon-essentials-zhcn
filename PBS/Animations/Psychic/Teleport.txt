@@ -1,0 +1,55 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,TELEPORT]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    MoveZoomX = 0,3,50
+    SetX = 3,0
+    MoveX = 3,1,10
+    MoveZoomX = 3,3,5
+    MoveX = 4,1,0
+    MoveX = 5,1,-10
+    MoveX = 6,1,0
+    MoveX = 7,1,10
+    MoveX = 8,1,0
+    MoveX = 9,1,-10
+    MoveX = 10,1,0
+    MoveX = 11,1,10
+    MoveX = 12,1,0
+    SetY = 14,-16
+    MoveY = 14,2,-320
+<Target>
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,2,255
+    MoveOpacity = 2,12,255
+    MoveOpacity = 14,5,0
+<Teleport Sparkle>
+    Focus = User
+    Graphic = shine 1
+    InitialAngle = None
+    Emitter = Straight
+    EmitterIntensity = 8
+    SetVisible = 14,true
+    SetOpacity = 14,255
+    SetColor = 14,FFFFFF00
+    MoveColor = 14,2,9BDEFFAF
+    MoveOpacity = 14,9,0
+    MoveColor = 16,2,54ACFFAF
+    MoveColor = 18,2,FFFFFF00
+    SetEmitting = 14,true
+    SetEmitting = 17,false
+    SetEmitterX = 16,1
+    SetEmitSpeed = 14,300
+    SetEmitSpeedRange = 14,75
+    SetEmitDirection = 14,90
+    SetEmitDirectionRange = 14,120
+<SE>
+    Play = 0,Psychic/Teleport

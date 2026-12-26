@@ -1,0 +1,94 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,Terastallize]
+Name = V22 Animations Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    SetColor = 0,FFFFFF00
+    MoveColor = 0,3,FFFFFFFF
+    SetColor = 13,FFFFFFFF
+    MoveColor = 13,3,FFFFFF00
+<Energy Emitter>
+    Focus = User
+    Graphic = shine 1
+    InitialAngle = None
+    RandomAngleRange = 180
+    Emitter = NoMovement
+    EmitterRate = 30
+    EmitterSpawnPolarCoordinates = true
+    SetZ = 3,0
+    SetZoomX = 3,35
+    SetZoomY = 3,35
+    SetVisible = 3,true
+    SetOpacity = 3,250
+    SetColor = 3,A8E8FFFF
+    MoveColor = 3,4,A8E8FF78
+    SetBlending = 7,1
+    SetOpacity = 8,25
+    MoveOpacity = 8,3,0
+    SetEmitting = 3,true
+    SetEmitting = 8,false
+    SetSpawnR = 3,200
+    SetSpawnThetaRange = 3,180
+    SetSpawnRMultiplier = 3,100
+    MoveSpawnRMultiplier = 3,5,10
+<Energy Emitter (copy)>
+    Focus = User
+    Graphic = shine 1
+    InitialAngle = None
+    RandomAngleRange = 180
+    Emitter = NoMovement
+    EmitterRate = 30
+    EmitterSpawnPolarCoordinates = true
+    SetZ = 3,0
+    SetZoomX = 3,35
+    SetZoomY = 3,35
+    SetVisible = 3,true
+    SetOpacity = 3,250
+    SetColor = 3,A86CFFFF
+    MoveColor = 3,4,A850FF78
+    SetBlending = 7,1
+    SetOpacity = 8,25
+    MoveOpacity = 8,3,0
+    SetEmitting = 3,true
+    SetEmitting = 8,false
+    SetSpawnR = 3,200
+    SetSpawnThetaRange = 3,180
+    SetSpawnRMultiplier = 3,100
+    MoveSpawnRMultiplier = 3,5,10
+<BG>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,2,125
+    SetAngle = 2,0
+    SetOpacity = 15,125
+    MoveOpacity = 15,1,0
+<CRYSTAL>
+    Focus = User
+    Graphic = ice 1
+    InitialAngle = None
+    SetX = 0,0
+    SetY = 0,0
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetVisible = 0,true
+    SetColor = 0,003C821E
+    MoveZoomX = 0,16,500
+    MoveZoomY = 0,16,500
+    SetOpacity = 15,255
+    MoveOpacity = 15,1,0
+<Flash>
+    Focus = Foreground
+    Graphic = Screens/white
+    InitialAngle = None
+    SetOpacity = 10,0
+    MoveOpacity = 10,6,255
+    SetVisible = 16,true
+    SetVisible = 20,true
+<SE>
+    Play = 2,Common/MegaEvo,90,99

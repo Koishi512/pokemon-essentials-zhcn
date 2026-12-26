@@ -1,0 +1,85 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FLY]
+Name = V22 Animation Pack Damaging
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetOpacity = 0,0
+    MoveOpacity = 0,19,0
+    SetY = 10,10
+    MoveOpacity = 19,4,255
+<Flight Background>
+    Focus = Background
+    Graphic = Screens/FlyHGSS
+    TiledGraphic = true
+    InitialAngle = None
+    SetX = 5,0
+    SetY = 5,0
+    SetVisible = 5,true
+    MoveY = 5,18,-2500
+    SetVisible = 20,false
+<Target>
+    SetX = 16,0
+    MoveX = 16,1,-10
+    MoveX = 17,1,0
+    MoveX = 18,1,10
+    MoveX = 19,1,0
+    MoveX = 20,1,-10
+    MoveX = 21,1,0
+<Fade Into White>
+    Focus = Background
+    Graphic = Screens/white
+    InitialAngle = None
+    SetZ = 0,10
+    SetOpacity = 0,0
+    MoveOpacity = 0,5,255
+    MoveOpacity = 5,5,0
+    MoveOpacity = 10,6,0
+    MoveOpacity = 16,3,255
+    MoveOpacity = 19,4,0
+    SetVisible = 23,false
+<User Attack>
+    Focus = Target
+    Graphic = bubble glow
+    InitialAngle = None
+    SetY = 10,-200
+    SetZoomX = 10,200
+    SetZoomY = 10,200
+    SetVisible = 10,true
+    SetFrame = 10,1
+    MoveY = 10,6,16
+    MoveZoomX = 10,6,200
+    MoveZoomY = 10,6,200
+    SetX = 16,-2
+    MoveZoomX = 16,2,250
+    MoveZoomY = 16,2,250
+    SetOpacity = 18,255
+    MoveOpacity = 18,2,0
+<Target Impact>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZoomX = 4,50
+    SetZoomY = 4,50
+    SetOpacity = 4,0
+    SetColor = 4,F8F880FF
+    MoveOpacity = 4,1,255
+    MoveZoomX = 8,9,0
+    MoveZoomY = 8,9,0
+    MoveOpacity = 8,9,0
+    MoveColor = 8,9,F86020FF,EaseOut
+    SetZ = 17,5
+    SetVisible = 17,true
+    SetEmitting = 17,true
+    SetEmitting = 22,false
+    SetEmitterX = 17,-2
+    SetEmitterY = 17,16
+    SetEmitSpeed = 17,300
+    SetEmitSpeedRange = 17,75
+    SetEmitDirection = 17,90
+    SetEmitDirectionRange = 17,120
+    SetEmitGravity = 17,500
+<SE>
+    Play = 5,Flying/Fly Damaging

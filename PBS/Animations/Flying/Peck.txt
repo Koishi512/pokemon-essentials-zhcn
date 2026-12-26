@@ -1,0 +1,63 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,PECK]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Target>
+    SetX = 0,0
+    SetY = 0,0
+    SetAngle = 0,0
+    MoveX = 0,2,5
+    MoveY = 0,2,11
+    MoveAngle = 0,2,-10
+    MoveX = 2,2,0
+    MoveY = 2,2,0
+    MoveAngle = 2,2,0
+<Impact Frame>
+    Focus = Target
+    Graphic = dazzle small
+    InitialAngle = None
+    SetVisible = 0,false
+    SetOpacity = 0,0
+    MoveOpacity = 0,4,125
+    SetX = 4,-5
+    SetY = 4,26
+    SetZoomX = 4,50
+    SetZoomY = 4,50
+    SetAngle = 4,5
+    SetVisible = 4,true
+    SetColor = 4,FFFFFFFF
+    MoveOpacity = 4,1,255
+    MoveColor = 4,2,FFFF00FF
+    MoveZoomX = 4,3,125
+    MoveZoomY = 4,3,125
+    MoveOpacity = 5,2,0
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    SecondLayer = true
+    Emitter = Straight
+    EmitterRate = 80
+    SetZ = 5,4
+    SetZoomX = 5,20
+    SetZoomY = 5,20
+    SetOpacity = 5,0
+    SetColor = 5,B8B0B000
+    MoveOpacity = 5,1,255
+    SetColor = 7,F8FFF8A0
+    MoveZoomX = 9,6,0
+    MoveZoomY = 9,6,0
+    SetVisible = 15,false
+    SetZ2 = 5,1
+    SetZoomX2 = 5,50
+    SetZoomY2 = 5,50
+    SetEmitting = 4,true
+    SetEmitting = 7,false
+    SetEmitterX = 4,-4
+    SetEmitterY = 4,27
+    SetEmitSpeed = 0,75
+    SetEmitSpeedRange = 0,95
+    SetEmitDirectionRange = 0,180
+<SE>
+    Play = 4,Flying/Peck

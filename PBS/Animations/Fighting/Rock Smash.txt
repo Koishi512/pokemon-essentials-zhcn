@@ -1,0 +1,79 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,ROCKSMASH]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 0,-1
+    MoveX = 0,1,30
+    MoveX = 1,1,0
+<Target>
+    SetX = 0,0
+    MoveX = 0,1,5
+    MoveX = 1,1,0
+    MoveX = 2,1,-5
+    MoveX = 3,1,0
+    MoveX = 4,1,5
+    MoveX = 5,1,0
+    MoveX = 6,1,5
+    MoveX = 7,1,0
+    MoveX = 8,1,-5
+    MoveX = 9,1,0
+<Impact>
+    Focus = Target
+    Graphic = dazzle small
+    InitialAngle = None
+    SetX = 1,1
+    SetY = 1,20
+    SetZoomX = 1,60
+    SetZoomY = 1,60
+    SetAngle = 1,30
+    SetVisible = 1,true
+    SetColor = 1,FFFFD4FF
+    MoveColor = 1,2,FFFF00FF
+    MoveZoomX = 1,3,120
+    MoveZoomY = 1,3,120
+    SetOpacity = 4,255
+    MoveOpacity = 4,3,0
+<Rocks>
+    Focus = Target
+    Graphic = rock 1
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterIntensity = 12
+    SetAngle = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    SetColor = 0,7B6303C3
+    SetBlending = 0,0
+    MoveAngle = 0,2,45
+    MoveOpacity = 0,6,255
+    MoveAngle = 2,2,90
+    MoveAngle = 4,2,135
+    MoveAngle = 6,2,180
+    MoveOpacity = 6,13,0
+    MoveAngle = 8,2,225
+    MoveAngle = 10,2,270
+    MoveAngle = 12,2,315
+    MoveAngle = 14,2,360
+    MoveAngle = 16,2,0
+    SetEmitting = 0,true
+    SetSpawnX = 0,0
+    SetSpawnXRange = 0,0
+    SetSpawnY = 0,0
+    SetSpawnYRange = 0,0
+    SetEmitSpeed = 0,300
+    SetEmitSpeedRange = 0,75
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,120
+    SetEmitGravity = 0,500
+    SetEmitGravityRange = 0,0
+    SetEmitZoomRange = 0,65
+    SetEmitZoomMultiplier = 0,50
+    MoveSpawnX = 0,1,100
+    MoveSpawnXRange = 0,1,700
+    MoveSpawnY = 0,1,150
+    MoveSpawnYRange = 0,1,800
+<SE>
+    Play = 0,Fighting/Rock Smash

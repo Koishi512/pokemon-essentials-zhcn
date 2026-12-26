@@ -1,0 +1,33 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,HAZE]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Anon
+<User>
+    SetColor = 5,00000000
+    MoveColor = 5,10,00000064
+    MoveColor = 15,30,00000064
+    MoveColor = 45,10,00000000
+<Target>
+    SetColor = 5,00000000
+    MoveColor = 5,10,00000064
+    MoveColor = 15,30,00000064
+    MoveColor = 45,10,00000000
+<Fog>
+    Focus = Foreground
+    Graphic = mist 1
+    InitialAngle = None
+    SetX = 0,-200
+    SetY = 0,100
+    SetZoomX = 0,600
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,30002CFF
+    MoveOpacity = 0,5,200
+    MoveX = 0,60,200
+    MoveOpacity = 5,50,200
+    MoveOpacity = 55,5,0
+<SE>
+    Play = 0,Ice/Haze

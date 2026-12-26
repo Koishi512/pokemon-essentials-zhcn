@@ -1,0 +1,39 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,MEMENTO]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+<User Afterimage>
+    Focus = User
+    Graphic = USER
+    InitialAngle = None
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetVisible = 0,true
+    SetOpacity = 0,175
+    SetColor = 0,000000FF
+    SetInvertColor = 0,false
+    MoveZoomX = 0,5,50
+    MoveZoomY = 0,5,200
+    MoveZoomX = 5,3,0
+<Target>
+<Target Afterimage>
+    Focus = Target
+    Graphic = TARGET
+    InitialAngle = None
+    SetVisible = 8,false
+    SetVisible = 9,false
+    SetZoomX = 10,50
+    SetZoomY = 10,200
+    SetVisible = 10,true
+    SetOpacity = 10,175
+    SetColor = 10,000000FF
+    MoveZoomX = 10,6,100
+    MoveZoomY = 10,6,100
+    MoveOpacity = 10,6,175
+    SetVisible = 16,true
+    MoveOpacity = 16,14,0
+<SE>
+    Play = 0,Dark/Memento

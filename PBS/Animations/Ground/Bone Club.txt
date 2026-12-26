@@ -1,0 +1,173 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,BONECLUB]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    SetAngle = 0,0
+    MoveAngle = 0,2,-10
+    MoveX = 0,4,35
+    MoveAngle = 2,4,0
+    MoveX = 4,4,0
+<Bone>
+    Focus = UserAndTarget
+    Graphic = bone 1
+    InitialAngle = None
+    SetX = 0,-36
+    SetY = 0,-75
+    SetZoomX = 0,150
+    SetZoomY = 0,150
+    SetAngle = 0,45
+    SetVisible = 0,true
+    MoveX = 0,5,71,EaseOut
+    MoveY = 0,5,-277,EaseOut
+    MoveAngle = 0,15,-450
+    MoveX = 5,5,167,EaseOut
+    MoveY = 5,5,-320,EaseOut
+    MoveX = 10,5,201,EaseOut
+    MoveY = 10,5,-200,EaseOut
+    SetOpacity = 15,255
+    MoveX = 15,6,257
+    MoveY = 15,6,-260
+    MoveAngle = 15,6,-900
+    MoveOpacity = 15,6,0
+<Target>
+    SetZoomX = 10,100
+    SetZoomY = 10,100
+    MoveZoomX = 10,2,140
+    MoveZoomY = 10,2,70
+    MoveZoomX = 12,2,100
+    MoveZoomY = 12,2,100
+    SetFrame = 13,0
+<Hit>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetZoomX = 13,40
+    SetZoomY = 13,40
+    SetAngle = 13,-5
+    SetVisible = 13,true
+    SetColor = 13,FFFFFFFF
+    SetFrame = 13,1
+    MoveColor = 13,4,FFFF00FF
+    MoveZoomX = 13,8,150
+    MoveZoomY = 13,8,150
+    SetOpacity = 17,255
+    MoveOpacity = 17,4,0
+<Sparks Spawner>
+    Focus = Target
+    Graphic = glow 1
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 13,5
+    SetZoomX = 13,50
+    SetZoomY = 13,50
+    SetVisible = 13,true
+    SetOpacity = 13,0
+    SetColor = 13,F8F880FF
+    MoveOpacity = 13,1,255
+    MoveZoomX = 13,4,50
+    MoveZoomY = 13,4,50
+    MoveColor = 13,4,F8F880FF
+    MoveOpacity = 14,3,255
+    MoveZoomX = 17,4,0
+    MoveZoomY = 17,4,0
+    MoveOpacity = 17,4,0
+    MoveColor = 17,4,F86020FF
+    SetEmitting = 13,true
+    SetEmitting = 15,false
+    SetEmitSpeed = 13,300
+    SetEmitSpeedRange = 13,75
+    SetEmitDirection = 13,90
+    SetEmitDirectionRange = 13,120
+    SetEmitGravity = 13,500
+<SE>
+    Play = 0,Ground/Bone Club
+#-------------------------------
+[OppMove,BONECLUB]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    SetAngle = 0,0
+    MoveAngle = 0,2,10
+    MoveX = 0,4,-35
+    MoveAngle = 2,4,0
+    MoveX = 4,4,0
+<Bone>
+    Focus = UserAndTarget
+    Graphic = bone 1
+    InitialAngle = None
+    SetX = 0,36
+    SetY = 0,75
+    SetZoomX = 0,150
+    SetZoomY = 0,150
+    SetAngle = 0,45
+    SetVisible = 0,true
+    MoveX = 0,5,105,EaseOut
+    MoveY = 0,5,86,EaseOut
+    MoveAngle = 0,15,450
+    MoveX = 5,5,147,EaseOut
+    MoveY = 5,5,-33,EaseOut
+    MoveX = 10,5,202,EaseOut
+    MoveY = 10,5,-137,EaseOut
+    SetOpacity = 15,255
+    MoveX = 15,6,284
+    MoveY = 15,6,-111
+    MoveAngle = 15,6,900
+    MoveOpacity = 15,6,0
+<Target>
+    SetZoomX = 10,100
+    SetZoomY = 10,100
+    MoveZoomX = 10,2,140
+    MoveZoomY = 10,2,70
+    MoveZoomX = 12,2,100
+    MoveZoomY = 12,2,100
+    SetFrame = 13,0
+<Hit>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetZoomX = 13,40
+    SetZoomY = 13,40
+    SetAngle = 13,-5
+    SetVisible = 13,true
+    SetColor = 13,FFFFFFFF
+    SetFrame = 13,1
+    MoveColor = 13,4,FFFF00FF
+    MoveZoomX = 13,8,150
+    MoveZoomY = 13,8,150
+    SetOpacity = 17,255
+    MoveOpacity = 17,4,0
+<Sparks Spawner>
+    Focus = Target
+    Graphic = glow 1
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 13,5
+    SetZoomX = 13,50
+    SetZoomY = 13,50
+    SetVisible = 13,true
+    SetOpacity = 13,0
+    SetColor = 13,F8F880FF
+    MoveOpacity = 13,1,255
+    MoveZoomX = 13,4,50
+    MoveZoomY = 13,4,50
+    MoveColor = 13,4,F8F880FF
+    MoveOpacity = 14,3,255
+    MoveZoomX = 17,4,0
+    MoveZoomY = 17,4,0
+    MoveOpacity = 17,4,0
+    MoveColor = 17,4,F86020FF
+    SetEmitting = 13,true
+    SetEmitting = 15,false
+    SetEmitSpeed = 13,300
+    SetEmitSpeedRange = 13,75
+    SetEmitDirection = 13,90
+    SetEmitDirectionRange = 13,120
+    SetEmitGravity = 13,500
+<SE>
+    Play = 0,Ground/Bone Club

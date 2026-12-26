@@ -1,0 +1,72 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,KARATECHOP]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Target>
+    FoeInvertX = true
+    MoveX = 0,1,-2
+    MoveX = 1,2,2
+    MoveX = 3,2,-2
+    MoveX = 5,2,2
+    MoveX = 7,1,0
+<Chop Hand>
+    Focus = Target
+    Graphic = hand chop
+    InitialAngle = None
+    SetX = 0,0
+    SetY = 0,-72
+    SetAngle = 0,90
+    SetFlip = 0,true
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveY = 0,1,-58
+    MoveOpacity = 0,1,50
+    MoveX = 0,2,0
+    MoveY = 1,1,-47
+    MoveOpacity = 1,1,175
+    MoveX = 2,1,-2
+    MoveY = 2,1,0
+    MoveOpacity = 2,1,255
+    MoveOpacity = 3,3,175
+    MoveOpacity = 6,1,50
+    MoveOpacity = 7,1,0
+<Cop Impact>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetVisible = 3,true
+    SetColor = 3,FFFF00FF
+    SetX = 4,0
+    SetOpacity = 5,0
+<Cop Particles>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 25
+    SetZ = 0,5
+    SetZoomX = 0,50
+    SetZoomY = 0,50
+    SetOpacity = 0,0
+    SetColor = 0,F8F880FF
+    MoveOpacity = 0,1,255
+    SetZoomX = 4,30
+    SetZoomY = 4,30
+    SetColor = 4,F8E0ACFF
+    MoveZoomX = 4,9,0
+    MoveZoomY = 4,9,0
+    MoveOpacity = 4,9,0
+    MoveColor = 4,9,F8F880FF,EaseOut
+    SetVisible = 13,false
+    SetEmitting = 0,false
+    SetEmitting = 2,false
+    SetEmitting = 3,true
+    SetEmitSpeed = 0,300
+    SetEmitSpeedRange = 0,75
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,120
+    SetEmitGravity = 0,500
+    MoveEmitSpeed = 0,3,300
+<SE>
+    Play = 0,Fighting/Karate Chop

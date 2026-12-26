@@ -1,0 +1,72 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,DUALCHOP]
+Name = V22 Animation Pack
+NoUser = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<Target>
+    SetZoomX = 1,100
+    SetZoomY = 1,100
+    MoveZoomX = 1,1,120
+    MoveZoomY = 1,1,80
+    MoveZoomX = 2,3,100
+    MoveZoomY = 2,3,100
+    MoveZoomX = 5,12,100
+    MoveZoomY = 5,12,100
+    MoveZoomX = 17,1,120
+    MoveZoomY = 17,1,80
+    MoveZoomX = 18,3,100
+    MoveZoomY = 18,3,100
+<Hit Left>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetZoomX = 0,100
+    SetZoomY = 0,30
+    SetAngle = 0,35
+    SetFlip = 0,false
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    MoveZoomX = 0,6,400
+    MoveZoomY = 0,6,140
+    MoveOpacity = 0,6,0
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 4,5
+    SetZoomX = 4,50
+    SetZoomY = 4,50
+    SetOpacity = 4,0
+    SetColor = 4,F8F880FF
+    MoveOpacity = 4,1,255
+    MoveZoomX = 8,9,0
+    MoveZoomY = 8,9,0
+    MoveOpacity = 8,9,0
+    MoveColor = 8,9,F86020FF,EaseOut
+    SetVisible = 17,false
+    SetEmitting = 3,true
+    SetEmitting = 5,false
+    SetEmitting = 16,true
+    SetEmitting = 18,false
+    SetEmitSpeed = 0,300
+    SetEmitSpeedRange = 0,75
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,120
+    SetEmitGravity = 0,500
+<Hit Right>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetZoomX = 16,100
+    SetZoomY = 16,30
+    SetAngle = 16,-35
+    SetVisible = 16,true
+    SetOpacity = 16,255
+    MoveZoomX = 16,6,400
+    MoveZoomY = 16,6,140
+    MoveOpacity = 16,6,0
+<SE>
+    Play = 0,Dragon/Dual Chop

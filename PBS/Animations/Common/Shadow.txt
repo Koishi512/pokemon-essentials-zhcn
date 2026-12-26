@@ -1,0 +1,57 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,Shadow]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetColor = 0,1105409B
+    MoveColor = 0,5,281E569B
+    MoveColor = 5,5,1105409B
+    MoveColor = 10,5,281E569B
+    MoveColor = 15,5,1105409B
+    MoveColor = 20,5,281E569B
+    MoveColor = 25,5,1105409B
+    MoveColor = 30,5,281E569B
+    MoveColor = 35,5,1105409B
+    MoveColor = 40,5,281E569B
+    MoveColor = 45,5,1105409B
+    MoveColor = 50,5,281E569B
+    MoveColor = 55,5,11054000
+<Shadow Embers>
+    Focus = User
+    Graphic = flame
+    SecondLayer = true
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 15
+    EmitterIntensity = 3
+    SetVisible = 0,true
+    SetColor = 0,8259EBFF
+    SetZoomX = 5,100
+    SetZoomY = 5,100
+    SetOpacity = 5,255
+    MoveZoomX = 5,5,0
+    MoveZoomY = 5,5,0
+    MoveOpacity = 5,5,0
+    SetZ = 30,0
+    SetZoomX2 = 0,50
+    SetZoomY2 = 0,50
+    SetColor2 = 0,FD9BFFFF
+    SetEmitting = 0,true
+    SetEmitting = 30,false
+    SetEmitterX = 0,3
+    SetEmitterY = 0,24
+    SetSpawnXRange = 0,48
+    SetSpawnYRange = 0,20
+    SetEmitSpeed = 0,100
+    SetEmitSpeedRange = 0,25
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,10
+    SetEmitGravity = 0,-700
+    SetEmitGravityRange = 0,50
+    SetEmitZoomRange = 0,20
+    SetEmitZoomMultiplier = 4,100
+    MoveEmitZoomMultiplier = 4,3,75
+<SE>
+    Play = 0,Common/Shadow,80

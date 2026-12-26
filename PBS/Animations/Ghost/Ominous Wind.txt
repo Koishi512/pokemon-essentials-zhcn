@@ -1,0 +1,117 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,OMINOUSWIND]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetColor = 0,46146E00
+    MoveColor = 0,8,46146EAF
+    MoveColor = 8,16,46146EAF
+    MoveColor = 24,8,46146E00
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,46146EFF
+    MoveOpacity = 0,8,155
+    MoveOpacity = 8,16,155
+    MoveOpacity = 24,8,0
+<Target>
+    SetColor = 0,46146E00
+    MoveColor = 0,8,46146E7D
+    MoveColor = 8,16,46146E7D
+    SetX = 9,0
+    MoveX = 9,1,-10
+    MoveX = 10,1,0
+    MoveX = 11,1,10
+    MoveX = 12,1,0
+    MoveX = 13,1,-10
+    MoveX = 14,1,0
+    MoveX = 15,1,10
+    MoveX = 16,1,0
+    MoveX = 17,1,-10
+    MoveX = 18,1,0
+    MoveX = 19,1,10
+    MoveX = 20,1,0
+    MoveX = 21,1,-10
+    MoveX = 22,1,0
+    MoveX = 23,1,10
+    MoveX = 24,1,0
+    MoveColor = 24,8,46146E00
+    MoveX = 25,1,-10
+    MoveX = 26,1,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,1250
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<SE>
+    Play = 0,Ghost/Ominous Wind
+#-------------------------------
+[OppMove,OMINOUSWIND]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetColor = 0,46146E00
+    MoveColor = 0,8,46146EAF
+    MoveColor = 8,16,46146EAF
+    MoveColor = 24,8,46146E00
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,46146EFF
+    MoveOpacity = 0,8,155
+    MoveOpacity = 8,16,155
+    MoveOpacity = 24,8,0
+<Target>
+    SetColor = 0,46146E00
+    MoveColor = 0,9,46146E9B
+    SetX = 9,0
+    MoveX = 9,1,-10
+    MoveColor = 9,13,46146E9B
+    MoveX = 10,1,0
+    MoveX = 11,1,10
+    MoveX = 12,1,0
+    MoveX = 13,1,-10
+    MoveX = 14,1,0
+    MoveX = 15,1,10
+    MoveX = 16,1,0
+    MoveX = 17,1,-10
+    MoveX = 18,1,0
+    MoveX = 19,1,10
+    MoveX = 20,1,0
+    MoveX = 21,1,-10
+    MoveX = 22,1,0
+    MoveColor = 22,10,46146E00
+    MoveX = 23,1,10
+    MoveX = 24,1,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,-765
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<SE>
+    Play = 0,Ghost/Ominous Wind

@@ -1,0 +1,66 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SOAK]
+Name = V22 Animation Pack
+NoUser = true
+Credit = Hazy Crazy
+<Target>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,2,140
+    MoveZoomY = 0,2,70
+    SetColor = 2,00000001
+    MoveZoomX = 2,2,100
+    MoveZoomY = 2,2,100
+    MoveColor = 2,9,0064F4AF
+    MoveZoomX = 4,2,140
+    MoveZoomY = 4,2,70
+    MoveZoomX = 6,2,100
+    MoveZoomY = 6,2,100
+    MoveZoomX = 8,2,140
+    MoveZoomY = 8,2,70
+    MoveZoomX = 10,2,100
+    MoveZoomY = 10,2,100
+    MoveColor = 11,9,0064F4AF
+    MoveZoomX = 12,2,140
+    MoveZoomY = 12,2,70
+    MoveZoomX = 14,2,100
+    MoveZoomY = 14,2,100
+    MoveZoomX = 16,2,140
+    MoveZoomY = 16,2,70
+    MoveZoomX = 18,2,100
+    MoveZoomY = 18,2,100
+    MoveColor = 20,10,00000000
+<Water Blasts>
+    Focus = Target
+    Graphic = blast
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 0,0
+    SetZoomX = 0,60
+    SetZoomY = 0,80
+    SetAngle = 0,180
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    SetColor = 0,83C4F4FF
+    MoveOpacity = 0,5,255
+    MoveColor = 0,9,FFFFFFFF
+    MoveOpacity = 5,4,0
+    SetEmitting = 0,true
+    SetEmitting = 10,false
+    SetEmitterY = 0,-192
+    MoveEmitterY = 0,7,50
+    SetSpawnXOffset = 0,0
+    MoveSpawnXOffset = 0,2,-50
+    MoveSpawnXOffset = 2,2,0
+    MoveSpawnXOffset = 4,2,50
+    MoveSpawnXOffset = 6,2,0
+    MoveSpawnXOffset = 8,2,-50
+    MoveSpawnXOffset = 10,2,0
+    MoveSpawnXOffset = 12,2,50
+    MoveSpawnXOffset = 14,2,0
+    MoveSpawnXOffset = 16,2,50
+    MoveSpawnXOffset = 18,2,0
+<SE>
+    Play = 0,Water/Soak

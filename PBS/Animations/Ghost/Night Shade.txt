@@ -1,0 +1,44 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,NIGHTSHADE]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<User Copy>
+    Focus = User
+    Graphic = USER
+    SetZoomX = 5,100
+    SetZoomY = 5,100
+    SetVisible = 5,true
+    SetOpacity = 5,100
+    SetBlending = 5,1
+    MoveZoomX = 5,7,120
+    MoveZoomY = 5,7,120
+    MoveZoomX = 12,5,100
+    MoveZoomY = 12,5,100
+    SetVisible = 17,false
+<Target>
+    SetX = 13,0
+    SetColor = 13,00000000
+    MoveX = 13,2,-8
+    MoveColor = 13,5,000000FF
+    MoveX = 15,2,8
+    MoveX = 17,2,-8
+    MoveColor = 18,5,000000FF
+    MoveX = 19,2,8
+    MoveX = 21,2,-8
+    MoveX = 23,2,8
+    MoveColor = 23,5,00000000
+    MoveX = 25,2,0
+<Bg>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 2,true
+    SetOpacity = 2,0
+    MoveOpacity = 2,3,200
+    MoveOpacity = 5,23,200
+    MoveOpacity = 28,3,0
+<SE>
+    Play = 0,Ghost/Night Shade

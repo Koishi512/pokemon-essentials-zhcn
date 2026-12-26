@@ -1,0 +1,103 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,WATERPULSE]
+Name = Essentials
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<Target>
+    SetColor = 2,28D2C800
+    MoveColor = 2,17,28D2C801
+    MoveColor = 19,2,28D2C878
+    SetX = 20,0
+    MoveX = 20,1,-4
+    MoveX = 21,1,4
+    MoveColor = 21,3,28D2C878
+    MoveX = 22,1,-4
+    MoveX = 23,1,0
+    MoveColor = 24,2,28D2C800
+    SetY = 37,0
+<Bubble Cluster 1>
+    Focus = UserPositionAndTargetPosition
+    Graphic = bubble 1
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 60
+    SetZ = 0,-100
+    SetZoomX = 0,50
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,1,255
+    MoveOpacity = 1,8,255
+    MoveOpacity = 9,2,0
+    SetEmitting = 1,true
+    SetEmitting = 10,false
+    SetEmitterX = 0,100
+    SetEmitterY = 0,-200
+    SetSpawnX = 0,0
+    SetSpawnXRange = 0,300
+    SetSpawnYRange = 0,100
+    SetEmitSpeed = 0,100
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,20
+    SetEmitZoomRange = 0,50
+<Bubble Cluster 2>
+    Focus = UserPositionAndTargetPosition
+    Graphic = smog grit
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 30
+    SetZ = 0,-100
+    SetZoomX = 0,50
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetFrame = 0,3
+    MoveOpacity = 0,1,255
+    MoveOpacity = 1,8,255
+    MoveOpacity = 9,2,0
+    SetEmitting = 1,true
+    SetEmitting = 10,false
+    SetEmitterX = 0,100
+    SetEmitterY = 0,-200
+    SetSpawnX = 0,0
+    SetSpawnXRange = 0,300
+    SetSpawnYRange = 0,100
+    SetEmitSpeed = 0,100
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,20
+    SetEmitZoomRange = 0,50
+<Pulse>
+    Focus = UserAndTarget
+    Graphic = circle 1
+    InitialAngle = None
+    SetX = 2,0
+    SetY = 2,0
+    SetZ = 2,-1
+    SetZoomX = 2,0
+    SetZoomY = 2,0
+    SetAngle = 2,-1
+    SetVisible = 2,true
+    SetOpacity = 2,200
+    SetColor = 2,00B8BCB0
+    MoveX = 2,20,185
+    MoveY = 2,20,-200
+    MoveZoomX = 2,20,200
+    MoveZoomY = 2,20,200
+    MoveOpacity = 2,20,200
+    MoveOpacity = 22,5,0
+<BG>
+    Focus = Background
+    Graphic = Screens/WaterPulse
+    TiledGraphic = true
+    InitialAngle = None
+    SetX = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,2,255
+    MoveX = 0,35,200
+    MoveOpacity = 2,33,255
+    MoveOpacity = 35,2,0
+<SE>
+    Play = 2,Water/Water Pulse

@@ -1,0 +1,60 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FURYCUTTER]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Slash>
+    Focus = Target
+    Graphic = strobe 1
+    InitialAngle = None
+    SetVisible = 0,false
+    SetX = 16,-11
+    SetY = 16,38
+    SetZoomX = 16,80
+    SetZoomY = 16,200
+    SetAngle = 16,-40
+    SetVisible = 16,true
+    SetOpacity = 16,255
+    SetColor = 16,FFFF00FF
+    SetBlending = 16,0
+    MoveZoomX = 16,5,0
+    MoveOpacity = 16,6,0
+<Target>
+    SetY = 21,0
+    MoveY = 21,1,-5
+    MoveY = 22,2,0
+    MoveY = 24,1,-5
+    MoveY = 25,2,0
+    MoveY = 27,1,-5
+    MoveY = 28,2,0
+    MoveY = 30,1,-5
+    MoveY = 31,2,0
+<Impact>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetX = 0,-10
+    SetY = 0,40
+    SetVisible = 0,false
+    SetZoomX = 16,70
+    SetZoomY = 16,70
+    SetVisible = 16,true
+    SetOpacity = 16,255
+    SetColor = 16,FFFFFFFF
+    MoveZoomX = 16,3,140
+    MoveZoomY = 16,3,140
+    MoveColor = 16,4,FFFF00FF
+    MoveOpacity = 16,5,0
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,4,175
+    MoveOpacity = 4,4,0
+    MoveOpacity = 8,4,175
+    MoveOpacity = 12,4,0
+<SE>
+    Play = 0,Bug/Fury Cutter

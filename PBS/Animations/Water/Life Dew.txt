@@ -1,0 +1,75 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,LIFEDEW]
+Name = V22 Animations Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Clara
+<Tear>
+    Focus = User
+    Graphic = blast
+    SecondLayer = true
+    InitialAngle = None
+    SetY = 3,-200
+    SetZoomX = 3,75
+    SetZoomY = 3,100
+    SetAngle = 3,-180
+    SetVisible = 3,true
+    SetColor = 3,00CCFF00
+    SetBlending = 3,1
+    MoveY = 3,17,30
+    MoveColor = 3,17,00CCFFFF
+    SetOpacity = 15,255
+    MoveOpacity = 15,5,0
+    SetVisible = 20,false
+<User>
+<Circle>
+    Focus = User
+    Graphic = circle 1
+    InitialAngle = None
+    SetX = 15,0
+    SetY = 15,50
+    SetZ = 15,-1
+    SetZoomX = 15,0
+    SetZoomY = 15,0
+    SetVisible = 15,true
+    SetOpacity = 15,200
+    SetColor = 15,00ACA470
+    SetBlending = 15,1
+    MoveOpacity = 15,18,200
+    MoveColor = 15,18,00ACA464
+    MoveZoomX = 15,20,300
+    MoveZoomY = 15,20,100
+    MoveOpacity = 33,2,0
+    SetVisible = 35,false
+<Circle (copy)>
+    Focus = User
+    Graphic = circle 1
+    InitialAngle = None
+    SetX = 25,0
+    SetY = 25,50
+    SetZ = 25,-1
+    SetZoomX = 25,0
+    SetZoomY = 25,0
+    SetVisible = 25,true
+    SetOpacity = 25,200
+    SetColor = 25,00ACA470
+    SetBlending = 25,1
+    MoveOpacity = 25,18,200
+    MoveColor = 25,18,00ACA464
+    MoveZoomX = 25,20,300
+    MoveZoomY = 25,20,100
+    MoveOpacity = 43,2,0
+    SetVisible = 45,false
+<BG>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,155
+    MoveOpacity = 3,42,155
+    MoveOpacity = 45,3,0
+<SE>
+    Play = 0,Water/Bubble 2
+    Play = 20,Water/Aqua Ring

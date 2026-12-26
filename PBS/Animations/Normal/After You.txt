@@ -1,0 +1,36 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,AFTERYOU]
+Name = V22 Animation Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,130
+    SetZoomY = 0,60
+    MoveZoomX = 0,2,100
+    MoveZoomY = 0,2,100
+    SetY = 2,0
+    SetAngle = 2,0
+    MoveAngle = 2,4,-10
+    MoveY = 2,6,-80
+    MoveAngle = 6,4,0
+    MoveY = 8,8,0
+    MoveAngle = 10,4,-10
+    MoveAngle = 14,2,0
+    SetZoomX = 16,100
+    SetZoomY = 16,100
+    MoveZoomX = 16,2,130
+    MoveZoomY = 16,2,60
+    MoveY = 16,4,0
+    MoveZoomX = 18,2,100
+    MoveZoomY = 18,2,100
+    SetAngle = 20,0
+    MoveAngle = 20,4,-10
+    MoveY = 20,6,-80
+    MoveAngle = 24,4,0
+    MoveY = 26,6,0
+    MoveAngle = 28,2,-10
+    MoveAngle = 30,2,0
+<SE>
+    Play = 0,Normal/After You

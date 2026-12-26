@@ -1,0 +1,60 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,HOWL]
+Name = V22 Animations Pack
+NoTarget = true
+Credit = Clara
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,5,60
+    MoveZoomY = 0,5,120
+    MoveZoomX = 5,10,100
+    MoveZoomY = 5,10,100
+<Howl>
+    Focus = User
+    Graphic = circle wave
+    InitialAngle = None
+    SetZoomX = 0,20
+    SetZoomY = 0,20
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,B00000FF
+    MoveOpacity = 0,5,200
+    MoveZoomX = 0,20,300
+    MoveZoomY = 0,20,300
+    SetOpacity = 15,200
+    MoveOpacity = 15,5,0
+<Bolts>
+    Focus = User
+    Graphic = electricity 3
+    FoeInvertX = true
+    InitialAngle = None
+    RandomInvertAngle = true
+    RandomInvertFlip = true
+    Emitter = Straight
+    EmitterRate = 8
+    SetVisible = 0,true
+    SetColor = 0,E80000FF
+    MoveColor = 0,2,E8000000
+    SetZoomX = 2,100
+    SetZoomY = 2,200
+    SetAngle = 2,0
+    MoveColor = 2,2,E80000FF
+    MoveZoomY = 2,3,300
+    SetOpacity = 4,255
+    MoveOpacity = 4,2,0
+    MoveZoomY = 5,3,200
+    SetEmitting = 2,true
+    SetEmitting = 8,false
+    SetEmitterX = 2,50
+    SetEmitterY = 2,50
+    SetSpawnXRange = 2,30
+    SetSpawnYRange = 2,30
+    SetEmitSpeed = 2,400
+    SetEmitDirection = 2,90
+    SetEmitDirectionRange = 2,0
+    SetEmitGravity = 2,100
+<SE>
+    PlayUserCry = 2,75
+    PlayUserCry = 4,75

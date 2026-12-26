@@ -1,0 +1,89 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,GRASSWHISTLE]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<Light emitter>
+    Focus = UserAndTarget
+    Graphic = leaf
+    InitialAngle = None
+    RandomAngleRange = 180
+    RandomInvertAngle = true
+    RandomInvertFlip = true
+    RandomFrameMax = 1
+    Emitter = Projectile
+    EmitterRate = 10
+    SetZ = 1,-1
+    SetZoomX = 1,10
+    SetZoomY = 1,10
+    SetVisible = 1,true
+    SetOpacity = 1,255
+    SetFrame = 1,1
+    MoveZoomX = 1,4,50
+    MoveZoomY = 1,4,50
+    MoveOpacity = 1,14,255
+    MoveOpacity = 15,15,0
+    SetEmitting = 1,false
+    SetEmitting = 3,true
+    SetEmitting = 25,false
+    SetEmitterX = 3,0
+    SetEmitterY = 3,0
+    SetSpawnXRange = 1,50
+    SetSpawnYRange = 1,50
+    SetEmitSpeed = 1,200
+    SetEmitSpeedRange = 1,50
+    SetEmitDirection = 1,45
+    SetEmitDirectionRange = 1,10
+<User>
+<Bg>
+    Focus = Background
+    Graphic = Screens/white
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,C0CC00FF
+    MoveOpacity = 0,3,150
+    MoveColor = 0,3,68CC00B4
+    MoveOpacity = 3,39,150
+    MoveOpacity = 42,3,0
+<Bubble stream emitter>
+    Focus = UserAndTarget
+    Graphic = music 2
+    RandomFrameMax = 3
+    Emitter = NoMovement
+    EmitterRate = 10
+    SetX = 3,32
+    SetY = 3,-16
+    SetZ = 3,-10
+    SetZoomX = 3,30
+    SetZoomY = 3,30
+    SetOpacity = 3,224
+    SetColor = 3,00A000FF
+    MoveY = 3,2,-60,EaseOut
+    MoveZ = 3,23,-90
+    MoveZoomX = 3,23,70,EaseBoth
+    MoveZoomY = 3,23,70,EaseBoth
+    MoveX = 3,27,200,EaseOut
+    MoveY = 5,2,-20,EaseBoth
+    MoveY = 7,8,-146,EaseBoth
+    MoveY = 15,2,-140,EaseBoth
+    MoveY = 17,8,-198,EaseBoth
+    SetOpacity = 20,224
+    MoveOpacity = 20,10,0
+    MoveY = 25,2,-192,EaseBoth
+    SetVisible = 26,false
+    SetEmitting = 3,true
+    SetEmitting = 30,false
+    SetEmitXMultiplier = 3,100
+    SetEmitZoomRange = 3,20
+    MoveEmitXMultiplier = 3,4,105
+    MoveEmitXMultiplier = 7,4,95
+    MoveEmitXMultiplier = 11,4,100
+    MoveEmitXMultiplier = 15,4,105
+    MoveEmitXMultiplier = 19,4,100
+    MoveEmitXMultiplier = 23,4,95
+    MoveEmitXMultiplier = 27,4,100
+<Target>
+<SE>
+    Play = 0,Grass/Grass Whistle

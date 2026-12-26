@@ -1,0 +1,147 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,WATERFALL]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    FoeInvertX = true
+    SetX = 1,0
+    MoveX = 1,1,4
+    MoveX = 2,1,-4
+    MoveX = 3,1,4
+    MoveX = 4,2,40
+    MoveX = 6,2,0
+    MoveX = 8,1,0
+<Spawner>
+    Focus = Target
+    Graphic = glow 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 10
+    SetZ = 10,0
+    SetZoomX = 10,40
+    SetZoomY = 10,40
+    SetVisible = 10,true
+    SetOpacity = 10,200
+    MoveOpacity = 10,9,0
+    SetColor = 12,0000A064
+    MoveColor = 12,2,0000A000
+    MoveColor = 14,2,0000A064
+    SetEmitting = 10,true
+    SetEmitting = 27,false
+    SetEmitSpeed = 10,100
+    SetEmitSpeedRange = 10,20
+    SetEmitDirection = 10,0
+    SetEmitDirectionRange = 10,120
+    SetEmitGravity = 10,0
+<Hit1>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 9,50
+    SetZoomX = 9,25
+    SetZoomY = 9,25
+    SetVisible = 9,true
+    SetFrame = 9,1
+    MoveZoomX = 9,3,50
+    MoveZoomY = 9,3,50
+    MoveY = 9,5,-50
+    SetColor = 11,0000BCA4
+    SetOpacity = 14,255
+    MoveOpacity = 14,2,0
+<Hit2>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 13,50
+    SetZoomX = 13,25
+    SetZoomY = 13,25
+    SetVisible = 13,true
+    SetFrame = 13,1
+    MoveZoomX = 13,3,50
+    MoveZoomY = 13,3,50
+    MoveY = 13,5,-50
+    SetColor = 15,0000BCA4
+    SetOpacity = 18,255
+    MoveOpacity = 18,2,0
+<Hit3>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 17,50
+    SetZoomX = 17,25
+    SetZoomY = 17,25
+    SetVisible = 17,true
+    SetFrame = 17,1
+    MoveZoomX = 17,3,50
+    MoveZoomY = 17,3,50
+    MoveY = 17,5,-50
+    SetColor = 19,0000BCA4
+    SetOpacity = 22,255
+    MoveOpacity = 22,2,0
+<Hit4>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 21,50
+    SetZoomX = 21,25
+    SetZoomY = 21,25
+    SetVisible = 21,true
+    SetFrame = 21,1
+    MoveZoomX = 21,3,50
+    MoveZoomY = 21,3,50
+    MoveY = 21,5,-50
+    SetColor = 23,0000BCA4
+    SetOpacity = 26,255
+    MoveOpacity = 26,2,0
+<BG>
+    Focus = Background
+    Graphic = Screens/Waterfall
+    InitialAngle = None
+    SetX = 0,0
+    SetY = 0,-200
+    SetVisible = 0,true
+    SetColor = 0,FFFFFFFF
+    MoveColor = 0,3,FFFFFF00
+    MoveY = 0,28,0
+    SetOpacity = 28,255
+    MoveOpacity = 28,4,0
+<Target>
+    SetColor = 10,20A0D000
+    MoveColor = 10,2,20A0D064
+    SetX = 11,4
+    MoveX = 11,2,-4
+    MoveColor = 12,11,20A0D064
+    MoveX = 13,2,4
+    MoveX = 15,2,-4
+    MoveX = 17,2,4
+    MoveX = 19,2,-4
+    MoveX = 21,2,4
+    MoveX = 23,1,0
+    MoveColor = 23,2,20A0D000
+<Bubble>
+    Focus = User
+    Graphic = bubble 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 30
+    SetZoomX = 0,0
+    SetZoomY = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,192
+    MoveZoomX = 0,5,34
+    MoveZoomY = 0,5,34
+    MoveOpacity = 0,6,192
+    MoveOpacity = 6,2,0
+    SetEmitting = 0,true
+    SetEmitting = 8,false
+    SetSpawnXRange = 0,48
+    SetSpawnYRange = 0,48
+    SetEmitSpeed = 0,80
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,10
+    SetEmitZoomRange = 0,10
+<SE>
+    Play = 0,Water/Bubble 1
+    Play = 9,Water/Waterfall

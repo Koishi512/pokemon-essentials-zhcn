@@ -1,0 +1,81 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,DRAGONBREATH]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<Target>
+    FoeInvertX = true
+    MoveColor = 10,10,F8000090
+    MoveX = 18,1,-4
+    MoveX = 19,2,4
+    MoveX = 21,2,-4
+    MoveX = 23,2,4
+    MoveX = 25,2,-4
+    MoveX = 27,2,4
+    MoveX = 29,2,-4
+    MoveX = 31,2,4
+    MoveX = 33,1,0
+    MoveColor = 38,5,E41C0000
+<Particle stream>
+    Focus = UserAndTarget
+    Graphic = glow 1
+    SecondLayer = true
+    RandomAngleRange = 180
+    Emitter = Projectile
+    EmitterRate = 16
+    SetZ = 0,-40
+    SetZoomX = 0,5
+    SetZoomY = 0,5
+    SetOpacity = 0,0
+    SetColor = 0,D4004CFF
+    MoveOpacity = 0,1,225
+    MoveZ = 0,13,-90
+    MoveZoomX = 0,15,25
+    MoveZoomY = 0,15,25
+    SetOpacity = 5,255
+    MoveOpacity = 5,8,0
+    SetVisible = 13,false
+    SetZ2 = 0,30
+    SetZoomX2 = 0,90
+    SetZoomY2 = 0,90
+    SetColor2 = 0,FFFFFFFF
+    SetEmitting = 0,true
+    SetEmitting = 23,false
+    SetEmitterX = 0,16
+    SetSpawnYRange = 0,25
+    SetEmitSpeed = 0,450
+    SetEmitDirection = 0,45
+    SetEmitDirectionRange = 0,0
+    SetEmitZoomRange = 0,10
+    SetEmitZoomMultiplier = 0,100
+<Flame stream emitter>
+    Focus = UserAndTarget
+    Graphic = smog 2
+    RandomAngleRange = 180
+    Emitter = Straight
+    EmitterRate = 50
+    EmitterIntensity = 2
+    SetZ = 0,-40
+    SetZoomX = 0,10
+    SetZoomY = 0,10
+    SetOpacity = 0,0
+    SetColor = 0,FFD000FF
+    MoveOpacity = 0,1,225
+    MoveColor = 0,5,D4004CFF,EaseIn
+    MoveZoomX = 0,8,50
+    MoveZoomY = 0,8,50
+    MoveZ = 0,13,-90
+    SetOpacity = 10,255
+    MoveOpacity = 10,3,0
+    SetVisible = 13,false
+    SetEmitting = 0,true
+    SetEmitting = 23,false
+    SetEmitterX = 0,16
+    SetEmitSpeed = 0,450
+    SetEmitDirection = 0,45
+    SetEmitDirectionRange = 0,0
+    SetEmitZoomRange = 0,20
+<SE>
+    Play = 1,Dragon/Dragon Breath,90

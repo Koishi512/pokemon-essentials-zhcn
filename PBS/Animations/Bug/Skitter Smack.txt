@@ -1,0 +1,227 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SKITTERSMACK]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 7,0
+    SetY = 7,0
+    SetColor = 7,00000000
+    MoveColor = 7,1,323232FF
+    MoveX = 7,5,20,EaseOut
+    MoveY = 7,5,-20
+    MoveColor = 8,24,323232FF
+    MoveX = 12,5,-20,EaseOut
+    MoveY = 12,5,-40
+    MoveX = 17,5,80,EaseOut
+    MoveY = 17,5,-60
+    MoveX = 22,5,60,EaseOut
+    MoveY = 22,5,-80
+    MoveX = 27,5,40,EaseOut
+    MoveY = 27,5,-100
+    MoveX = 32,4,70,EaseOut
+    MoveY = 32,4,-120
+    MoveColor = 32,7,00000000
+    MoveX = 36,4,100,EaseOut
+    MoveY = 36,4,-140
+    MoveX = 40,1,150
+    MoveX = 41,2,100
+    SetX = 51,0
+    SetY = 51,0
+<Transition>
+    Focus = Foreground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,000000FF
+    MoveOpacity = 0,7,255
+    MoveColor = 0,7,000000FF
+    MoveOpacity = 7,5,125
+    MoveColor = 7,5,C828B47D
+    SetZoomX = 8,105
+    SetZoomY = 8,105
+    MoveOpacity = 12,36,125
+    MoveColor = 12,36,C828B47D
+    MoveOpacity = 48,3,255
+    MoveColor = 48,3,000000FF
+    MoveOpacity = 51,5,0
+<Target>
+    SetVisible = 7,false
+    SetZoomX = 30,0
+    SetZoomY = 30,0
+    SetVisible = 30,true
+    MoveZoomX = 30,2,100
+    MoveZoomY = 30,2,100
+    MoveZoomY = 32,3,100
+    MoveZoomY = 35,2,160
+    MoveZoomY = 37,2,100
+<Target Behind>
+    Focus = Target
+    Graphic = TARGET_BACK
+    InitialAngle = None
+    SetX = 7,-50
+    SetY = 7,-100
+    SetVisible = 7,true
+    SetZoomX = 27,100
+    SetZoomY = 27,100
+    MoveZoomY = 27,3,0
+    SetVisible = 30,false
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 41,10
+    SetColor = 41,F8F800FF
+    MoveZoomX = 41,4,225
+    MoveZoomY = 41,4,225
+    MoveOpacity = 42,2,0
+    SetVisible = 45,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 41,10
+    SetZoomX = 41,80
+    SetZoomY = 41,80
+    MoveZoomX = 41,4,200
+    MoveZoomY = 41,4,200
+    MoveOpacity = 43,2,0
+    SetVisible = 45,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Straight
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetZ = 41,5
+    SetZoomX = 41,60
+    SetZoomY = 41,60
+    SetOpacity = 41,0
+    MoveOpacity = 41,1,255
+    SetColor = 43,E0E02000
+    MoveColor = 43,4,A9FFD0E0
+    MoveZoomX = 46,4,0
+    MoveZoomY = 46,4,0
+    MoveOpacity = 46,4,0
+    SetVisible = 51,false
+    SetEmitting = 41,true
+    SetEmitting = 43,false
+    SetEmitterX = 47,0
+    SetEmitSpeed = 41,400
+    SetEmitSpeedRange = 41,75
+    SetEmitDirectionRange = 41,180
+<SE>
+    Play = 0,Bug/Skitter Smack
+#-------------------------------
+[OppMove,SKITTERSMACK]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 7,0
+    SetY = 7,0
+    SetColor = 7,00000000
+    MoveColor = 7,1,323232FF
+    MoveX = 7,5,-20,EaseOut
+    MoveY = 7,5,20
+    MoveColor = 8,24,323232FF
+    MoveX = 12,5,-50,EaseOut
+    MoveY = 12,5,40
+    MoveX = 17,5,-100,EaseOut
+    MoveY = 17,5,60
+    MoveX = 22,5,-120,EaseOut
+    MoveY = 22,5,80
+    MoveX = 27,5,-140,EaseOut
+    MoveY = 27,5,100
+    MoveX = 32,4,-90,EaseOut
+    MoveY = 32,4,120
+    MoveColor = 32,7,00000000
+    MoveX = 36,4,-100,EaseOut
+    MoveY = 36,4,140
+    MoveX = 40,1,-150
+    MoveX = 41,2,-100
+    SetX = 51,0
+    SetY = 51,0
+<Transition>
+    Focus = Foreground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,000000FF
+    MoveOpacity = 0,7,255
+    MoveColor = 0,7,000000FF
+    MoveOpacity = 7,5,125
+    MoveColor = 7,5,C828B47D
+    SetZoomX = 8,105
+    SetZoomY = 8,105
+    MoveOpacity = 12,36,125
+    MoveColor = 12,36,C828B47D
+    MoveOpacity = 48,3,255
+    MoveColor = 48,3,000000FF
+    MoveOpacity = 51,5,0
+<Target>
+    SetVisible = 7,false
+    SetZoomX = 30,0
+    SetZoomY = 30,0
+    SetVisible = 30,true
+    MoveZoomX = 30,2,100
+    MoveZoomY = 30,2,100
+    MoveZoomY = 32,3,100
+    MoveZoomY = 35,2,160
+    MoveZoomY = 37,2,100
+<Target Front>
+    Focus = Target
+    Graphic = TARGET_FRONT
+    InitialAngle = None
+    SetX = 7,50
+    SetY = 7,80
+    SetVisible = 7,true
+    SetZoomX = 27,100
+    SetZoomY = 27,100
+    MoveZoomY = 27,3,0
+    SetVisible = 30,false
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 41,10
+    SetColor = 41,F8F800FF
+    MoveZoomX = 41,4,225
+    MoveZoomY = 41,4,225
+    MoveOpacity = 42,2,0
+    SetVisible = 45,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 41,10
+    SetZoomX = 41,80
+    SetZoomY = 41,80
+    MoveZoomX = 41,4,200
+    MoveZoomY = 41,4,200
+    MoveOpacity = 43,2,0
+    SetVisible = 45,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Straight
+    EmitterRate = 80
+    EmitterIntensity = 2
+    SetZ = 41,5
+    SetZoomX = 41,60
+    SetZoomY = 41,60
+    SetOpacity = 41,0
+    MoveOpacity = 41,1,255
+    SetColor = 43,E0E02000
+    MoveColor = 43,4,A9FFD0E0
+    MoveZoomX = 46,4,0
+    MoveZoomY = 46,4,0
+    MoveOpacity = 46,4,0
+    SetVisible = 51,false
+    SetEmitting = 41,true
+    SetEmitting = 43,false
+    SetEmitterX = 47,0
+    SetEmitSpeed = 41,400
+    SetEmitSpeedRange = 41,75
+    SetEmitDirectionRange = 41,180
+<SE>
+    Play = 0,Bug/Skitter Smack

@@ -1,0 +1,93 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,DOUBLESLAP]
+Name = V22 Animation Pack
+NoUser = true
+Credit = Hazy Crazy
+<Target>
+    SetZoomY = 0,100
+    MoveZoomY = 0,3,85
+    MoveZoomY = 3,2,100
+    MoveZoomY = 5,3,85
+    MoveZoomY = 8,2,100
+<Hand Slap>
+    Focus = Target
+    Graphic = hand slap
+    InitialAngle = None
+    SetX = 0,-64
+    SetY = 0,-17
+    SetVisible = 0,true
+    SetFrame = 0,0
+    MoveFrame = 0,2,1
+    MoveX = 0,4,79
+    MoveY = 0,4,-31
+    MoveFrame = 2,1,2
+    MoveFrame = 3,2,1
+    MoveX = 4,4,-77
+    MoveY = 4,4,12
+    MoveFrame = 5,2,0
+    MoveFrame = 7,2,1
+    MoveX = 8,4,75
+    MoveY = 8,4,-17
+    MoveFrame = 9,2,2
+    MoveFrame = 11,2,1
+    MoveX = 12,4,-64
+    MoveY = 12,4,-17
+    MoveFrame = 13,2,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 0,10
+    SetZoomX = 0,75
+    SetZoomY = 0,75
+    SetColor = 0,F8F8C0FF
+    MoveZoomX = 0,1,100
+    MoveZoomY = 0,1,100
+    SetVisible = 1,false
+    SetVisible = 5,true
+    SetVisible = 6,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 1,10
+    SetZoomX = 1,60
+    SetZoomY = 1,60
+    SetColor = 1,F8C000FF
+    SetFrame = 1,1
+    MoveZoomX = 1,4,100
+    MoveZoomY = 1,4,100
+    MoveOpacity = 1,4,0
+    SetVisible = 5,false
+    MoveZoomX = 5,1,60
+    MoveZoomY = 5,1,60
+    MoveOpacity = 5,1,255
+    SetVisible = 6,true
+    MoveZoomX = 6,4,100
+    MoveZoomY = 6,4,100
+    MoveOpacity = 6,4,0
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 1,5
+    SetZoomX = 1,50
+    SetZoomY = 1,50
+    SetOpacity = 1,0
+    SetColor = 1,F8F880FF
+    MoveOpacity = 1,1,255
+    MoveZoomX = 5,9,0
+    MoveZoomY = 5,9,0
+    MoveOpacity = 5,9,0
+    MoveColor = 5,9,F86020FF,EaseOut
+    SetEmitting = 1,true
+    SetEmitting = 3,false
+    SetEmitting = 6,true
+    SetEmitting = 8,false
+    SetEmitSpeed = 0,300
+    SetEmitSpeedRange = 0,75
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,120
+    SetEmitGravity = 0,500
+<SE>
+    Play = 0,Normal/Double Slap

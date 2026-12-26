@@ -1,0 +1,181 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,TAUNT]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<Hand>
+    Focus = User
+    Graphic = hand beckon
+    InitialAngle = None
+    SetX = 5,100
+    SetY = 5,-80
+    SetVisible = 5,true
+    SetFrame = 12,1
+    SetFrame = 14,2
+    SetFrame = 16,3
+    SetFrame = 18,4
+    SetFrame = 21,3
+    SetFrame = 23,2
+    SetFrame = 25,2
+    SetFrame = 27,3
+    SetFrame = 29,4
+    SetFrame = 32,3
+    SetOpacity = 34,255
+    SetFrame = 34,2
+    MoveOpacity = 34,4,0
+    SetFrame = 36,1
+    SetFrame = 38,0
+<Smoke>
+    Focus = User
+    Graphic = cloud 1
+    InitialAngle = None
+    Emitter = Straight
+    EmitterIntensity = 5
+    SetX = 0,100
+    SetY = 0,-80
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetVisible = 0,true
+    MoveZoomX = 0,5,50
+    MoveZoomY = 0,5,50
+    SetOpacity = 5,255
+    MoveOpacity = 5,5,0
+    SetEmitting = 0,true
+    SetEmitting = 10,false
+    SetEmitSpeed = 0,200
+    SetEmitDirection = 0,120
+    SetEmitDirectionRange = 0,100
+<Angry1>
+    Focus = Target
+    Graphic = safari_anger
+    InitialAngle = None
+    SetX = 35,-50
+    SetY = 35,-50
+    SetZoomX = 35,100
+    SetZoomY = 35,100
+    SetVisible = 35,true
+    SetOpacity = 35,0
+    MoveOpacity = 35,3,255
+    MoveZoomX = 35,5,120
+    MoveZoomY = 35,5,120
+    MoveZoomX = 40,5,100
+    MoveZoomY = 40,5,100
+    SetOpacity = 42,255
+    MoveOpacity = 42,3,0
+<Angry2>
+    Focus = Target
+    Graphic = safari_anger
+    InitialAngle = None
+    SetX = 43,50
+    SetY = 43,-30
+    SetZoomX = 43,100
+    SetZoomY = 43,100
+    SetVisible = 43,true
+    SetOpacity = 43,0
+    MoveOpacity = 43,3,255
+    MoveZoomX = 43,5,120
+    MoveZoomY = 43,5,120
+    MoveZoomX = 48,5,100
+    MoveZoomY = 48,5,100
+    SetOpacity = 50,255
+    MoveOpacity = 50,3,0
+<Target>
+    SetColor = 35,FF000000
+    MoveColor = 35,8,FF0000B4
+    SetColor = 44,FF0000B4
+    MoveColor = 44,9,FF000000
+<SE>
+    Play = 0,Dark/Taunt
+    Play = 35,Dark/Taunt2
+#-------------------------------
+[OppMove,TAUNT]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<Hand>
+    Focus = User
+    Graphic = hand beckon
+    InitialAngle = None
+    SetX = 5,-100
+    SetVisible = 5,true
+    SetFrame = 5,5
+    SetFrame = 12,6
+    SetFrame = 14,7
+    SetFrame = 16,8
+    SetFrame = 18,9
+    SetFrame = 21,8
+    SetFrame = 23,7
+    SetFrame = 25,6
+    SetFrame = 27,7
+    SetFrame = 29,9
+    SetFrame = 32,8
+    SetOpacity = 34,255
+    SetFrame = 34,7
+    MoveOpacity = 34,4,0
+    SetFrame = 36,6
+    SetFrame = 38,5
+<Smoke>
+    Focus = User
+    Graphic = cloud 1
+    InitialAngle = None
+    Emitter = Straight
+    EmitterIntensity = 5
+    SetX = 0,-100
+    SetY = 0,0
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    SetVisible = 0,true
+    MoveZoomX = 0,5,50
+    MoveZoomY = 0,5,50
+    SetOpacity = 5,255
+    MoveOpacity = 5,5,0
+    SetEmitting = 0,true
+    SetEmitting = 10,false
+    SetEmitSpeed = 0,200
+    SetEmitDirection = 0,120
+    SetEmitDirectionRange = 0,100
+<Angry1>
+    Focus = Target
+    Graphic = safari_anger
+    InitialAngle = None
+    SetX = 35,-50
+    SetY = 35,-50
+    SetZoomX = 35,100
+    SetZoomY = 35,100
+    SetVisible = 35,true
+    SetOpacity = 35,0
+    MoveOpacity = 35,3,255
+    MoveZoomX = 35,5,120
+    MoveZoomY = 35,5,120
+    MoveZoomX = 40,5,100
+    MoveZoomY = 40,5,100
+    SetOpacity = 42,255
+    MoveOpacity = 42,3,0
+<Angry2>
+    Focus = Target
+    Graphic = safari_anger
+    InitialAngle = None
+    SetX = 43,50
+    SetY = 43,-30
+    SetZoomX = 43,100
+    SetZoomY = 43,100
+    SetVisible = 43,true
+    SetOpacity = 43,0
+    MoveOpacity = 43,3,255
+    MoveZoomX = 43,5,120
+    MoveZoomY = 43,5,120
+    MoveZoomX = 48,5,100
+    MoveZoomY = 48,5,100
+    SetOpacity = 50,255
+    MoveOpacity = 50,3,0
+<Target>
+    SetColor = 35,FF000000
+    MoveColor = 35,8,FF0000B4
+    SetColor = 44,FF0000B4
+    MoveColor = 44,9,FF000000
+<SE>
+    Play = 0,Dark/Taunt
+    Play = 35,Dark/Taunt2

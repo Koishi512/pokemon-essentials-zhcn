@@ -1,0 +1,48 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,TAILWIND]
+Name = Essentials
+NoTarget = true
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<Wind>
+    Focus = Foreground
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetAngle = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetBlending = 0,0
+    MoveOpacity = 0,3,100
+    MoveX = 0,53,1200
+    MoveOpacity = 3,46,100
+    MoveOpacity = 49,4,0
+<Wind Particle>
+    Focus = User
+    Graphic = strobe 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 4
+    SetZoomX = 0,50
+    SetZoomY = 0,200
+    SetAngle = 0,90
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,200
+    MoveOpacity = 3,22,200
+    MoveOpacity = 25,3,0
+    SetEmitting = 3,true
+    SetEmitting = 25,false
+    SetEmitterX = 0,0
+    SetSpawnX = 0,0
+    SetSpawnY = 0,0
+    SetSpawnYRange = 0,40
+    SetEmitSpeed = 0,80
+    SetEmitSpeedRange = 0,20
+    SetSpawnXRange = 3,50
+<SE>
+    Play = 0,Flying/Tailwind

@@ -1,0 +1,91 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,HEARTSTAMP]
+Name = V22 Animations Pack
+Credit = Clara
+<User>
+    FoeInvertX = true
+    FoeInvertY = true
+<Target>
+    FoeInvertX = true
+    MoveX = 8,1,-2
+    SetZoomX = 9,100
+    SetZoomY = 9,100
+    MoveX = 9,2,2
+    MoveZoomX = 9,3,50
+    MoveZoomY = 9,3,120
+    MoveX = 11,2,-2
+    MoveZoomX = 12,3,100
+    MoveZoomY = 12,3,100
+    MoveX = 13,2,2
+    MoveX = 15,1,0
+<Heart>
+    Focus = Target
+    Graphic = heart
+    InitialAngle = None
+    SetZ = 0,1
+    SetZoomX = 0,175
+    SetZoomY = 0,175
+    SetAngle = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,200
+    MoveZoomX = 0,8,0
+    MoveZoomY = 0,8,0
+<Glow>
+    Focus = Target
+    Graphic = glow 1
+    InitialAngle = None
+    SetZ = 0,0
+    SetZoomX = 0,150
+    SetZoomY = 0,150
+    SetVisible = 0,true
+    SetColor = 0,FA0050B4
+    MoveZoomX = 0,8,0
+    MoveZoomY = 0,8,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    SetZ = 8,10
+    SetZoomX = 8,75
+    SetZoomY = 8,75
+    SetColor = 8,F8F8C0FF
+    MoveZoomX = 8,1,100
+    MoveZoomY = 8,1,100
+    SetVisible = 9,false
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    SetZ = 9,10
+    SetZoomX = 9,60
+    SetZoomY = 9,60
+    SetColor = 9,F8C000FF
+    SetFrame = 9,1
+    MoveZoomX = 9,4,100
+    MoveZoomY = 9,4,100
+    MoveOpacity = 9,4,0
+    SetVisible = 13,false
+<Spark spawner>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 8,5
+    SetZoomX = 8,20
+    SetZoomY = 8,20
+    SetOpacity = 8,0
+    SetColor = 8,F88480FF
+    MoveOpacity = 8,1,255
+    MoveZoomX = 12,9,0
+    MoveZoomY = 12,9,0
+    MoveOpacity = 12,9,0
+    MoveColor = 12,9,F81CCCFF,EaseOut
+    SetVisible = 21,false
+    SetEmitting = 8,true
+    SetEmitting = 10,false
+    SetEmitSpeed = 4,300
+    SetEmitSpeedRange = 4,75
+    SetEmitDirection = 4,90
+    SetEmitDirectionRange = 4,120
+    SetEmitGravity = 4,500
+<SE>
+    Play = 0,Fighting/Mach Punch

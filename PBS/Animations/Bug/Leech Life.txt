@@ -1,0 +1,158 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,LEECHLIFE]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+<Horn>
+    Focus = Foreground
+    Graphic = needle
+    InitialAngle = None
+    SetX = 0,205
+    SetY = 0,220
+    SetZoomX = 0,50
+    SetZoomY = 0,85
+    SetAngle = 0,-60
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    MoveOpacity = 0,1,255
+    MoveX = 0,3,364
+    MoveY = 0,3,138
+    MoveOpacity = 1,2,0
+<Target>
+    SetZoomX = 2,100
+    SetZoomY = 2,100
+    MoveZoomX = 2,1,60
+    MoveZoomY = 2,1,90
+    MoveZoomX = 3,1,100
+    MoveZoomY = 3,1,100
+<Impact>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetX = 2,-25
+    SetY = 2,30
+    SetZoomX = 2,70
+    SetZoomY = 2,70
+    SetVisible = 2,true
+    SetOpacity = 2,225
+    SetColor = 2,FFFFFFFF
+    MoveOpacity = 2,2,225
+    MoveColor = 2,2,FF6400FF
+    MoveOpacity = 4,2,0
+<Hp Drain Upwards>
+    Focus = UserAndTarget
+    Graphic = glows
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 9
+    SetX = 3,0
+    SetY = 3,0
+    SetZoomX = 3,50
+    SetZoomY = 3,50
+    SetVisible = 3,true
+    SetColor = 3,FF9600FF
+    MoveColor = 3,2,FFD200FF
+    MoveX = 3,4,-180
+    MoveY = 3,4,160
+    MoveColor = 5,2,FF9600FF
+    MoveColor = 7,2,FFD200FF
+    SetEmitting = 4,true
+    SetEmitting = 39,false
+    SetEmitterX = 4,180
+    SetEmitterY = 4,-158
+    MoveEmitterX = 4,5,181
+    SetSpawnXOffset = 3,0
+    SetSpawnYOffset = 3,0
+    MoveSpawnXOffset = 3,2,95
+    MoveSpawnYOffset = 3,2,-95
+    SetSpawnX = 4,0
+    SetSpawnXRange = 4,0
+    SetSpawnY = 4,0
+    SetSpawnYRange = 4,0
+    MoveSpawnXOffset = 5,2,155
+    MoveSpawnYOffset = 5,2,-155
+    MoveSpawnXOffset = 7,2,0
+    MoveSpawnYOffset = 7,2,0
+<SE>
+    Play = 0,Bug/Leech Life
+#-------------------------------
+[OppMove,LEECHLIFE]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+<Horn>
+    Focus = Foreground
+    Graphic = needle
+    InitialAngle = None
+    SetX = 0,306
+    SetY = 0,160
+    SetZoomX = 0,50
+    SetZoomY = 0,85
+    SetAngle = 0,-240
+    SetFlip = 0,false
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    MoveOpacity = 0,1,255
+    MoveX = 0,3,141
+    MoveY = 0,3,237
+    MoveOpacity = 1,2,0
+<Target>
+    SetZoomX = 2,100
+    SetZoomY = 2,100
+    MoveZoomX = 2,1,60
+    MoveZoomY = 2,1,90
+    MoveZoomX = 3,1,100
+    MoveZoomY = 3,1,100
+<Impact>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetX = 2,-25
+    SetY = 2,30
+    SetZoomX = 2,70
+    SetZoomY = 2,70
+    SetVisible = 2,true
+    SetOpacity = 2,225
+    SetColor = 2,FFFFFFFF
+    MoveOpacity = 2,2,225
+    MoveColor = 2,2,FF6400FF
+    MoveOpacity = 4,2,0
+<Hp Drain Upwards>
+    Focus = UserAndTarget
+    Graphic = glows
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 9
+    SetX = 3,0
+    SetY = 3,0
+    SetZoomX = 3,50
+    SetZoomY = 3,50
+    SetVisible = 3,true
+    SetColor = 3,FF9600FF
+    MoveColor = 3,2,FFD200FF
+    MoveX = 3,4,-180
+    MoveY = 3,4,160
+    MoveColor = 5,2,FF9600FF
+    MoveColor = 7,2,FFD200FF
+    SetEmitting = 4,true
+    SetEmitting = 39,false
+    SetEmitterX = 4,180
+    SetEmitterY = 4,-158
+    MoveEmitterX = 4,5,181
+    SetSpawnXOffset = 3,0
+    SetSpawnYOffset = 3,0
+    MoveSpawnXOffset = 3,2,95
+    MoveSpawnYOffset = 3,2,-95
+    SetSpawnX = 4,0
+    SetSpawnXRange = 4,0
+    SetSpawnY = 4,0
+    SetSpawnYRange = 4,0
+    MoveSpawnXOffset = 5,2,155
+    MoveSpawnYOffset = 5,2,-155
+    MoveSpawnXOffset = 7,2,0
+    MoveSpawnYOffset = 7,2,0
+<SE>
+    Play = 0,Bug/Leech Life

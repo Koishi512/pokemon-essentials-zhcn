@@ -1,0 +1,153 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SILVERWIND]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetColor = 0,00000000
+    MoveColor = 0,8,63747B7D
+    MoveColor = 8,16,63747B7D
+    MoveColor = 24,8,63747B00
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,8,155
+    MoveOpacity = 8,16,155
+    MoveOpacity = 24,8,0
+<Target>
+    SetX = 9,0
+    MoveX = 9,1,-10
+    MoveX = 10,1,0
+    MoveX = 11,1,10
+    MoveX = 12,1,0
+    MoveX = 13,1,-10
+    MoveX = 14,1,0
+    MoveX = 15,1,10
+    MoveX = 16,1,0
+    MoveX = 17,1,-10
+    MoveX = 18,1,0
+    MoveX = 19,1,10
+    MoveX = 20,1,0
+    MoveX = 21,1,-10
+    MoveX = 22,1,0
+    MoveX = 23,1,10
+    MoveX = 24,1,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,1250
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<Silver Glows>
+    Focus = Midground
+    Graphic = glow 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 102
+    SetZ = 8,10
+    SetZoomX = 8,50
+    SetZoomY = 8,50
+    SetVisible = 8,true
+    SetColor = 8,FFFFFFFF
+    SetEmitting = 8,true
+    SetEmitting = 24,false
+    SetEmitterX = 8,0
+    SetSpawnY = 8,0
+    SetSpawnYRange = 8,300
+    SetEmitSpeed = 8,1600
+    SetEmitSpeedRange = 8,100
+    SetEmitXMultiplier = 8,100
+    MoveEmitXMultiplier = 8,4,200
+    MoveEmitXMultiplier = 12,2,150
+    MoveEmitXMultiplier = 14,2,100
+<SE>
+    Play = 0,Bug/Silver Wind
+#-------------------------------
+[OppMove,SILVERWIND]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetColor = 0,00000000
+    MoveColor = 0,8,63747B7D
+    MoveColor = 8,16,63747B7D
+    MoveColor = 24,8,63747B00
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,8,155
+    MoveOpacity = 8,16,155
+    MoveOpacity = 24,8,0
+<Target>
+    SetX = 9,0
+    MoveX = 9,1,-10
+    MoveX = 10,1,0
+    MoveX = 11,1,10
+    MoveX = 12,1,0
+    MoveX = 13,1,-10
+    MoveX = 14,1,0
+    MoveX = 15,1,10
+    MoveX = 16,1,0
+    MoveX = 17,1,-10
+    MoveX = 18,1,0
+    MoveX = 19,1,10
+    MoveX = 20,1,0
+    MoveX = 21,1,-10
+    MoveX = 22,1,0
+    MoveX = 23,1,10
+    MoveX = 24,1,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,-765
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<Silver Glows>
+    Focus = Midground
+    Graphic = glow 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 102
+    SetZ = 8,10
+    SetZoomX = 8,50
+    SetZoomY = 8,50
+    SetVisible = 8,true
+    SetColor = 8,FFFFFFFF
+    SetEmitting = 8,true
+    SetEmitting = 24,false
+    SetEmitterX = 8,500
+    SetEmitterY = 8,0
+    SetSpawnX = 8,0
+    SetSpawnY = 8,0
+    SetSpawnYRange = 8,300
+    SetEmitSpeed = 8,1600
+    SetEmitSpeedRange = 8,100
+    SetEmitDirection = 8,180
+    SetEmitDirectionRange = 8,0
+    SetEmitXMultiplier = 8,100
+    MoveEmitXMultiplier = 8,4,200
+    MoveEmitXMultiplier = 12,2,150
+    MoveEmitXMultiplier = 14,2,100
+<SE>
+    Play = 0,Bug/Silver Wind

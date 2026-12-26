@@ -1,0 +1,95 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,MegaEvolution]
+Name = V22 Animation Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    SetOpacity = 2,255
+    MoveOpacity = 2,10,0
+<sparkles>
+    Focus = User
+    Graphic = glow 2
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 20
+    SetVisible = 2,true
+    SetOpacity = 2,100
+    SetColor = 2,FFE0FFA4
+    MoveOpacity = 2,7,150
+    MoveOpacity = 9,8,0
+    SetEmitting = 2,true
+    SetEmitting = 13,false
+    SetEmitSpeed = 5,100
+    SetEmitSpeedRange = 5,50
+    SetEmitDirectionRange = 5,180
+    MoveEmitSpeed = 5,9,200
+    MoveEmitSpeedRange = 5,9,20
+<glow>
+    Focus = User
+    Graphic = glows
+    SecondLayer = true
+    InitialAngle = None
+    SetZ = 0,0
+    SetZoomX = 0,90
+    SetZoomY = 0,90
+    SetVisible = 0,true
+    SetOpacity = 0,150
+    SetColor = 0,DCD4FFFF
+    MoveZoomX = 0,3,300
+    MoveZoomY = 0,3,300
+    MoveOpacity = 0,10,255
+    MoveZoomX = 3,2,200
+    MoveZoomY = 3,2,200
+    MoveZoomX = 5,2,300
+    MoveZoomY = 5,2,300
+    MoveZoomX = 7,3,400
+    MoveZoomY = 7,3,400
+    MoveZoomX = 10,2,300
+    MoveZoomY = 10,2,300
+    MoveOpacity = 10,17,255
+    MoveZoomX = 12,16,400
+    MoveZoomY = 12,16,400
+    MoveOpacity = 27,1,0
+    SetZoomX2 = 0,75
+    SetZoomY2 = 0,75
+    SetColor2 = 0,FFA8FFFF
+<symbol>
+    Focus = User
+    Graphic = megaevolution
+    InitialAngle = None
+    SetZoomX = 0,50
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetOpacity = 0,200
+    SetBlending = 0,0
+    MoveZoomX = 0,3,100
+    MoveZoomY = 0,3,100
+    MoveOpacity = 0,25,200
+    MoveZoomX = 3,2,75
+    MoveZoomY = 3,2,75
+    MoveZoomX = 5,2,100
+    MoveZoomY = 5,2,100
+    SetAngle = 7,0
+    MoveZoomX = 7,3,125
+    MoveZoomY = 7,3,125
+    MoveZoomX = 10,2,100
+    MoveZoomY = 10,2,100
+    MoveZoomX = 12,16,200
+    MoveZoomY = 12,16,200
+    MoveOpacity = 25,2,0
+<BG>
+    Focus = Background
+    Graphic = Screens/FlyDP
+    TiledGraphic = true
+    InitialAngle = None
+    SetY = 2,-200
+    SetVisible = 2,true
+    SetOpacity = 2,0
+    MoveOpacity = 2,2,255
+    MoveY = 2,26,200
+    MoveOpacity = 4,23,255
+    MoveOpacity = 27,1,0
+<SE>
+    Play = 3,Common/MegaEvo

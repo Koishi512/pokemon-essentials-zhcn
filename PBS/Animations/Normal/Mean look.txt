@@ -1,0 +1,76 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,MEANLOOK]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+<BG>
+    Focus = Background
+    Graphic = Screens/white
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,BE0096FF
+    MoveOpacity = 0,2,150
+    SetOpacity = 52,150
+    SetColor = 52,BF0096FF
+    MoveOpacity = 52,2,255
+    MoveColor = 52,2,FFFFFFFF
+    SetOpacity = 56,150
+    SetColor = 56,FFFFFFFF
+    MoveOpacity = 56,2,150
+    MoveColor = 56,2,BE0096FF
+    MoveOpacity = 58,2,150
+    MoveOpacity = 60,4,0
+<Eye1>
+    Focus = Target
+    Graphic = eye
+    InitialAngle = None
+    SetZoomX = 2,100
+    SetZoomY = 2,100
+    SetVisible = 2,true
+    SetOpacity = 2,180
+    SetFrame = 2,4
+    MoveZoomX = 2,3,120
+    MoveZoomY = 2,3,120
+    MoveZoomX = 5,4,80
+    MoveZoomY = 5,4,80
+    MoveZoomX = 9,4,120
+    MoveZoomY = 9,4,120
+    MoveZoomX = 13,4,80
+    MoveZoomY = 13,4,80
+    MoveZoomX = 17,4,120
+    MoveZoomY = 17,4,120
+    MoveZoomX = 21,4,80
+    MoveZoomY = 21,4,80
+    MoveZoomX = 25,4,100
+    MoveZoomY = 25,4,100
+    MoveZoomX = 29,2,60
+    MoveZoomY = 29,2,60
+    MoveZoomX = 31,2,50
+    MoveZoomY = 31,2,50
+    MoveZoomX = 33,2,50
+    MoveZoomY = 33,2,50
+    MoveZoomX = 35,2,60
+    MoveZoomY = 35,2,60
+    MoveZoomX = 37,3,0
+    MoveZoomY = 37,3,0
+    SetVisible = 40,false
+<Eye2>
+    Focus = Target
+    Graphic = eye
+    InitialAngle = None
+    SetVisible = 43,true
+    SetFrame = 43,0
+    MoveFrame = 43,2,1
+    MoveFrame = 45,2,2
+    MoveFrame = 47,2,3
+    MoveFrame = 49,2,4
+    MoveFrame = 51,2,3
+    SetOpacity = 57,255
+    MoveOpacity = 57,2,0
+<Target>
+<SE>
+    Play = 0,Normal/Mean Look 1
+    Play = 43,Normal/Mean Look 2

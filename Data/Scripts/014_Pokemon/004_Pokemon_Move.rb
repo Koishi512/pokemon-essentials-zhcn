@@ -58,6 +58,7 @@ class Pokemon
     def effect_chance;  return GameData::Move.get(@id).effect_chance; end
     def target;         return GameData::Move.get(@id).target;        end
     def priority;       return GameData::Move.get(@id).priority;      end
+    def kind;           return GameData::Move.get(@id).kind;          end
     def flags;          return GameData::Move.get(@id).flags;         end
     def name;           return GameData::Move.get(@id).name;          end
     def description;    return GameData::Move.get(@id).description;   end

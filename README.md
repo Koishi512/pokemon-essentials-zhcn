@@ -2,10 +2,17 @@
 
 本仓库是Essentials v22的简体中文翻译版。且包含以下附加内容：
 
-* 1.Maker Studio：可以替代RPG Maker XP的地图编辑器。仅安装了插件部分。本体部分的下载请转到：https://makerstudio.toskan.es/ 。
-* 2.Generation 9 Pack：补全原版Essentials缺少的宝可梦、道具素材。包含部分传说阿尔宙斯、传说Z-A、宝可梦冠军的要素。
+* 1.Maker Studio：可以替代RPG Maker XP的地图编辑器。仅安装了插件部分。本体部分的下载请转到：<https://makerstudio.toskan.es/> 。
+* 2.Generation 9 Pack：补全原版Essentials缺少的宝可梦、道具素材。额外添加了部分传说阿尔宙斯、传说Z-A、宝可梦冠军的要素。
+  * OPTIONAL文件夹包含的内容：
+    * Champions Movepool: 基于Pokémon Champions中宝可梦可掌握的招式的pokemon.txt与pokemon_forms.txt。需要时，可替换PBS中对应内容。
+    * Champions Updated Moves: 基于Pokémon Champions中招式数据的moves.txt。需要时，可替换PBS中对应内容。
+    * Gen 9 Backsprites in Vanilla Style: 第九世代宝可梦的第四世代风格背面贴图，以及对应的pokemon_metrics.txt。需要时，可替换对应内容。暂不包含第6、7、8世代（可能会追加）。
+    * PLA Splinter Moves: 传说阿尔宙斯中，部分招式会使对手陷入碎片状态。需要时，用splinter moves.txt中的内容替换PBS/moves.txt中的内容。
+    * PLZA Dark Void: 传说Z-A中，暗黑洞是攻击招式，命中率变为100%。需要时，替换PBS/moves.txt中的内容。
+* 3.Essentials V22 Gen 9 Move Animations Pack：补全原版Essentials缺少的招式动画素材。
 
-你可以基于此仓库的分支来开发你的同人游戏。这样一来，当此仓库进行更新时，你的同人游戏也能立即同步这些改进。
+你可以基于此仓库的分支来开发你的同人游戏。这样一来，当此仓库进行更新时，你的同人游戏也能立即同步。
 
 ## 使用方式
 
@@ -37,5 +44,7 @@
 * 各种Harness或编辑器等产生的临时文件。
 
 ## 计划
+
+翻译包含文字的UI内容。
 
 添加更多常用插件，尤其是面向简体中文开发者或玩家的插件。如拼音输入法、拼音排序。

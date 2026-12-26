@@ -1,0 +1,81 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,FEINTATTACK]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 3,0
+    SetY = 3,0
+    MoveX = 3,2,-48,EaseOut
+    MoveY = 3,2,16,EaseIn
+    MoveX = 5,2,0,EaseIn
+    MoveY = 5,2,24,EaseOut
+    MoveX = 7,2,48,EaseOut
+    MoveY = 7,2,16,EaseIn
+    MoveX = 9,2,0,EaseIn
+    MoveY = 9,2,0,EaseOut
+    MoveX = 11,2,-48,EaseOut
+    MoveY = 11,2,16,EaseIn
+    MoveX = 13,2,0,EaseIn
+    MoveY = 13,2,24,EaseOut
+    MoveX = 15,2,48,EaseOut
+    MoveY = 15,2,16,EaseIn
+    SetVisible = 16,false
+    MoveX = 17,2,0,EaseIn
+    MoveY = 17,2,0,EaseOut
+    SetVisible = 28,true
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,155
+    MoveOpacity = 3,26,155
+    MoveOpacity = 29,3,0
+<Target>
+    SetZoomX = 25,100
+    SetZoomY = 25,100
+    MoveZoomX = 25,2,130
+    MoveZoomY = 25,2,70
+    MoveZoomX = 27,2,100
+    MoveZoomY = 27,2,100
+<Impact>
+    Focus = Target
+    Graphic = dazzle small
+    InitialAngle = None
+    SetY = 19,0
+    SetZoomX = 19,50
+    SetZoomY = 19,50
+    SetVisible = 19,true
+    SetColor = 19,FFFFFFAF
+    MoveZoomX = 19,6,100
+    MoveZoomY = 19,6,100
+    MoveColor = 19,7,5B5172AF
+    SetOpacity = 24,255
+    MoveOpacity = 24,2,0
+<Hit Sparks>
+    Focus = Target
+    Graphic = glow 1
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 24,5
+    SetZoomX = 24,50
+    SetZoomY = 24,50
+    SetVisible = 24,true
+    SetOpacity = 24,0
+    SetColor = 24,FFFFFFFF
+    MoveOpacity = 24,1,255
+    MoveZoomX = 24,9,0
+    MoveZoomY = 24,9,0
+    MoveColor = 24,9,5B5172FF,EaseOut
+    SetEmitting = 24,true
+    SetEmitting = 26,false
+    SetEmitSpeed = 24,300
+    SetEmitSpeedRange = 24,150
+    SetEmitDirection = 24,90
+    SetEmitDirectionRange = 24,120
+    SetEmitGravity = 24,500
+<SE>
+    Play = 3,Dark/Feint Attack

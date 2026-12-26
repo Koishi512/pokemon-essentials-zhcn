@@ -1,0 +1,63 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,CRUSHCLAW]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    FoeInvertX = true
+    MoveX = 0,1,48
+    MoveX = 4,1,0
+    MoveX = 8,1,48
+    MoveX = 12,1,0
+<Target>
+    FoeInvertX = true
+    MoveX = 1,1,-4
+    MoveX = 2,2,4
+    MoveX = 4,2,-4
+    MoveX = 6,1,0
+    MoveX = 9,1,-4
+    MoveX = 10,2,4
+    MoveX = 12,1,-4
+    MoveX = 14,1,4
+    MoveX = 16,1,0
+<Slash left upper>
+    Focus = Target
+    Graphic = slash 2
+    SetX = 0,-64
+    SetY = 0,32
+    SetZ = 0,10
+    SetFlip = 0,true
+    MoveFrame = 0,4,4
+    MoveOpacity = 17,1,0
+    SetVisible = 18,false
+<Slash left lower>
+    Focus = Target
+    Graphic = slash 2
+    SetX = 0,-64
+    SetY = 0,-32
+    SetZ = 0,10
+    SetFlip = 0,true
+    MoveFrame = 0,4,4
+    MoveOpacity = 17,1,0
+    SetVisible = 18,false
+<Slash right upper>
+    Focus = Target
+    Graphic = slash 2
+    SetX = 8,64
+    SetY = 8,32
+    SetZ = 8,10
+    MoveFrame = 8,4,4
+    MoveOpacity = 17,1,0
+    SetVisible = 18,false
+<Slash right lower>
+    Focus = Target
+    Graphic = slash 2
+    SetX = 8,64
+    SetY = 8,-32
+    SetZ = 8,10
+    MoveFrame = 8,4,4
+    MoveOpacity = 17,1,0
+    SetVisible = 18,false
+<SE>
+    Play = 0,Normal/Crush Claw

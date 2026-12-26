@@ -1,0 +1,124 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,STRINGSHOT]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    FoeInvertX = true
+<Target>
+<beam emitter>
+    Focus = UserAndTarget
+    Graphic = strobe 1
+    InitialAngle = ParticleToFocus
+    RandomInvertFlip = true
+    Emitter = NoMovement
+    EmitterRate = 20
+    SetX = 3,0
+    SetY = 3,0
+    SetZ = 3,-10
+    SetZoomX = 3,20
+    SetZoomY = 3,200
+    SetAngle = 3,90
+    SetVisible = 3,true
+    SetOpacity = 3,64
+    MoveOpacity = 3,2,255
+    MoveX = 3,9,400
+    MoveY = 3,9,-400
+    SetOpacity = 6,255
+    MoveOpacity = 6,1,0
+    SetVisible = 12,false
+    SetEmitting = 3,true
+    SetEmitting = 33,false
+    SetEmitterX = 3,20
+    SetEmitterY = 3,-30
+    SetEmitSpeed = 3,400
+<String>
+    Focus = Target
+    Graphic = string shot
+    InitialAngle = None
+    SetVisible = 5,true
+    SetOpacity = 5,0
+    MoveOpacity = 5,2,255
+    MoveOpacity = 7,3,0
+    MoveOpacity = 10,2,255
+    SetZoomX = 30,100
+    MoveZoomX = 30,5,50
+    SetOpacity = 41,255
+    MoveOpacity = 41,3,0
+<BG>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,155
+    SetOpacity = 41,155
+    MoveOpacity = 41,3,0
+<SE>
+    Play = 0,Bug/String Shot
+    Play = 30,Normal/Bind
+#-------------------------------
+[OppMove,STRINGSHOT]
+Name = V22 Animations Pack
+HidesDataBoxes = true
+Credit = Clara
+<User>
+    FoeInvertX = true
+<Target>
+<beam emitter>
+    Focus = UserAndTarget
+    Graphic = strobe 1
+    InitialAngle = ParticleToFocus
+    RandomInvertFlip = true
+    Emitter = NoMovement
+    EmitterRate = 20
+    SetX = 3,0
+    SetY = 3,0
+    SetZ = 3,-10
+    SetZoomX = 3,20
+    SetZoomY = 3,200
+    SetAngle = 3,90
+    SetVisible = 3,true
+    SetOpacity = 3,64
+    MoveOpacity = 3,2,255
+    MoveX = 3,9,400
+    MoveY = 3,9,-400
+    SetOpacity = 6,255
+    MoveOpacity = 6,1,0
+    SetVisible = 12,false
+    SetEmitting = 3,true
+    SetEmitting = 33,false
+    SetEmitterX = 3,20
+    SetEmitterY = 3,-30
+    SetEmitSpeed = 3,400
+<String>
+    Focus = Target
+    Graphic = string shot
+    InitialAngle = None
+    SetX = 0,0
+    SetY = 0,30
+    SetZoomX = 0,150
+    SetZoomY = 0,150
+    SetOpacity = 0,0
+    MoveOpacity = 0,5,0
+    MoveZoomX = 0,30,150
+    SetVisible = 5,true
+    MoveOpacity = 5,2,255
+    MoveOpacity = 7,3,0
+    MoveOpacity = 10,2,255
+    MoveZoomX = 30,5,100
+    SetOpacity = 41,255
+    MoveOpacity = 41,3,0
+<BG>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,3,155
+    SetOpacity = 41,155
+    MoveOpacity = 41,3,0
+<SE>
+    Play = 0,Bug/String Shot
+    Play = 30,Normal/Bind

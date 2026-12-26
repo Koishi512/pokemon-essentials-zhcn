@@ -1,0 +1,16 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SLACKOFF]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomY = 0,3,70
+    MoveZoomX = 0,15,80
+    MoveZoomY = 3,12,80
+    MoveZoomX = 15,3,100
+    MoveZoomY = 15,3,100
+<SE>
+    Play = 0,Normal/Slack Off

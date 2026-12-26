@@ -1,0 +1,54 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,LICK]
+Name = V22 Animation Pack
+Credit = Hazy Crazy
+<User>
+<Target>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,4,110
+    MoveZoomY = 0,9,160
+    MoveZoomX = 4,4,100
+    MoveZoomY = 9,9,100
+    SetX = 11,5
+    MoveX = 11,1,0
+    MoveX = 12,1,-5
+    MoveX = 13,1,0
+    MoveX = 14,1,5
+    MoveX = 15,1,0
+    MoveX = 16,1,-5
+    MoveX = 17,1,0
+    MoveX = 18,1,5
+    MoveX = 19,1,0
+<Lick Trail Tounge>
+    Focus = Target
+    Graphic = blast
+    InitialAngle = None
+    SetZ = 0,0
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetColor = 0,F6AA78FF
+    MoveZoomY = 0,6,160
+    MoveColor = 0,6,F6AA789B
+    SetY = 6,0
+    SetOpacity = 6,255
+    MoveY = 6,3,-70
+    MoveOpacity = 6,5,0
+<Lick Trail Tounge 2>
+    Focus = Target
+    Graphic = scratch
+    InitialAngle = None
+    SetY = 0,14
+    SetZ = 0,0
+    SetZoomX = 0,60
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetColor = 0,F6AA78FF
+    MoveColor = 0,6,F6AA789B
+    MoveY = 0,8,0
+    SetOpacity = 6,255
+    MoveOpacity = 6,5,0
+    MoveY = 8,3,-55
+<SE>
+    Play = 0,Ghost/Lick

@@ -1,0 +1,38 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Common,MegaEvolution2]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Anon
+<User>
+    SetX = 5,8
+    MoveX = 5,3,-8
+    MoveX = 8,3,8
+    MoveX = 11,3,-8
+    MoveX = 14,6,0
+<Symbol>
+    Focus = User
+    Graphic = megaevolution
+    InitialAngle = None
+    SetX = 5,0
+    SetY = 5,0
+    SetVisible = 5,true
+    SetOpacity = 5,0
+    SetColor = 5,D8FFFF80
+    SetInvertColor = 5,false
+    MoveColor = 5,2,D8BCFF80
+    MoveX = 5,12,0
+    MoveY = 5,12,-62
+    MoveOpacity = 5,12,255
+    MoveColor = 7,2,D83CFF80
+    MoveColor = 9,2,D83C3480
+    MoveColor = 11,2,D8943480
+    MoveColor = 13,2,6C943480
+    MoveColor = 15,2,6C448480
+    MoveColor = 17,2,6CB08480
+    MoveOpacity = 17,3,255
+    MoveColor = 19,2,C4B04880
+    MoveOpacity = 20,4,0
+    MoveColor = 21,2,C4B0DC80
+<SE>
+    PlayUserCry = 5,50

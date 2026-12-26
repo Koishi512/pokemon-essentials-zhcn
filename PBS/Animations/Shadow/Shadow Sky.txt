@@ -1,0 +1,87 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SHADOWSKY]
+Name = V22 Animation Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+<Aura Ball>
+    Focus = User
+    Graphic = glow 1
+    InitialAngle = None
+    SetZoomX = 7,150
+    SetZoomY = 7,150
+    SetVisible = 7,true
+    SetOpacity = 7,0
+    SetColor = 7,623C81FF
+    MoveOpacity = 7,7,255
+    MoveColor = 7,7,9D4FC4FF
+    MoveZoomX = 7,21,175
+    MoveZoomY = 7,21,175
+    MoveOpacity = 14,7,0
+    MoveColor = 14,7,623C81FF
+    MoveOpacity = 21,7,255
+    MoveColor = 21,7,9D4FC4FF
+    MoveZoomX = 28,4,225
+    MoveZoomY = 28,4,225
+    MoveColor = 28,7,623C81FF
+    SetY = 32,0
+    MoveY = 32,4,-360
+<Aura Energy Gather>
+    Focus = User
+    Graphic = glow 2
+    InitialAngle = AlwaysParticleToFocus
+    Emitter = Polar
+    EmitterRate = 10
+    EmitterIntensity = 2
+    SetZoomX = 7,75
+    SetZoomY = 7,75
+    SetVisible = 7,true
+    SetOpacity = 7,0
+    SetColor = 7,FF78FFFF
+    MoveOpacity = 7,5,255
+    MoveColor = 7,5,FFC0FFFF
+    MoveZoomX = 7,11,150
+    MoveZoomY = 7,11,150
+    MoveOpacity = 12,7,255
+    MoveColor = 12,7,FF78FFFF
+    MoveOpacity = 19,3,0
+    MoveColor = 19,3,FFC0FFFF
+    SetEmitting = 7,true
+    SetEmitting = 25,false
+    SetEmitSpeed = 7,-120
+    SetEmitDirectionRange = 7,180
+    SetEmitPeriodX = 7,80
+    SetEmitPeriodY = 7,200
+    SetEmitPeriodZ = 7,40
+    SetRadiusX = 7,80
+    SetRadiusZ = 7,10
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,7,192
+    MoveOpacity = 7,33,192
+    SetColor = 28,00000001
+    MoveColor = 28,4,281E56FF
+    MoveOpacity = 40,7,0
+<Aura Ring Burst>
+    Focus = User
+    Graphic = circle wave
+    InitialAngle = None
+    SetY = 32,0
+    SetZoomX = 32,100
+    SetZoomY = 32,100
+    SetVisible = 32,true
+    SetOpacity = 32,255
+    SetColor = 32,190E49FF
+    MoveY = 32,3,-270
+    MoveZoomX = 32,6,400
+    MoveZoomY = 32,6,400
+    MoveOpacity = 32,8,0
+    MoveColor = 32,8,110540FF
+<SE>
+    Play = 7,Shadow/Shadow Sky
